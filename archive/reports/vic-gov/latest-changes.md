@@ -1,8 +1,5 @@
 # Victorian Government latest changes
 
-Checked: 2026-11-28T08:58:11Z
+Checked: 2026-11-28T21:03:12Z
 
-## MODIFIED
-
-- https://www.vic.gov.au/early-childhood-update-august-2024/disability-inclusion-research-kindergartens
-
+No page changes detected in this run.
