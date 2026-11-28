@@ -2549,3 +2549,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  19 November 2026
  Pagination
 ```
+
+## 2026-11-28T22:33:43Z — changed
+
+- Previous SHA-256: `841fa5504c0ea34fd001671ad145ee236de4d53feedaec3b179678caeae2a79a`
+- New SHA-256: `13208336b667816edad6e9a69f9e8c62c487ba47622b7b67ceacada3934ef8b4`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

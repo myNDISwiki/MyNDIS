@@ -21,3 +21,12 @@ Initial capture. The full initial wording is preserved in `index.html`; it is no
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-11-28T22:33:43Z — changed
+
+- Previous SHA-256: `083c618b4864eb42fbe18820986d6d18ddbb9eaee66a4e25af6ae7fe30c0936d`
+- New SHA-256: `efeec5c480398fc3894023e6ed7caee145b9c965e6cb9e87a3bedfeaa2970487`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.
