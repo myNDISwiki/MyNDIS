@@ -1,5 +1,6 @@
-# Victorian Government latest changes
+# vic-gov latest archive changes
 
-Checked: 2026-11-28T21:03:12Z
+## MODIFIED
 
-No page changes detected in this run.
+- `archive/gov/vic-gov/pages/early-childhood-update-august-2024/disability-inclusion-research-kindergartens/current.html`
+
