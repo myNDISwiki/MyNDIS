@@ -7,7 +7,7 @@
     "https://consultations.health.gov.au/disability-and-carers-group/nfp-ndis-supports/",
     "https://www.health.gov.au/resources/publications/thriving-kids-advisory-group-final-report"
   ],
-  "checked_at": "2026-11-27T01:00:45Z",
+  "checked_at": "2026-11-28T22:46:28Z",
   "status": "partial",
   "fetch_failures": [
     "https://www.health.gov.au/our-work/ndis-legislation-changes: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
@@ -672,7 +672,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/nfp-ndis-supports": {
-      "sha256": "7c5efd96a914e6783c7358b0699edab7687c1ddee8fa58f5dd9feb50b0e51e5c",
+      "sha256": "9dd0258fd30dc7836a988f504bcdd959a4b70ec4016560bae8b3dfa99d7346d6",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/nfp-ndis-supports/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/nfp-ndis-supports",
@@ -680,7 +680,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/nfp-ndis-supports/consult_view": {
-      "sha256": "3ddaf5e9281a14affbb2d88b63c5e0825b04d12616adda22f0862642257efb27",
+      "sha256": "78b14cbaf748199d1ffaa526e12b1cd82659cdd883c080d2e432f158634d9ba2",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/nfp-ndis-supports/consult_view/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/nfp-ndis-supports/consult_view",
@@ -1176,7 +1176,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation": {
-      "sha256": "e35988068963ed2dad5915310c7b6b0030931b3f26c8979161aece97cb259a62",
+      "sha256": "a3bf192ca235a92c59845d4b665ce8aa90bf13fc355197379f97f5360321cbcd",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation",
@@ -1184,7 +1184,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consult_view": {
-      "sha256": "43fbafbb48024f3c8630e30d2cd61e6d46e366270c7839d2fa67f73f7acf5695",
+      "sha256": "6d5ae0981fa3f79ad00877c8b39178d8d3449111e4531fcc40044d7612da5729",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consult_view/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consult_view",
