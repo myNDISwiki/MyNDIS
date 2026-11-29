@@ -1,5 +1,5 @@
 {
-  "bytes": 58745,
+  "bytes": 58746,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/0407ea70ed6ca6afa2a610ef26f9a0b42588a80f64902b682f22daa4231b7c66",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses/outcomes-and-goals/previous-family-and-carer-outcomes-reports",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-11-28T01:31:38Z",
+  "last_changed": "2026-11-28T23:44:48Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses%2Foutcomes-and-goals%2Fprevious-family-and-carer-outcomes-reports",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -162,7 +162,7 @@
   "response_headers": {
     "Last-Modified": "Fri, 27 Nov 2026 02:06:10 GMT"
   },
-  "sha256": "90c6c6773a7c41b0f0aafab8a61d412328cc6dce3a40c7ae1bc6cb236f7b834d",
+  "sha256": "d232d428eda93734abc98f066296578cdd58383509531b0f003610274bb2fca8",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/outcomes-and-goals/previous-family-and-carer-outcomes-reports"
 }

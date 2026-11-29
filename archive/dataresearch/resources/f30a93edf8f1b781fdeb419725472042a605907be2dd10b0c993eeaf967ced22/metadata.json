@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses/market-monitoring/sda-market-information-statement",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-11-28T01:31:38Z",
+  "last_changed": "2026-11-28T23:44:48Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses%2Fmarket-monitoring%2Fsda-market-information-statement",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -161,7 +161,7 @@
   "response_headers": {
     "Last-Modified": "Thu, 26 Nov 2026 05:24:09 GMT"
   },
-  "sha256": "37f6e8bbfb2c95f88ddf29ade2707b8a0c797dceb8b596c6d9f68beeb5d6acd2",
+  "sha256": "deba775a449134efa775525c3473d1a6c17a4797a1e478f648431fa0c668bc97",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/market-monitoring/sda-market-information-statement"
 }
