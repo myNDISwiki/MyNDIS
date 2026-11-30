@@ -1,5 +1,5 @@
 {
-  "bytes": 31401,
+  "bytes": 31400,
   "content_type": "application/pdf",
   "directory": "resources/0fd42980c67a418338faeb0489a7a43b4d708178540d789157dc5e8c40c26188",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4023",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-11-28T23:44:48Z",
+  "last_changed": "2026-11-30T00:07:31Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Cognitive behaviour therapy.pdf\""
   },
-  "sha256": "2ee16f6940d99b29b9517a1a6cd45c89a536f2ed1bd017278a08159e18d520e2",
+  "sha256": "7f910b647b311a0de5d7d1167fd6640051173fa45c41e531f9c931b7dab2e001",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4023"
 }

@@ -1,5 +1,5 @@
 {
-  "bytes": 72057,
+  "bytes": 72059,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/03d1f180c8dfceebaa75402539a279fef2a2572d59f20706f665a6d16b8d766c",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses/outcomes-and-goals/participant-families-and-carer-outcomes-reports",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-11-28T23:44:48Z",
+  "last_changed": "2026-11-30T00:07:31Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses%2Foutcomes-and-goals%2Fparticipant-families-and-carer-outcomes-reports",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -200,7 +200,7 @@
   "response_headers": {
     "Last-Modified": "Thu, 26 Nov 2026 03:18:00 GMT"
   },
-  "sha256": "f3fc04d8adb3d646ac46a119b65c04181b1aa42c2090faeff6744d1a680164c1",
+  "sha256": "e8407c838a43eb4b6b0197ca05104b2ab25163ede2aa6e56c9c38fd21a3e739e",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/outcomes-and-goals/participant-families-and-carer-outcomes-reports"
 }
