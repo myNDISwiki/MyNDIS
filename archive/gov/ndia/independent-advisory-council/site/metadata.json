@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-11-29T22:54:43Z",
+  "checked_at": "2026-12-01T07:18:44Z",
   "id": "ndia-iac-site",
-  "sha256": "a49d66684d91a34983796e6d4b8c2ed2fc9ac353bbcb7168eeb008240750e70f",
+  "sha256": "d3661b099a568ef1a2f9adbc007e5439e3e7743328823ba368ef0faf27f279cd",
   "snapshot_note": "SHA-256 is calculated before credential redaction.",
   "snapshot_redactions": [],
   "title": "NDIS Independent Advisory Council website",

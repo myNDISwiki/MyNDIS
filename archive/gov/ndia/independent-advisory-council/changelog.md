@@ -1198,3 +1198,24 @@ Page bytes changed, but no visible-text change was detected.
 - Visible text lines removed: 0
 
 Page bytes changed, but no visible-text change was detected.
+
+## 2026-12-01T07:18:44Z — changed
+
+- Previous SHA-256: `4eec9e1bd7edff466407f313a7ed7dad3d945863ecbb93160689f5f16c224b00`
+- New SHA-256: `e6e1fb876cb1eea01b24ce9dd026098ae8278e62265ce7182aaf78b1e312c161`
+- Visible text lines added: 1
+- Visible text lines removed: 1
+
+```diff
+--- before
++++ after
+@@ -2,7 +2,7 @@
+ Skip to main content
+ Skip to main navigation
+ Independent Advisory Council
+-26/11/2026, 04:33
++01/12/2026, 04:50
+ Notice
+ We are updating information on this website to reflect
+ new NDIS legislation
+```
