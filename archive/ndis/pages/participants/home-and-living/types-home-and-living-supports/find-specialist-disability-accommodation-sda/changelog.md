@@ -778,3 +778,23 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-01T06:55:15Z — changed
+
+- Previous SHA-256: `fb3af29e5c6f9c312113946068c423759dbcb553f98821029ddc630194bfd740`
+- New SHA-256: `d832be1713b3daf85d3feac998453d37ffb252c3919e188e76bdeeccdffaba07`
+- Visible text lines added: 1
+- Visible text lines removed: 1
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -28,4 +28,4 @@
+ page.
+ SDA finder
+ This page current as of
+-23 November 2026
++30 November 2026
+```

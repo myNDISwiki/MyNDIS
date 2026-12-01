@@ -2454,3 +2454,61 @@ The page bytes changed, but no visible main-content wording change was detected.
 -FOI disclosure log
 -26 November 2026
 ```
+
+## 2026-12-01T06:55:15Z — changed
+
+- Previous SHA-256: `4eef807057922b8d6866164c4e8d48fc4328d7354d3a26a45c5cdb3cc3ff0775`
+- New SHA-256: `ba7c9cb16717a278e6a99a412c2edaf0499a7287ff35c0118de7736c4f4f7aec`
+- Visible text lines added: 20
+- Visible text lines removed: 20
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -5,23 +5,23 @@
+ Save page as PDF
+ Page title
+ Updated
+-FOI disclosure log
+-26 November 2026
+-Early Childhood partner, Miranda, 2228
+-26 November 2026
+-Guide to the NDIS for providers and justice professionals
+-26 November 2026
+-How to help your patient to access the NDIS
+-26 November 2026
+-How to determine whether your patient may be eligible
+-26 November 2026
+-What is supporting evidence
+-26 November 2026
+-What are the NDIS disability requirements
+-26 November 2026
+-How to check your eligibility
+-26 November 2026
+-How to gather evidence
+-26 November 2026
+-How to apply
+-26 November 2026
++What is the support catalogue
++1 December 2026
++What are the NDIS pricing arrangements
++1 December 2026
++Pricing arrangements
++1 December 2026
++Guide to getting paid as a my provider
++1 December 2026
++How to make a claim
++1 December 2026
++Pricing arrangements archive
++1 December 2026
++New pricing schedule – effective 1 December 2026
++1 December 2026
++How to take steps when something is wrong
++1 December 2026
++How to troubleshoot claims and payments
++1 December 2026
++How to support participants as a plan manager
++1 December 2026
+```

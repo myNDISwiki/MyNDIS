@@ -1452,3 +1452,41 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-01T06:55:15Z — changed
+
+- Previous SHA-256: `16cce202ffe7785da3edf5968bb4f28940c118928fd19abdc532b07c8aa00fad`
+- New SHA-256: `4505aa74ca979da38939f2581352690706311607351253c3e563dc9c326c4f76`
+- Visible text lines added: 5
+- Visible text lines removed: 5
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -32,6 +32,11 @@
+ Latest news
+ Category
+ News
++New pricing schedule – effective 1 December 2026
++Date
++1 December 2026
++Category
++News
+ Stronger NDIS claim checks stop millions in suspicious claims
+ Date
+ 25 November 2026
+@@ -40,11 +45,6 @@
+ Improving how people with psychosocial disability apply to the NDIS
+ Date
+ 24 November 2026
+-Category
+-Media release
+-Tougher controls target NDIS fraud as offender jailed
+-Date
+-23 November 2026
+ Read more news
+ Participant experiences
+ Proud gay man and NDIS participant Andy is breaking down barriers around access and inclusion in the queer community and is enjoying a life he chooses to live.
+```

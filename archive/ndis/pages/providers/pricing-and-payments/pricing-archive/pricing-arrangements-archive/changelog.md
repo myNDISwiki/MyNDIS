@@ -704,3 +704,28 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-01T06:55:15Z — changed
+
+- Previous SHA-256: `49305722c6e9e04d07ea0f410ef39dc3012117aaeb988f411187ee11029a02cd`
+- New SHA-256: `376115aceeef88db776080dfc2171fb4e87892580ac8786a2eba3c7f1a733332`
+- Visible text lines added: 4
+- Visible text lines removed: 0
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -20,6 +20,10 @@
+ 2016-17 pricing arrangement archives
+ 2026-27 pricing arrangement archive
+ The NDIS pricing schedule document
++NDIS pricing schedule
++(PDF 1MB) – effective 24 September 2026
++NDIS pricing schedule
++(DOCX 496KB) – effective 24 September 2026
+ NDIS pricing schedule
+ (PDF 1MB) – effective 1 July 2026
+ NDIS pricing schedule
+```

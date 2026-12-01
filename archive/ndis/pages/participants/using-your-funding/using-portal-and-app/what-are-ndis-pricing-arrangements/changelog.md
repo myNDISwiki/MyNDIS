@@ -703,3 +703,64 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-01T06:55:15Z — changed
+
+- Previous SHA-256: `fcf37ec91e7a70bf4facc6f5b10bcbe85adb1831c3e12cb84b5888bcea5ecf84`
+- New SHA-256: `faeb5a149df9e43f2f9b1478bb0b92483e3a0ad9a43ed81d19c86dd7d8c33523`
+- Visible text lines added: 13
+- Visible text lines removed: 8
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -14,18 +14,20 @@
+ 1 - What the NDIS pricing arrangements are
+ 2 - What the NDIS pricing arrangements are for
+ 3 - What the NDIS pricing arrangements are like
+-Update:
+-The Minister for Disability and the National Disability Insurance Scheme has made his first pricing determination for NDIS supports. This is set out in the pricing schedules.
++Update: New pricing schedule – effective 1 December 2026.
++An updated pricing schedule has been released. It includes price changes as part of the Fair Work Commission’s Gender-Based Undervaluation Priority Awards Review and new support items for high support needs plan variations. Learn more about the
++new pricing schedule
++.
+ What the NDIS pricing arrangements are
+-The Minister’s pricing determination sets maximum prices for supports for the 2026-27 financial year.
+-The NDIS pricing schedules set out the maximum prices payable for NDIS supports, including
++The Minister’s pricing determination sets price limits for NDIS supports.
++The NDIS pricing schedules set out the price limits for NDIS supports, including
+ specialist disability accommodation (SDA).
+-The maximum prices in the schedules only apply to NDIA-managed and plan-managed participants.
++The price limits in the schedules only apply to NDIA-managed and plan-managed participants.
+ As per the schedules:
+ we can’t pay a claim for an amount more than the maximum price
+ participants aren’t entitled to a payment if it is more than the maximum price
+ NDIS providers can’t charge more than the maximum price.
+-You and your providers can continue negotiate what is the appropriate and reasonable price for you and your NDIS supports needs up to the maximum price.
++You and your providers can continue to negotiate what is the appropriate and reasonable price for you and your NDIS supports needs up to the maximum price if you are plan or NDIA-managed.
+ What the NDIS pricing arrangements are for
+ We regularly review and make changes to NDIS pricing. We consider things like the business costs of delivering NDIS supports and wages for support workers.
+ NDIS prices need to be fair, based on evidence and sustainable so you can continue to have access to high-quality supports.
+@@ -33,14 +35,17 @@
+ The NDIS pricing schedules
+ Download the NDIS pricing schedules:
+ NDIS pricing schedule
+-(PDF 1MB) – effective 24 September 2026
++(PDF 1MB) – effective 1 December 2026
+ NDIS pricing schedule
+-(DOCX 496KB) – effective 24 September 2026
++(DOCX 496KB) – effective 1 December 2026
+ Download the pricing schedule for specialist disability accommodation (SDA):
+ NDIS pricing schedule for SDA
+ (PDF 1MB) – effective 24 September 2026
+ NDIS pricing schedule for SDA
+ (DOCX 363KB) – effective 24 September 2026
++Previous versions of our pricing documents, including the pricing schedules, can be found in the
++pricing archive
++.
+ Tip: You can ask for help to understand or translate the pricing arrangements.
+ You can get help to navigate the arrangements by talking about them with a family member, friend or someone who helps you with your plan, like your
+ my NDIS contact
+```

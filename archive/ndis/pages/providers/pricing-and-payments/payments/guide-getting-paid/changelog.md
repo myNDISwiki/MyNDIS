@@ -766,3 +766,52 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-01T06:55:15Z — changed
+
+- Previous SHA-256: `763a8cbb5e184d092f932a35df4aa2ede09978e7845cf0c34614e338fb3e5505`
+- New SHA-256: `7b95f56e60a56b40a52d9abe698da8d02b500a5aaddbba0b792318cfaadc1d81`
+- Visible text lines added: 5
+- Visible text lines removed: 6
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -16,12 +16,13 @@
+ 2 - Payment terms
+ 3 - Claims and payment reviews
+ 4 - Your responsibilities when requesting payment
+-Update: New 90-day claiming timeframe starts 1 December 2026.
+-Claims for NDIS supports must be submitted within 90 days of the date the support was delivered from 1 December 2026. Claims submitted more than 90 days after a support is delivered won’t be paid unless exceptional circumstances apply. Learn more about
++Update: New 90-day claiming timeframe now in place.
++Claims submitted more than 90 days after a support is delivered won’t be paid unless exceptional circumstances apply.
++Learn more about
+ what you need to do
+ .
+ Getting paid as a provider
+-You need to submit payment requests within 2 years after an NDIS support has been delivered.
++You need to submit payment requests within 90 days after an NDIS support has been delivered.
+ To make the payment claim, you need the following information:
+ participant name
+ participant reference number or NDIS number
+@@ -52,8 +53,7 @@
+ for claims they submit.
+ Option 3: NDIA-managed
+ You’ll need to submit a payment request through the myplace provider portal if your participant has NDIA-managed funding.
+-Submit claims within 90 days of a support being delivered in full to help avoid processing delays.
+-We’ll do extra checks on claims made more than 90 days after the support is delivered.
++Submit claims within 90 days of a support being delivered. Claims submitted more than 90 days after a support is delivered won’t be paid unless exceptional circumstances apply.
+ We may ask for more information and evidence before the claim can be paid.
+ You also need to be recorded as a my provider before you submit your payment request.
+ Learn
+@@ -79,7 +79,6 @@
+ You’ll have at least 14 days to provide this information. You need to let us know in writing if you need more time.
+ Your claim will be paid within 2 to 3 business days if it is approved.
+ Your claim will be rejected and not paid if it isn’t compliant or valid. We’ll contact you in writing to let you know your claim has been rejected and the reasons why.
+-We may hold the claim for review if you submit a claim more than 90 days after a support has been delivered. The review can take up to 28 days.
+ Only the specific claim under review will remain open if your claim is part of a bulk upload. All other claims will be paid in line with our payment terms.
+ Your responsibilities when requesting payment
+ Make sure your claim details are accurate and in line with the approved funding in the participant's plan when you request a payment.
+```

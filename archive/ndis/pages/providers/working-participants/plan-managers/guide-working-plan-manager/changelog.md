@@ -685,3 +685,94 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-01T06:55:15Z — changed
+
+- Previous SHA-256: `cade40db2c04533ee4918d75555c8364141bd472641e487fdd395ad596f7381c`
+- New SHA-256: `7922e9b1f34f1c25ff807aa60ac3a022aa0516e4fc7973a4be9400cbade3d78d`
+- Visible text lines added: 17
+- Visible text lines removed: 18
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -20,25 +20,23 @@
+ 4 - Access the provider portals
+ 5 - How to get paid
+ 6 - Guide to plan management
+-Update: New 90-day claiming timeframe starts 1 December 2026.
+-Claims for NDIS supports must be submitted within 90 days of the date the support was delivered from 1 December 2026. Claims submitted more than 90 days after a support is delivered won’t be paid unless exceptional circumstances apply. Learn more about
+-what you need to do
+-.
+ Roles and responsibilities of a plan manager
+ A plan manager’s role is to help participants by managing their NDIS funding.
+-Their role relates to plan managed NDIS supports in a participant’s NDIS plan. It doesn’t include support with day-to-day administration or management of the whole plan.
+-Plan managers help participants manage their funding so it’s spent:
++The role relates to plan managed NDIS supports in a participant’s NDIS plan. It doesn’t include support with day-to-day administration or management of the whole plan.
++As a plan manager, you help participants manage their funding so it’s spent:
+ in line with their plan
+ on NDIS supports.
+ Learn more about
+ how plan managers support participants
+ .
+-A plan manager isn’t responsible for helping participants find and connect with providers or community and mainstream supports.
++You aren't responsible for helping participants find and connect with providers or community and mainstream supports.
+ Financial administration
+-The main role of a plan manager is financial administration. They also check claims
++The main role is financial administration. You also check claims
+ meet NDIS integrity and compliance requirements
+ .
++You must submit claims within 90 days of a support being delivered. Claims submitted more than 90 days after a support is delivered won’t be paid unless exceptional circumstances apply.
+ Plan managers:
++check claims are accurate before submitting
+ keep track of a participant’s NDIS spending
+ process invoices
+ pay providers
+@@ -54,33 +52,34 @@
+ using other online resources and websites.
+ Make a service agreement
+ The service agreement outlines:
+-what a plan manager will do
+-how a plan manager will support the participant
++what you'll do
++how you'll support the participant
+ plan management fees.
+-Any plan management fees should line up with
+-the NDIS pricing arrangements and price limits
++Any plan management fees should line up with the
++NDIS pricing schedule
+ .
+ Learn more about how to
+ connect with participants as a plan manager
+ .
+ Access the provider portals
+-Plan managers need to use the my NDIS provider portal and the myplace provider portal to access participant’s plan and budget information.
++You need to use the my NDIS provider portal and the myplace provider portal to access participant’s plan and budget information.
+ Learn more about
+ how to use the provider portals
+ .
+ How to get paid
+-Plan managers can only submit claims when they're
++You can only submit claims when you're
+ connected to a participant and recorded in our system
+ and recorded in our system as the participant’s plan manager.
+-Once recorded, plan managers can submit claims for any period in the participant’s plan, provided they meet
++Once recorded, you can submit claims for any period in the participant’s plan, provided they meet
+ NDIS integrity and compliance requirements
+ .
+-Plan managers need to use the myplace provider portal to submit all claims for payment. learn more about what
++You need to use the myplace provider portal to submit all claims for payment. Learn more about what
+ how to get paid
+ .
+-Plan managers need to be recorded as a
++You need to be recorded as a
+ my provider
+-in the my NDIS provider portal to be paid. Plan managers listed as my providers will generally be paid in 2 to 3 business days.
++in the my NDIS provider portal to be paid. You’ll generally be paid in 2 to 3 business days once recorded as a my provider.
++You should work with the participant if a claim needs to be made from the next funding period, but within 90 days of the support being delivered. This makes sure they can cover their supports until the end of their plan.
+ Learn more about
+ how to be recorded as a my provider
+ .
+```

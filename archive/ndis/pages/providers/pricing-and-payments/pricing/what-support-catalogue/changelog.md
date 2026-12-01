@@ -660,3 +660,26 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-01T06:55:15Z — changed
+
+- Previous SHA-256: `37188c28a27733bc22c0cc6c8765776d4f865e562d7ebae64689ba24ecc098ff`
+- New SHA-256: `1d61b5b4b11c1b2877ffdd99eac26086b0f6dc9cd7bcc6b2ac618ad0542bcddd`
+- Visible text lines added: 1
+- Visible text lines removed: 1
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -19,7 +19,7 @@
+ The NDIS support catalogue
+ Download the NDIS support catalogue:
+ NDIS support catalogue 2026-27
+-(XLSX 125.8 KB)
++(XLSX 125KB)
+ What the support catalogue is for
+ The support catalogue gives information on what we consider to be an appropriate maximum price for each NDIS support item.
+ It also shows which claim type applies to each support item.
+```

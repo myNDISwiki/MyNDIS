@@ -714,3 +714,33 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-01T06:55:15Z — changed
+
+- Previous SHA-256: `5710c0cc2980114d827f203c5398862a84fc35a3cd95c5016dba6b2f64b0c1ce`
+- New SHA-256: `d1216603d0f52acabcd56375768c959ebf5562eb7ae26b4082d56776af9e8c09`
+- Visible text lines added: 2
+- Visible text lines removed: 0
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -24,6 +24,7 @@
+ if you’re recorded as a
+ my provider
+ .
++Submit claims within 90 days of a support being delivered. Claims submitted more than 90 days after a support is delivered won’t be paid unless exceptional circumstances apply, whether you’re recorded as a my provider or not.
+ All claims need to be submitted in the myplace provider portal, except for NDIS
+ replacement supports
+ .
+@@ -65,6 +66,7 @@
+ Why a claim is rejected
+ Your claim may be rejected for one or more reasons.
+ For example, your claim may be rejected if:
++you submitted your claim more than 90 days after the support was delivered
+ you didn’t provide all information we needed to process your claim
+ you made an error in your claim, including:
+ wrong dates
+```

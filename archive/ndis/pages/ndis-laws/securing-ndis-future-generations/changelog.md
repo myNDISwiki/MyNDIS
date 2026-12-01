@@ -871,3 +871,135 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-01T06:55:15Z — changed
+
+- Previous SHA-256: `8ba818af7521ddbc9b6c816c9ad4f8db6af3c4eebb2b6b7dd808dd6fa927ea61`
+- New SHA-256: `cffe96e5b7ef3e12e8522dae978615919a22d6443e22a38dc5c28bc90bb99cde`
+- Visible text lines added: 42
+- Visible text lines removed: 38
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -8,16 +8,36 @@
+ This means there are some changes coming to the NDIS to secure it for the long term. These include who can access the NDIS, how plans are managed, how funding is used and how providers operate.
+ The Governor General signed the new laws on Thursday 20 August. Some changes are now in effect.
+ If a change affects you, we'll let you know what’s happening and when and make sure you have the information and support you need.
+-Right now, you can continue using your plan and supports as usual.
+ Learn more about what the NDIS laws mean in this video or
+ watch our Auslan
+ video:
+ Transcript for '
+ What do the new NDIS laws mean
+ '
++Changes coming soon
++The new laws support a range of reforms that will be introduced over time. We’ll provide you with information about any changes and the support available to help you understand them.
++Record keeping requirements
++Changes will be made to how long participants, providers and nominees must keep records of supports and payments.
++Those periods are:
++3 years for participants
++5 years for nominees
++7 years for providers.
++This helps us make sure claims and payments can be checked and made correctly.
++More information will be provided to explain what records you need to keep and how to meet the requirements.
++It's important to keep records as you may need to repay funding if you can’t show the NDIS funding was used correctly.
++Learn more about
++participant responsibilities
++or
++provider record keeping requirements
++.
++Information gathering powers and civil penalties
++We know the vast majority of participants and providers do the right thing and use NDIS funding appropriately.
++To help protect participants and the NDIS, we’ll have stronger compliance, enforcement and information gathering powers. These powers will mean we can better tackle fraud and non-compliance and respond faster to suspicious behaviour.
++Participants and providers may need to give us information when we ask for it to help us make sure NDIS funding is being used appropriately.
++We may issue a penalty if providers don’t comply with certain requirements under the NDIS laws, like providing information. This helps protect the participants and make sure NDIS funding is used correctly.
+ Changes now in effect
+ Plan reassessments
+-Changes have been made to when and how participants can ask for plan reassessments, before their scheduled reassessment date.
++In August 2026, changes were made to when and how participants can ask for plan reassessments, before their scheduled reassessment date.
+ Only participants, plan nominees or child representatives are now able to ask for this type of plan reassessment.
+ Participants will still be able to ask for a plan reassessment before their reassessment date when there's a significant and ongoing change to:
+ their functional capacity and support needs
+@@ -35,36 +55,9 @@
+ There are no immediate changes to NDIS pricing. Providers can continue to follow the current
+ pricing arrangements
+ .
+-Changes coming soon
+-The new laws support a range of reforms that will be introduced over time. We’ll provide you with information about any changes and the support available to help participants understand them.
+-Record keeping requirements
+-Changes will be made to how long participants, providers and nominees must keep records of supports and payments.
+-Those periods are:
+-3 years for participants
+-5 years for nominees
+-7 years for providers.
+-This helps us make sure claims and payments can be checked and made correctly.
+-More information will be provided to explain what records you need to keep and how to meet the requirements.
+-It's important to keep records as you may need to repay funding if you can’t show the NDIS funding was used correctly.
+-Learn more about
+-participant responsibilities
+-or
+-provider record keeping requirements
+-.
+-Information gathering powers and civil penalties
+-We know the vast majority of participants and providers do the right thing and use NDIS funding appropriately.
+-To help protect participants and the Scheme we’ll have stronger compliance, enforcement and information gathering powers. These powers will mean we can better tackle fraud and non-compliance and respond faster to suspicious behaviour.
+-Participants and providers may need to give us information when we ask for it to help us make sure NDIS funding is being used appropriately.
+-We may issue a penalty if providers don’t comply with certain requirements under the NDIS laws, like providing information. This helps protect the participants and make sure NDIS funding is used correctly.
+-Automated administrative action
+-Computer systems can be used to automate some administrative actions, including claims and payment processing.
+-Oversight and safeguards will apply to all automated actions.
+-People will continue to make decisions that are complex, discretionary, or require judgement, such as on plans.
+-We must publish details of how and where automated systems are used, helping ensure transparency and accountability.
+-Changes from October 2026
+ Support budget reductions
+-Support budgets for social, economic and community participation supports and improved daily living skills will be reduced as participants’ plans are reassessed or renewed.
+-These changes will not impact funding for:
++From October 2026, support budgets for social, economic and community participation supports and improved daily living skills are being reduced as participants’ plans are reassessed or renewed.
++These changes won't impact funding for:
+ help with eating and drinking
+ education supports
+ employment supports
+@@ -76,21 +69,32 @@
+ plan variation pathway
+ will be created for high support needs participants who require 24-hour disability support. These participants will be able to apply for a plan variation within 90 days of a support determination applying to them.
+ If needed, we can increase funding through a plan variation to make sure they can continue to receive the supports that help keep them safe at home.
+-All participants can continue to
+-request a change to their plan
++All participants can continue to request
++a change to their plan
+ where there is a significant change in their functional capacity or circumstances.
+ In the meantime, plans may go up and down as participants’ needs change over time. This is not related to the reform changes.
+ Plan suspensions
+-From 1 October, we have the ability to suspend plans if a participant doesn’t respond to requests for information.
++From October 2026, we have the ability to suspend plans if a participant doesn’t respond to requests for information.
+ This will only happen after we have made reasonable attempts to contact you and ask for the information. By ‘reasonable attempts’, we mean attempting to contact you, your nominee or authorised representative at least 5 times over an 3-4 month period, using your preferred contact method.
+-Changes from December 2026
++Automated administrative action
++Computer systems can be used to automate some administrative actions, including claims and payment processing. Oversight and safeguards apply to all automated actions.
++People will continue to make decisions that are complex, discretionary, or require judgement, such as on plans.
++We must publish details of how and where automated systems are used, helping ensure transparency and accountability.
++Learn more about our
++automated administrative action
++statement.
+ Claiming timeframes
+-Claims must be submitted within 90 days of delivering a support.
++From December 2026, claims must be submitted within 90 days of delivering a support.
++Find out more about the
++new claiming timeframes
++.
+ Changes from February 2027
+ Plan renewals
+-When a plan is due to be reassessed, it will either be reassessed by an NDIA planner or a new plan will be created with the same supports as in the old plan.
++When a plan is due to end, a new plan will be automatically created with the same supports as in the old plan.
+ This is called a ‘plan renewal’ and it will replace the process of ‘plan continuations,’ which we do for many participants.
+-Unspent funds from the previous plan won’t be carried over.
++Renewed plans will include any
++support budget reductions
++that may apply. Unspent funds from the previous plan won’t be carried over.
+ Reasonable and necessary supports
+ We’ll have new criteria to consider when we decide what are reasonable and necessary supports to fund in new participants’ plans.
+ There’ll be clearer guidelines around what a parent is expected to provide for a child with disability, including supervision, personal care, transport, emotional support and behavioural support.
+```

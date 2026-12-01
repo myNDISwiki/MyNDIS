@@ -715,3 +715,25 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-01T06:55:15Z — changed
+
+- Previous SHA-256: `dea31542f7720ec55e3b5775410e5df8f1a32e5458fdfe4d35cd478733373de5`
+- New SHA-256: `0e1c7763a88ecd82b891a5d2682e3ab70ec125874ff341bc683085eb308b04a5`
+- Visible text lines added: 1
+- Visible text lines removed: 0
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -161,6 +161,7 @@
+ or
+ NDIA-managed
+ ).
++Submit claims promptly within 90 days of a support being delivered.
+ Learn more about
+ how to get paid
+ .
+```

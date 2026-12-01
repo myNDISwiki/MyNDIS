@@ -696,3 +696,91 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-01T06:55:15Z — changed
+
+- Previous SHA-256: `efce99e6aa508878ddefcf159759955be8b0e8a6b7cfa82ce1ff0dc96665b01b`
+- New SHA-256: `3d814fb8bab036a6a7eead785d1c6ead975f2a32c8a8b3884618ff0d14189a20`
+- Visible text lines added: 25
+- Visible text lines removed: 23
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -19,14 +19,14 @@
+ 4 - Step 4: What to check if your claim is rejected
+ 5 - Step 5: If you need more support
+ Step 1: Make sure you have read all the information on claims and payments
+-We know that sometimes a payment or claim might not get processed, so we have resources to help.
+-Read our
++We know sometimes a payment or claim might not get processed, so we have resources to help.
++Learn more on our
+ guide to getting paid
+ and
+ how to make a payment request
+-to learn more.
++.
+ Step 2: Follow the claims and payments checklist
+-We have a checklist that will help you understand the claims and payments process.
++The checklist helps you understand the claims and payments process.
+ Things to check include:
+ Have you been
+ recorded as a my provider
+@@ -34,33 +34,35 @@
+ Have you confirmed the management type of the funding is correct?
+ Have you confirmed the budget still has funding available to support your claim?
+ Have you confirmed the claim dates fit within the correct plan?
+-Have you confirmed that your claim aligns with the
+-NDIS pricing arrangements and limits
+-?
+-Have you confirmed that the claim was not a duplicate?
++Does it align with
++guidance on appropriate prices
++for NDIS supports?
++Have you confirmed the claim wasn’t a duplicate?
++Have you submitted your claim within 90 days of the date the support was delivered?
+ Claims and payments checklist
+-Download the Claims and payments checklist pdf file
+-- PDF 171.82 KB
+-Download the Claims and payments checklist docx file
+-- DOCX 294.1 KB
++Download the claims and payments checklist:
++Claims and payments checklist (PDF 171.82 KB)
++Claims and payments checklist (DOCX 294.1KB)
+ Step 3: When to cancel a claim
+-If you make a mistake with a payment request, you can cancel the claim, when it is “pending” or “paid”.
+-You can follow the
++You can cancel a claim when it is “pending” or “paid” if you make a mistake with a payment request.
++Follow the
+ myplace portal step-by-step guide
+ to cancel your claim.
++You won’t be able to correct claim details or amount through the myplace provider portal if you cancel a pending or paid claim more than 90 days after the support was delivered.
++You’ll need to raise a claim and payment enquiry through the my NDIS provider portal for us to review if you need to correct the claim.
+ Step 4: What to check if your claim is rejected
+-If a claim is rejected, you will see advice in the myplace provider portal. The error message will show the reason why the claim has not been processed.
++You’ll see advice in the myplace provider portal if a claim is rejected. The error message will show the reason why the claim hasn’t been processed.
+ Most claim payment errors can be corrected by you in the myplace provider portal.
+ For example:
+ administrative errors like wrong dates
+-a duplicate claim missing banking or ABN details
+-the claim includes a unit price that is more than the maximum price.
+-Your claim may also be rejected if you are claiming for NDIA-managed funding and you aren’t recorded as a my provider.
+-If your claim is rejected, or you receive an error message, you can refer to the bulk payments request self-help guide for more information:
+-Download the Bulk payment request self-help guide for providers pdf file
+-- PDF 1.93 MB
+-Download the Bulk payment request self-help guide for providers docx file
+-- DOCX 3.34 MB
++a duplicate claim
++missing banking or ABN details
++Your claim may also be rejected if you’re claiming for NDIA-managed funding and you aren’t recorded as a my provider.
++Bulk payment request self-help guide for providers
++You can refer to the bulk payments request self-help guide for more information if your claim is rejected or you receive an error message.
++Download the bulk payment request self-help guide for providers:
++Bulk payment request self-help guide (PDF 1.93MB)
++Bulk payment request self-help guide for providers (DOCX 3.34MB)
+ Step 5: If you need more support
+ If you have followed the above steps and still need support, you can:
+ raise a claim and payment enquiry through the my NDIS provider portal
+```

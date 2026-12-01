@@ -644,3 +644,25 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-01T06:55:15Z — changed
+
+- Previous SHA-256: `6848482c9cc4203a906b7f4df3796ce4e8b826ed5f86c169c4ae2bcb7e348cc9`
+- New SHA-256: `eb156edd8eebad8002f096b42d6e2e3f6a32b971336126d2828f4c0a6acd93aa`
+- Visible text lines added: 1
+- Visible text lines removed: 0
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -23,6 +23,7 @@
+ non-compliance
+ look like.
+ We understand sometimes people make mistakes. It’s important to ask for help when something has gone wrong so we can fix mistakes.
++Claims must be submitted within 90 days of the date the support was delivered so it's important to act as soon as possible if you've made a mistake with a claim.
+ Step 2: Gather your information
+ When gathering information to help us fix an error or mistake, please think about:
+ Who made the mistake – you, a provider, nominee or someone else?
+```

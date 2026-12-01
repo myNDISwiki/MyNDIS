@@ -653,3 +653,42 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-01T06:55:15Z — changed
+
+- Previous SHA-256: `998404e9aea94bb495150c5cfeecca05c246d9c2b5c92015d05cffff32557964`
+- New SHA-256: `0f9eca3644152bf53eea578ba631204fbf5a7a5d30e3f8362fa435112c706d67`
+- Visible text lines added: 6
+- Visible text lines removed: 3
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -20,6 +20,10 @@
+ 4 - Step 4: Make a claim
+ 5 - Step 5: Enter your claim information
+ 6 - Step 6: Keep a record of your claims
++Update: New 90-day claiming timeframe now in place.
++Claims submitted more than 90 days after a support is delivered won’t be paid unless exceptional circumstances apply. Learn more about
++what you need to do
++.
+ Step 1: Get prepared
+ You need to have the following information ready before making a claim:
+ date your support began and the date it ended
+@@ -36,11 +40,10 @@
+ upload evidence from a computer file or a photo
+ claim multiple NDIS supports from one provider if they are in the same support category
+ use the same invoice more than once for several claims.
+-Self-managed participants can’t claim:
++Self-managed participants can’t make a claim:
++more than 90 days after a support was delivered
+ for more than one NDIS support category in any one claim
+ from more than one provider in any one claim.
+-Tip: You have 2 years to submit claims for payment.
+-You must make a claim within 2 years after an NDIS support has been delivered to you.
+ Step 2: Choose which platform to use
+ There are 3 platforms available to make a claim. You only need to claim through one platform. The 3 platforms are:
+ my NDIS participant portal
+```

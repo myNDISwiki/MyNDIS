@@ -967,3 +967,28 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-01T06:55:15Z — changed
+
+- Previous SHA-256: `cab5f3d2c43bb5fdb8d5658a64a994f12c70cdb182e97ad6e42f3fd9841cc736`
+- New SHA-256: `b4a6c5286ef7354fae348af26f554760eed44bbbe68ed7c44fe57386ba03bcf7`
+- Visible text lines added: 1
+- Visible text lines removed: 3
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -117,9 +117,7 @@
+ (DOCX 444KB)
+ Your plan
+ Your plan
+-(PDF 548KB)
+-Your plan
+-(DOCX 107KB)
++(DOCX 144KB)
+ Reviewing a decision
+ Reviewing our decisions
+ Reviewing our decisions
+```

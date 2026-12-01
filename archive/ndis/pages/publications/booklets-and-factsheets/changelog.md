@@ -1148,3 +1148,29 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-01T06:55:15Z — changed
+
+- Previous SHA-256: `3c44a1808df084b9c00234a9051260c4f11de33640a632379b493a2d8fdc5b5c`
+- New SHA-256: `512f687c42a6ce6502514a6bc7f26ee5987e24aff42b649ccfc9bc139e58dd45`
+- Visible text lines added: 2
+- Visible text lines removed: 2
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -49,9 +49,9 @@
+ (ZIP 3KB)
+ Early connections
+ Factsheet: Early connections
+-(PDF 201KB)
++(PDF 198KB)
+ Factsheet: Early connections
+-(DOCX 291KB)
++(DOCX 290KB)
+ Applying to the NDIS
+ Applying to the NDIS
+ Factsheet: Applying to the NDIS
+```

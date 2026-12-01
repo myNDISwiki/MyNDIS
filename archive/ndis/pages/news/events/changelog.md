@@ -2446,3 +2446,56 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-01T06:55:15Z — changed
+
+- Previous SHA-256: `76a999c77a4880b48a1ae092b05621b6965ab0cc856c4ffc6ca068dd3daa5097`
+- New SHA-256: `bbfc5e857d57c523c61a1a890f939372134fff8aba38462b17b60492dd942566`
+- Visible text lines added: 7
+- Visible text lines removed: 9
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -12,7 +12,7 @@
+ To filter, select an option and press the Apply button. Page will reload automatically.
+ Event Category
+ Community Engagement
+-(8)
++(7)
+ Early Childhood
+ (2)
+ General information
+@@ -37,16 +37,8 @@
+ Event date
+ December 2026
+ (8)
+-November 2026
+-(1)
+ Search
+ Search
+-Category
+-Community Engagement
+-Understanding the NDIS webinar - Ways of managing your NDIS funding
+-There are different ways you can manage the funding in your NDIS plan. Understanding your options can help you decide how you want your supports to be managed and what works best for you.
+-Event Date
+-Thursday, 26 November 2026
+ Category
+ Community Engagement
+ Consultation
+@@ -93,6 +85,12 @@
+ Thursday, 10 December 2026
+ Event address
+ Mount Gambier , SA 5290
++Category
++Provider Engagement
++SDA Vacancy Payments Webinar
++Are you a Specialist Disability Accommodation (SDA) provider? Join us for a webinar covering the key things you need to know about SDA Vacancy payments as an SDA provider.
++Event Date
++Thursday, 10 December 2026
+ Pagination
+ 1
+ 2
+```

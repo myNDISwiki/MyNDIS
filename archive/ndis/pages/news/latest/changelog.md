@@ -2567,3 +2567,61 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-01T06:55:15Z — changed
+
+- Previous SHA-256: `841fa5504c0ea34fd001671ad145ee236de4d53feedaec3b179678caeae2a79a`
+- New SHA-256: `ca5a570aee67135db3b37d87d0b09044a7a981b82a65059ae729131df4fec117`
+- Visible text lines added: 9
+- Visible text lines removed: 7
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -56,7 +56,7 @@
+ Media statements
+ (5)
+ News
+-(346)
++(347)
+ Notification
+ (47)
+ News State or Territory
+@@ -77,6 +77,8 @@
+ WA
+ (29)
+ News date
++December 2026
++(1)
+ November 2026
+ (14)
+ October 2026
+@@ -363,6 +365,12 @@
+ Search
+ Category
+ News
++New pricing schedule – effective 1 December 2026
++The updated pricing schedule includes price changes as part of the Fair Work Commission’s Gender-Based Undervaluation Priority Awards Review.
++Date
++1 December 2026
++Category
++News
+ Planned system updates 28 November – 3 December 2026
+ There are three upcoming multi-system updates. Planned outages allow us to update and improve our systems.
+ Date
+@@ -391,12 +399,6 @@
+ The NDIA has updated our public data, now current as at 30 September 2026.
+ Date
+ 23 November 2026
+-Category
+-Provider news
+-Help shape the Provider Newsletter
+-Don’t currently subscribe to the Provider Newsletter? We’d like to hear from you.
+-Date
+-19 November 2026
+ Pagination
+ 1
+ 2
+```

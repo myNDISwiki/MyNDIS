@@ -749,3 +749,62 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-01T06:55:15Z — changed
+
+- Previous SHA-256: `0d6830b0496ec611ab4e5214c2737467d8bfdab27002a70c19bde5890d1864df`
+- New SHA-256: `64091af032cf5fb07eb910c07e14433304885fbeed5df1d88cd3e57aa68fc96f`
+- Visible text lines added: 13
+- Visible text lines removed: 8
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -12,24 +12,26 @@
+ On this page:
+ 1 - The NDIS pricing schedules
+ 2 - Other pricing and claiming guidance documents
+-Update:
+-The Minister for Disability and the National Disability Insurance Scheme has made his first pricing determination for NDIS supports. This is set out in the pricing schedules.
++Update: New pricing schedule – effective 1 December 2026.
++An updated pricing schedule has been released. It includes price changes as part of the Fair Work Commission’s Gender-Based Undervaluation Priority Awards Review and new support items for high support needs plan variations. Learn more about the
++new pricing schedule
++.
+ The NDIS pricing schedules
+-The Minister’s pricing determination sets maximum prices for supports for the 2026-27 financial year.
+-The NDIS pricing schedules set out the maximum prices payable for NDIS supports, including
++The Minister’s pricing determination sets price limits for NDIS supports.
++The NDIS pricing schedules set out the price limits payable for NDIS supports, including
+ specialist disability accommodation (SDA).
+-The maximum prices in the schedules only apply to NDIA-managed and plan-managed participants.
++The price limits in the schedules only apply to NDIA-managed and plan-managed participants.
+ As per the schedules:
+ we can’t pay a claim for an amount more than the maximum price limits
+ NDIS providers can’t charge more than the maximum price limits
+ participants aren’t entitled to a payment if it is more than the maximum price.
+ The NDIS pricing schedules outline support item numbers and names, and the national, remote and very remote maximum prices.
+-The NDIS pricing schedule 2026-27
++The NDIS pricing schedule
+ Download the NDIS pricing schedules:
+ NDIS pricing schedule
+-(PDF 1MB) – effective 24 September 2026
++(PDF 1MB) – effective 1 December 2026
+ NDIS pricing schedule
+-(DOCX 496KB) – effective 24 September 2026
++(DOCX 496KB) – effective 1 December 2026
+ NDIS pricing schedule for SDA 2026-27
+ Download the pricing schedule for SDA:
+ NDIS pricing schedule for SDA
+@@ -38,6 +40,9 @@
+ (DOCX 363KB) – effective 24 September 2026
+ Other pricing and claiming guidance documents
+ We will shortly publish updated pricing and claiming guidance documents.
++Other previous versions of our pricing documents, including the pricing schedules, can be found in the
++pricing archive
++.
+ Pricing arrangements and price limits for 2025-26
+ Download the NDIS pricing arrangements and price limits:
+ NDIS pricing arrangements and price limits 2025–26
+```

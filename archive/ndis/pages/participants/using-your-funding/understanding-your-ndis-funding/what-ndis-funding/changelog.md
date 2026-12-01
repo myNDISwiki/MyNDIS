@@ -785,3 +785,29 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-01T06:55:15Z — changed
+
+- Previous SHA-256: `e06421eb69b00061fbe7c96a7b82809541d9152ebd354db996d54dd432914c99`
+- New SHA-256: `50f2f8a073ef704275555821a39753b50ae4daa3348f094e96a9633067fcd9d6`
+- Visible text lines added: 2
+- Visible text lines removed: 1
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -74,9 +74,10 @@
+ you have enough funding to cover the supports needed for that period and in the rest of your plan
+ you and your providers agree to claim in the next funding period
+ your provider agrees to wait for their payment until your next funding period.
++You must submit this claim within 90 days after the support was delivered.
+ Funding will roll over to the next funding period within the same plan if you don’t use all your funding in a funding period.
+ Delaying claims
+-You may choose to delay your claim until the next funding period. Delaying claims will reduce the amount of funding you have to use in that funding period. Make sure you submit your claim within the required timeframe after receiving the support.
++You may choose to delay your claim until the next funding period. Delaying claims will reduce the amount of funding you have to use in that funding period. Make sure you submit your claim within 90 days after receiving the support.
+ If you claim from the next funding period, you should:
+ review your service agreement and delivery schedule with your providers
+ adjust the service agreement or delivery schedule to make sure you can cover your supports until the end of your plan.
+```

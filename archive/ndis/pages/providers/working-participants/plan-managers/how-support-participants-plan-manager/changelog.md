@@ -538,3 +538,36 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-01T06:55:15Z — changed
+
+- Previous SHA-256: `05c928b81039b3d7d8c106a6c8bf80c91ffefb21b98a39cca369aeae8a6c98a8`
+- New SHA-256: `e4e706d877156b2a6316a614143a761b78dad11977cbf0427024d4d5b7905dc9`
+- Visible text lines added: 3
+- Visible text lines removed: 1
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -55,7 +55,9 @@
+ You may be able to claim for NDIS supports when this happens.
+ You can claim their NDIS supports in the next funding period if:
+ the participant and their providers agree to claim in the next funding period
++the claim is submitted within 90 days after the support was delivered
+ the participant has enough funding to cover the supports needed for that period and in the rest of their plan.
++Your claim may exceed the 90-day claiming period, if a claim is delayed.
+ If a claim is made from the next funding period, you should work with the participant to:
+ review the service agreement and delivery schedule
+ adjust the service agreement or delivery schedule to make sure they can cover their supports until the end of their plan.
+@@ -85,7 +87,7 @@
+ submitting an enquiry through our
+ service hub
+ .
+-If you want to end your relationship with a participant, it can be done in the provider portals. You need to give participants 28 days’ notice. This should be outlined in the
++You can end your relationship with a participant in the provider portals. You need to give participants 28 days’ notice. This should be outlined in the
+ service agreement
+ . You also need to continue to meet their obligations until the relationship ends.
+ Main navigation sidebar
+```

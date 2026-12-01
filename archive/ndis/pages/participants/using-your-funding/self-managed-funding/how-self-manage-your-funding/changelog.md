@@ -739,3 +739,27 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-01T06:55:15Z — changed
+
+- Previous SHA-256: `b40a979c4d9bffba36de5a8a35999f4bf6951c804c21cfff00f674da646ae25d`
+- New SHA-256: `51c37cf34772288f38a75286708c5ea496c150eae638e78deba21b959a09668d`
+- Visible text lines added: 1
+- Visible text lines removed: 2
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -68,8 +68,7 @@
+ You must keep records of how you spend your NDIS funds. Records can show that you've spent your funding in line with the supports in your plan and made the correct claims.
+ You should keep records such as receipts, invoices, payroll records, dates and any notes you have about a particular support you received for 5 years.
+ We review claims before and after we pay them.
+-You should submit a claim as soon as possible after receiving an NDIS support.
+-We may hold a claim for review if you submit it more than 90 days after the support is delivered. The review may take up to 28 days.
++You must submit claims within 90 days of a support being delivered.
+ We may ask you to provide evidence of the NDIS support you’ve received to make sure it matches your claim or payment request.
+ We check that funds are being spent on NDIS supports and in line with your plan.
+ You can choose to keep track of payments by keeping hard copies or digital versions of your records, but your records need to have:
+```

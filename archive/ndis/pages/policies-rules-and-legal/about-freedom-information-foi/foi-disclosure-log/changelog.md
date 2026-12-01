@@ -2492,3 +2492,37 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-01T06:55:15Z — changed
+
+- Previous SHA-256: `bbeb8348e5da7aadc31c35799f74325e18f5ee7f47dd67bc82d2c286ea07df71`
+- New SHA-256: `a071b341c5384716b7db813466ece11d13b6183f2dae0c31b6c02f1daa2f46af`
+- Visible text lines added: 8
+- Visible text lines removed: 1
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -744,6 +744,13 @@
+ I-CAN v6 Workshop 1 - Cognitive Disability and Communication Support Needs – released in full
+ I-CAN v6 Workshop 2 - Physical Disability – released in full
+ I-CAN v6 Workshop 3 Psychosocial Disability – released in full
++FOI 25/26-3358
++29/07/2026
++Data request – Participant count for those with primary / secondary disability - Autism and Intellectual Disability in each state
++– 1 January 2026 to 31 March 2026.
++FOI 25/26-3358 (PDF 143KB)
++1 document released in full.
++•    S17 - Data - Participant Count - primary / secondary Disability - Autism and Intellectual Disability - Q3 2026
+ FOI 25/26-3456
+ 24/07/2026
+ From 18 March 2026, documents issued as Fraud Fusion Taskforce Operation Armchair
+@@ -9258,4 +9265,4 @@
+ .
+ 2 documents released in full.
+ This page current as of
+-27 November 2026
++1 December 2026
+```
