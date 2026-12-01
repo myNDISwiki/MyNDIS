@@ -1,0 +1,22 @@
+{
+  "bytes": 6275678,
+  "content_type": "application/pdf",
+  "directory": "resources/ce33c4a2215019134e060efb0c580b521df3326c83350a420d6ac147c1df9b4a",
+  "embeds": [],
+  "files": [
+    "content.bin"
+  ],
+  "final_url": "https://dataresearch.ndis.gov.au/media/4634/download?attachment=",
+  "first_seen": "2026-12-01T08:37:35Z",
+  "kind": "file",
+  "last_changed": "2026-12-01T08:37:35Z",
+  "links": [],
+  "response_headers": {
+    "Content-Disposition": "attachment; filename=Psychosocial-Access-Practice-Review-Summary-Easy-read.pdf",
+    "ETag": "\"1796018721:dtagent10349261020121938+8L7\"",
+    "Last-Modified": "Mon, 30 Nov 2026 06:05:20 GMT"
+  },
+  "sha256": "433b8c6899306fba6414fbdec69e8728a24aad2c1a232702cbbf37e4d874dce4",
+  "status": "active",
+  "url": "https://dataresearch.ndis.gov.au/media/4634/download?attachment="
+}

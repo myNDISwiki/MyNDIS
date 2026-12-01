@@ -86,3 +86,41 @@ No visible wording change; HTML bytes changed.
 SHA-256: `720b77d9e7f863e37092805163ddcf59a49093c66fa53832b096be759b019ff1`
 
 No visible wording change; HTML bytes changed.
+
+## 2026-12-01T08:37:35Z — changed
+
+SHA-256: `2088506bbb33393e1bf36431624c083a22f16248259a2c6cdd01325cb777f920`
+
+```diff
+--- before
++++ after
+@@ -86,6 +86,10 @@
+ (PDF 156KB)
+ Psychosocial Access Practice Review - Summary
+ (DOCX 73KB)
++Psychosocial Access Practice Review - Summary - Easy read
++(PDF 6MB)
++Psychosocial Access Practice Review - Summary - Easy read
++(DOCX 38KB)
+ What we found:
+ Our analysis found two key themes. These themes highlight specific challenges in the access process and NDIA practices for applicants with psychosocial disability.
+ Theme 1: Evidence to support access applications
+@@ -101,7 +105,7 @@
+ Simplifying public-facing guidance to help people with psychosocial disability know what information to give us when they apply.
+ Supporting NDIA staff, skills and practice to enhance decision-making quality and consistency.
+ Contact us if you have any questions regarding these reports:
+-Participant Outcome, Evidence and Evaluation Branch
++Participant Outcomes, Evidence and Evaluation Branch
+ Email:
+ [email protected]
+ Main navigation sidebar
+@@ -162,7 +166,7 @@
+ Self-management research
+ Support for researchers
+ This page current as of
+-26 November 2026
++30 November 2026
+ Social Menu
+ Facebook
+ (External website)
+```

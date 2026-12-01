@@ -1,5 +1,5 @@
 {
-  "bytes": 63788,
+  "bytes": 63785,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/edece03b8108d6f206cae9bd5f055a1314d0448668db3c87027346fb3b3bb185",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation/evidence-helps-us-improve-ndis/evaluation-ndis-supports-lists-and-shorter-funding-periods",
   "first_seen": "2026-09-24T15:10:44Z",
   "kind": "page",
-  "last_changed": "2026-11-30T00:07:31Z",
+  "last_changed": "2026-12-01T08:37:35Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation%2Fevidence-helps-us-improve-ndis%2Fevaluation-ndis-supports-lists-and-shorter-funding-periods",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -157,9 +157,9 @@
     "https://www.youtube.com/user/DisabilityCare"
   ],
   "response_headers": {
-    "Last-Modified": "Thu, 26 Nov 2026 04:50:41 GMT"
+    "Last-Modified": "Mon, 30 Nov 2026 09:23:20 GMT"
   },
-  "sha256": "ca8bad80710f1fd1a5a024852b179980f2371ba326c5edc97a252afcd51bb918",
+  "sha256": "6fee2a844eedd95c64669c6a5a2d00d8998675f0798cd8e1ad494e1bdf8c6827",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/research-and-evaluation/evidence-helps-us-improve-ndis/evaluation-ndis-supports-lists-and-shorter-funding-periods"
 }

@@ -1,5 +1,5 @@
 {
-  "bytes": 58662,
+  "bytes": 59293,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/f863b2843c0c832bf929bb80bb140600bf349c402279e38420d6a70a65f2961d",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation/decision-making-access-and-planning/practice-review-psychosocial-disability-and-ndia-access",
   "first_seen": "2026-11-24T04:03:31Z",
   "kind": "page",
-  "last_changed": "2026-11-30T00:07:31Z",
+  "last_changed": "2026-12-01T08:37:35Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation%2Fdecision-making-access-and-planning%2Fpractice-review-psychosocial-disability-and-ndia-access",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -54,6 +54,8 @@
     "https://dataresearch.ndis.gov.au/languages",
     "https://dataresearch.ndis.gov.au/media/4632/download?attachment=",
     "https://dataresearch.ndis.gov.au/media/4633/download?attachment=",
+    "https://dataresearch.ndis.gov.au/media/4634/download?attachment=",
+    "https://dataresearch.ndis.gov.au/media/4635/download?attachment=",
     "https://dataresearch.ndis.gov.au/modules/contrib/cacheflush/css/cacheflush.menu.css?tozbwt=",
     "https://dataresearch.ndis.gov.au/modules/contrib/search_api_autocomplete/css/search_api_autocomplete.css?tozbwt=",
     "https://dataresearch.ndis.gov.au/print/pdf/node/4087",
@@ -145,9 +147,9 @@
     "https://www.youtube.com/user/DisabilityCare"
   ],
   "response_headers": {
-    "Last-Modified": "Thu, 26 Nov 2026 03:20:14 GMT"
+    "Last-Modified": "Mon, 30 Nov 2026 06:21:16 GMT"
   },
-  "sha256": "720b77d9e7f863e37092805163ddcf59a49093c66fa53832b096be759b019ff1",
+  "sha256": "2088506bbb33393e1bf36431624c083a22f16248259a2c6cdd01325cb777f920",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/research-and-evaluation/decision-making-access-and-planning/practice-review-psychosocial-disability-and-ndia-access"
 }

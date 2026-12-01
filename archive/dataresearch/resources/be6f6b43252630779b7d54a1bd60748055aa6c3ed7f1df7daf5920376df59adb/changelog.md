@@ -784,3 +784,21 @@ No visible wording change; HTML bytes changed.
 SHA-256: `3c28ed96b4771200af3d3aeff9901264d69103b97741b9d379a2e4fd2ee70592`
 
 No visible wording change; HTML bytes changed.
+
+## 2026-12-01T08:37:35Z — changed
+
+SHA-256: `b94ed5eaf35ba4f3226c275e7aceb6f113b127c842c6f005fed0a9733eeb11f8`
+
+```diff
+--- before
++++ after
+@@ -63,7 +63,7 @@
+ Page title
+ Updated
+ Practice review into psychosocial disability and NDIA access
+-26 November 2026
++30 November 2026
+ Gender
+ 24 November 2026
+ First Nations
+```

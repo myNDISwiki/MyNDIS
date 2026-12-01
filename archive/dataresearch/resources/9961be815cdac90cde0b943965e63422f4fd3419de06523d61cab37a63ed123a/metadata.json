@@ -1,5 +1,5 @@
 {
-  "bytes": 59829,
+  "bytes": 59826,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/9961be815cdac90cde0b943965e63422f4fd3419de06523d61cab37a63ed123a",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation/evidence-helps-us-improve-ndis",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-11-30T00:07:31Z",
+  "last_changed": "2026-12-01T08:37:35Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation%2Fevidence-helps-us-improve-ndis",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -142,9 +142,9 @@
     "https://www.youtube.com/user/DisabilityCare"
   ],
   "response_headers": {
-    "Last-Modified": "Thu, 26 Nov 2026 04:28:48 GMT"
+    "Last-Modified": "Mon, 30 Nov 2026 06:33:22 GMT"
   },
-  "sha256": "c21c4be052d8d21a9deec24ffbe1685c88d327766d3405fbb15074ef411d0a83",
+  "sha256": "c6536959460db82585a21f272386bfab841c3b2c50c2205e0678461545f1c8b2",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/research-and-evaluation/evidence-helps-us-improve-ndis"
 }

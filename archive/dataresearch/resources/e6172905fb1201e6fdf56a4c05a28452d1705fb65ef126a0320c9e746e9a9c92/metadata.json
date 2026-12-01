@@ -1,5 +1,5 @@
 {
-  "bytes": 63714,
+  "bytes": 63709,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/e6172905fb1201e6fdf56a4c05a28452d1705fb65ef126a0320c9e746e9a9c92",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses/participant-dashboards/stroke",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-11-30T00:07:31Z",
+  "last_changed": "2026-12-01T08:37:35Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses%2Fparticipant-dashboards%2Fstroke",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -176,9 +176,9 @@
     "https://www.youtube.com/user/DisabilityCare"
   ],
   "response_headers": {
-    "Last-Modified": "Thu, 26 Nov 2026 04:18:11 GMT"
+    "Last-Modified": "Mon, 30 Nov 2026 07:10:43 GMT"
   },
-  "sha256": "9905dc0919164fc8212d01cbe940372fc28c2b94ce77e1da31684e3bf9670287",
+  "sha256": "b278f984794efd713d48d20744d74d831730b8479e85c29db6df3eb136373d43",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/participant-dashboards/stroke"
 }

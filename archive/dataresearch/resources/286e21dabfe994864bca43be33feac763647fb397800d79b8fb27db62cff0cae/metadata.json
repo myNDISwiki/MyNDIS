@@ -1,5 +1,5 @@
 {
-  "bytes": 33520,
+  "bytes": 33517,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/286e21dabfe994864bca43be33feac763647fb397800d79b8fb27db62cff0cae",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/public-data-sharing/data-disclaimer",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-11-30T00:07:31Z",
+  "last_changed": "2026-12-01T08:37:35Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fpublic-data-sharing%2Fdata-disclaimer",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -103,9 +103,9 @@
     "https://www.youtube.com/user/DisabilityCare"
   ],
   "response_headers": {
-    "Last-Modified": "Thu, 26 Nov 2026 04:36:28 GMT"
+    "Last-Modified": "Mon, 30 Nov 2026 06:49:38 GMT"
   },
-  "sha256": "acfe126488e4c54d564a19a9cea33fdbb989a5eb64ef7a47686ef8444d2a846e",
+  "sha256": "998ef4267a88f9e20108788d947fe9ad73b1f068ea08a0e0beea5660d99b0dcf",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/public-data-sharing/data-disclaimer"
 }

@@ -1,5 +1,5 @@
 {
-  "bytes": 56449,
+  "bytes": 56445,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/bb17b7d8a4843b122bca2312ed661ce3dbf3e6d555055e61f5ccf326e19bfc9a",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses/outcomes-and-goals/health-and-wellbeing-ndis-participants-and-their-families-and-carers",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-11-30T00:07:31Z",
+  "last_changed": "2026-12-01T08:37:35Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses%2Foutcomes-and-goals%2Fhealth-and-wellbeing-ndis-participants-and-their-families-and-carers",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -160,9 +160,9 @@
     "https://www.youtube.com/user/DisabilityCare"
   ],
   "response_headers": {
-    "Last-Modified": "Thu, 26 Nov 2026 03:24:25 GMT"
+    "Last-Modified": "Mon, 30 Nov 2026 07:08:58 GMT"
   },
-  "sha256": "99cfd5f0498d10d916ebfad3a678d6ff49e1d480518a07af7117551d3aa9eb4f",
+  "sha256": "14e50e1c1860a6a730a774804fab5586ba53354b425f0bacd080fd102a0c0b5c",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/outcomes-and-goals/health-and-wellbeing-ndis-participants-and-their-families-and-carers"
 }
