@@ -1,8 +1,5 @@
 # Victorian Government latest changes
 
-Checked: 2026-11-30T09:58:49Z
+Checked: 2026-12-01T03:59:02Z
 
-## MODIFIED
-
-- https://www.vic.gov.au/early-childhood-school-closures
-
+No page changes detected in this run.
