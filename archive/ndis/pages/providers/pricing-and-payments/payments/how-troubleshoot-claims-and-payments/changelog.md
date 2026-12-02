@@ -784,3 +784,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  If you have followed the above steps and still need support, you can:
  raise a claim and payment enquiry through the my NDIS provider portal
 ```
+
+## 2026-12-02T13:55:00Z — changed
+
+- Previous SHA-256: `3d814fb8bab036a6a7eead785d1c6ead975f2a32c8a8b3884618ff0d14189a20`
+- New SHA-256: `d3ae1c2b0daf5e9f029bf407c007c9d231adbeefaacc8fb6364fb8d11b9c43b6`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

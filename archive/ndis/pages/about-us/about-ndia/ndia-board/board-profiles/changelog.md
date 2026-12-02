@@ -734,3 +734,30 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-02T13:55:00Z — changed
+
+- Previous SHA-256: `cc4599481ca160a46f262c11ccc416b13dcd74bc9577b52a38b0530c36504d1a`
+- New SHA-256: `956b49754f32a5f50bac4d99833ea775de0fcae4fe9f595832a83f79a7cfedc2`
+- Visible text lines added: 6
+- Visible text lines removed: 0
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -74,6 +74,12 @@
+ Dr Galbally was made a Companion of the Order of Australia in 1990 and was awarded a Centenary Medal in 2003.
+ Qualifications: Bachelor of Economics (Monash University), Diploma of Education (Monash University), Doctor of Science, honoris causa (RMIT) and Doctor of Social Science degree, honoris causa (RMIT).
+ Member: People and Outcomes Committee.
++Mr Glenn Keys AO
++Mr Glenn Keys AO is a business leader, board director and disability advocate. He was an inaugural member of the Board of the National Disability Insurance Agency (NDIA), serving from July 2013 to December 2022 during the establishment and national rollout of the National Disability Insurance Scheme (NDIS). He chaired the Board’s ICT Committee and later served on its ICT and Digital Committee. His return to the Board was announced in October 2026.
++Mr Keys is the father of an adult son with Down syndrome and has longstanding experience supporting his son’s independence, employment and participation in community life. He is the founder and Chair of Project Independence, a not-for-profit that helps people with intellectual disability build equity in their homes over time while developing independent living skills. Project Independence has established 30 homes across three Canberra sites.
++Mr Keys previously served on the ACT Disability Reference Group and the ACT NDIS Expert Panel, advising on disability policy and the implementation of the NDIS in the ACT. He also chaired Special Olympics ACT and Region.
++He is the co-founder and Executive Chair of Aspen Medical, an Australian healthcare services company operating internationally. He has experience in corporate governance, financial oversight and large-scale healthcare service delivery.
++Mr Keys was appointed an Officer of the Order of Australia in 2017 for distinguished service to the ACT community through disability support programs and to business and commerce through his advocacy for corporate social responsibility. He was the 2015 ACT Australian of the Year.
+ Main navigation sidebar
+ About
+ About the NDIA
+```

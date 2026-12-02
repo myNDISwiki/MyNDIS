@@ -907,3 +907,12 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-02T13:55:00Z — changed
+
+- Previous SHA-256: `b5519c7741514b5239d017e8be2e4f1408d00fc6cab373ec41f654c9ec886f87`
+- New SHA-256: `07fe7fce9bcf9ff5526182dccf87448b48c74afa6b741cff6397239a283fd8c5`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

@@ -35,9 +35,9 @@
     "https://www.ndis.gov.au/about-us/about-ndia/independent-advisory-council": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/about-us/about-ndia/independent-advisory-council/index.html",
-      "sha256": "d2dc508f169112a9127633c8bb5fa60e7900155076ccfbe1a9a8608231af9864",
+      "sha256": "7eed09820c7ec1bfb25e8570856abcd7b65e3fe297b5858c96ec8ab01b3cd637",
       "status": "active"
     },
     "https://www.ndis.gov.au/about-us/about-ndia/ndia-board": {
@@ -51,17 +51,17 @@
     "https://www.ndis.gov.au/about-us/about-ndia/ndia-board/board-national-disability-insurance-agency": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/about-us/about-ndia/ndia-board/board-national-disability-insurance-agency/index.html",
-      "sha256": "a3bb67f057443fc1260d5d62d8b437ede3193b7a75fafacf588e6231f7e8a755",
+      "sha256": "ddb5cdd7447501d4ca03240a86f9b07e7d589e963714753ef9c01f3d8f3d371f",
       "status": "active"
     },
     "https://www.ndis.gov.au/about-us/about-ndia/ndia-board/board-profiles": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/about-us/about-ndia/ndia-board/board-profiles/index.html",
-      "sha256": "cc4599481ca160a46f262c11ccc416b13dcd74bc9577b52a38b0530c36504d1a",
+      "sha256": "956b49754f32a5f50bac4d99833ea775de0fcae4fe9f595832a83f79a7cfedc2",
       "status": "active"
     },
     "https://www.ndis.gov.au/about-us/about-ndia/organisational-structure": {
@@ -83,9 +83,9 @@
     "https://www.ndis.gov.au/about-us/access-information": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/about-us/access-information/index.html",
-      "sha256": "6c4e7d54940add83aeae5d7f40614ce3a48a2baf96e644f3168ee7e54962b3ce",
+      "sha256": "e4f05ae48a636d7477a2b06e2454095263e9747b32a074fb954f1758b8a14efd",
       "status": "active"
     },
     "https://www.ndis.gov.au/about-us/careers-ndia": {
@@ -115,9 +115,9 @@
     "https://www.ndis.gov.au/about-us/careers-ndia/career-pathways/graduate-program": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/about-us/careers-ndia/career-pathways/graduate-program/index.html",
-      "sha256": "08cb2dfc7c0d6376418ff9309333075e9da25ccc62a8e256e1c29ceb303e26d9",
+      "sha256": "e9bf9b28d5f6c7f145b1e0adff56101aa78cd35b80561294c3edbbcf18fbe3d0",
       "status": "active"
     },
     "https://www.ndis.gov.au/about-us/careers-ndia/career-pathways/graduate-program/meet-our-graduates": {
@@ -155,17 +155,17 @@
     "https://www.ndis.gov.au/about-us/careers-ndia/inclusive-workplace/candidates-disability": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/about-us/careers-ndia/inclusive-workplace/candidates-disability/index.html",
-      "sha256": "012302df6a484f5a0817536fd6fbbaa4f3df5b4d3aa0e66d22475ef45e16db7d",
+      "sha256": "6bb04d59d2b9a6768d0d29edb389486613e5ea874a68cfe01feaac799684e877",
       "status": "active"
     },
     "https://www.ndis.gov.au/about-us/careers-ndia/inclusive-workplace/culturally-and-linguistically-diverse-cald-candidates": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/about-us/careers-ndia/inclusive-workplace/culturally-and-linguistically-diverse-cald-candidates/index.html",
-      "sha256": "300312d31bf542489adefc20ffceda680110f4b6cbdd0453999afecf88c0b7c5",
+      "sha256": "b499d87572a8dded1e687dcd4c66de1ed0c13ca45c6866a08c2cbfd25e1139f2",
       "status": "active"
     },
     "https://www.ndis.gov.au/about-us/careers-ndia/inclusive-workplace/first-nations-candidates": {
@@ -259,9 +259,9 @@
     "https://www.ndis.gov.au/about-us/policies/public-interest-disclosure-procedures": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/about-us/policies/public-interest-disclosure-procedures/index.html",
-      "sha256": "34784a8a225e9fdc742eb4c831334b6359cbebbf99451a13eea4975ec4aab8b1",
+      "sha256": "97f9ac69484dc52840f516c834eb657fbb7f4df40c21776588986db60d76bf31",
       "status": "active"
     },
     "https://www.ndis.gov.au/about-us/reference-group-updates/mental-health-sector-reference-group": {
@@ -324,33 +324,33 @@
     "https://www.ndis.gov.au/about-us/sharing-information/access-information": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/about-us/sharing-information/access-information/index.html",
-      "sha256": "6b8737a29031407446b48569739a267a4f042fe7ff07bbd25e7245fb9c22ae50",
+      "sha256": "172100c1aed873b3b35af12b12156f7379d502cc16619b9c90b1bcaabb0420a9",
       "status": "active"
     },
     "https://www.ndis.gov.au/about-us/sharing-information/how-complete-information-access-request": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/about-us/sharing-information/how-complete-information-access-request/index.html",
-      "sha256": "e15febfbc95149665f87c1664fc2d7bb42750997cb0928fb1a595d58cb529164",
+      "sha256": "526cdeb8c7b06ea77fd9eba863b07194a8b733ab8b9dbc162b6d99abd2ce8afd",
       "status": "active"
     },
     "https://www.ndis.gov.au/about-us/sharing-information/how-give-consent": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/about-us/sharing-information/how-give-consent/index.html",
-      "sha256": "963e412c4907e8ca1785173348543486bff9e9d19f8cddad19b3c781fa839d0c",
+      "sha256": "30bda7237755eea423293bafd8bac2cb1890dd0fefaa7c4cd9051f1fd6b88f09",
       "status": "active"
     },
     "https://www.ndis.gov.au/about-us/sharing-information/participant-information-access-request-form": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/about-us/sharing-information/participant-information-access-request-form/index.html",
-      "sha256": "e324564185ab5fafe4a3d9f398475a04c51f4b3c0266cb643d70c84e5b49b153",
+      "sha256": "feac6e36bc68363e868a400d8c3e9428127cd6c583b9fdba83e9669ae7bf1afb",
       "status": "active"
     },
     "https://www.ndis.gov.au/about-us/sharing-information/what-consent": {
@@ -364,9 +364,9 @@
     "https://www.ndis.gov.au/about-us/sharing-information/what-information-we-can-share": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/about-us/sharing-information/what-information-we-can-share/index.html",
-      "sha256": "3e22c7c81c9f77317716cf7393337b9bdd9b4ae7be28572d7f9e2b38a6324d1e",
+      "sha256": "5d4a563e9ce654d7b4e877ec9dc52a0ef6798f14fabf927086659e15d6ea222c",
       "status": "active"
     },
     "https://www.ndis.gov.au/about-us/strategies": {
@@ -644,9 +644,9 @@
     "https://www.ndis.gov.au/contact/feedback-and-enquiries/how-give-feedback": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/contact/feedback-and-enquiries/how-give-feedback/index.html",
-      "sha256": "39eb91e9bfa69c975d57ce98ed9f58e90ce797e9bc7834a6c8466c048e8091b1",
+      "sha256": "bea99e4be3f8da1ebc126a75f436b4f221ee5e7e3ae7cff4723bf0043e0791ce",
       "status": "active"
     },
     "https://www.ndis.gov.au/contact/feedback-and-enquiries/language-interpreting-services": {
@@ -660,9 +660,9 @@
     "https://www.ndis.gov.au/contact/feedback-and-enquiries/media-enquiries": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/contact/feedback-and-enquiries/media-enquiries/index.html",
-      "sha256": "dc29c597ea6b1b425052f65a23b5a6821c38e289d28a08405a828cc4cfebc5b9",
+      "sha256": "fdecc8ee70c24ca0c8a5cf7512262a2db06ac126cfb54f07c76ced2dcf2962ce",
       "status": "active"
     },
     "https://www.ndis.gov.au/contact/feedback-and-enquiries/ndis-logo-guidelines": {
@@ -732,9 +732,9 @@
     "https://www.ndis.gov.au/contact/find-us/ndis-each-state/south-australia": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/contact/find-us/ndis-each-state/south-australia/index.html",
-      "sha256": "ebda718fae39a4bded0f6dab9c00cf12c3a9ddfb2a772eacb90c0c9631069e87",
+      "sha256": "293cf2ae04bff0564a11eaca924fa0d1523724a63086d09e3779a6b9792c95bd",
       "status": "active"
     },
     "https://www.ndis.gov.au/contact/find-us/ndis-each-state/tasmania": {
@@ -748,9 +748,9 @@
     "https://www.ndis.gov.au/contact/find-us/ndis-each-state/victoria": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/contact/find-us/ndis-each-state/victoria/index.html",
-      "sha256": "4bf0b0f58681aca67b2e3402c1beab6e99567a53ea95f8143e30f838bf049e66",
+      "sha256": "c9cc81a63066fdd372ecaa3abdf90c21b153236226a1e361d77f673d912a7369",
       "status": "active"
     },
     "https://www.ndis.gov.au/contact/find-us/ndis-each-state/western-australia": {
@@ -764,9 +764,9 @@
     "https://www.ndis.gov.au/contact/locations": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/contact/locations/index.html",
-      "sha256": "dc8d42ab8bc85fbc7a543af882e60abfd74aa03a76d90290f4c0820fd2d60b14",
+      "sha256": "5d05b59c25f81c04d602839c91cb69b8b27fa2fbf175ee6596cd4faa1851bdca",
       "status": "active"
     },
     "https://www.ndis.gov.au/contact/other-support": {
@@ -780,9 +780,9 @@
     "https://www.ndis.gov.au/contact/other-support/family-violence-and-mental-health": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/contact/other-support/family-violence-and-mental-health/index.html",
-      "sha256": "87dde2d674c3e25308383c5d5a5a0be19aed77e392c4779a313f35ae1cf7bcbb",
+      "sha256": "941a1d5d95ab44e92c85c23b43651cc9b2fd5e008b4f20ecfcffebfa92ca60b1",
       "status": "active"
     },
     "https://www.ndis.gov.au/contact/other-support/ndis-and-bushfire-and-emergency-support": {
@@ -868,9 +868,9 @@
     "https://www.ndis.gov.au/governance/debt-management-and-recovery": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/governance/debt-management-and-recovery/index.html",
-      "sha256": "bd534bc752cb83b6a9ae960236a4c3ac936654749c919f329b737639f5c09a7b",
+      "sha256": "8c7fe5c2005dcbf81ab3c5c7df33f9fd7389a96ffb5e3bd614f0bf05d3fcb0b3",
       "status": "active"
     },
     "https://www.ndis.gov.au/governance/fraud-and-non-compliance": {
@@ -932,9 +932,9 @@
     "https://www.ndis.gov.au/grants-and-projects/coordinated-funding-proposals": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/grants-and-projects/coordinated-funding-proposals/index.html",
-      "sha256": "a6e283492b1e8d2a8505c57b773ca07ab52be2d590417821f4b8194a2209452b",
+      "sha256": "6bd41da53cafd28cf28c0b703a131669f58d38953cb4f0147a7d1d37c8415524",
       "status": "active"
     },
     "https://www.ndis.gov.au/grants-and-projects/funded-projects": {
@@ -956,9 +956,9 @@
     "https://www.ndis.gov.au/grants-and-projects/how-coordinated-funding-proposals-work": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/grants-and-projects/how-coordinated-funding-proposals-work/index.html",
-      "sha256": "8a804a24252c41beb77ed6fe0dfe19f04cf6b249a68422f418479ead2970d774",
+      "sha256": "92ed20d26fadc44a24d967a32391281bf28b2c98d50b599c8abf9c7c879def9b",
       "status": "active"
     },
     "https://www.ndis.gov.au/grants-and-projects/information-linkages-and-capacity-building-ilc": {
@@ -988,17 +988,17 @@
     "https://www.ndis.gov.au/grants-and-projects/procurement-and-grants-guidance": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/grants-and-projects/procurement-and-grants-guidance/index.html",
-      "sha256": "e6bd5c9a6ea773296ada42ad298e92e6aa5c2a3bb2cd23cd6335f044e582a3c6",
+      "sha256": "ebf855f2bf9f19af67267b052f3270723b44c6850a35a15cf01800b9c929ebff",
       "status": "active"
     },
     "https://www.ndis.gov.au/grants-and-projects/quality-supports-program": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/grants-and-projects/quality-supports-program/index.html",
-      "sha256": "62867dddde128e287bb0065e4a833ec8e321afb2bcfcd8003bd0736388abd460",
+      "sha256": "b9eb5e8c4a051ff1f0efc451d8ba0644b6b6dcd76749ec94c4dd41f74f8e378b",
       "status": "active"
     },
     "https://www.ndis.gov.au/languages": {
@@ -1092,9 +1092,9 @@
     "https://www.ndis.gov.au/news/media": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/news/media/index.html",
-      "sha256": "7b9c6585a886ecbdd067c1779a76727ffb1cde3e9f2947d96f08136b51136c9c",
+      "sha256": "f62dac7a2857db332ba866098eba22fc19e9de7fc9989a59f901b051631cf5bf",
       "status": "active"
     },
     "https://www.ndis.gov.au/news/media-releases": {
@@ -1140,9 +1140,9 @@
     "https://www.ndis.gov.au/participants/assistive-technology/animal-supports/dog-guide-provider-list": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/participants/assistive-technology/animal-supports/dog-guide-provider-list/index.html",
-      "sha256": "136f2fb5539fedbbb530de92be433b165f0b1a4c5a4c3bfa9578174fc8b59959",
+      "sha256": "9659d08410f27a9fb71ae277b34d5be08fc5ac8a460a6377cf124bde13a45441",
       "status": "active"
     },
     "https://www.ndis.gov.au/participants/assistive-technology/animal-supports/how-ask-funding-assistance-animals": {
@@ -1597,25 +1597,25 @@
     "https://www.ndis.gov.au/participants/creating-plan/compensation/ndis-compensation-calculator": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/participants/creating-plan/compensation/ndis-compensation-calculator/index.html",
-      "sha256": "1faf991f6baa8e3f9f6f5fca20402bbfee096330e6f8b9c4c446dfd43d19e838",
+      "sha256": "90cc0ee2f78d3ba5fe21226bc6233fe0abe051d43482e0f51fd82b55f55c0296",
       "status": "active"
     },
     "https://www.ndis.gov.au/participants/creating-plan/compensation/what-compensation": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/participants/creating-plan/compensation/what-compensation/index.html",
-      "sha256": "37fc46311c91ea3f7abef363bc23eb62f4f82b1038be06e167f1b4dfafb83c04",
+      "sha256": "7fa775dd235161a33919a1c9607dd688514d24a7752769552cda9aef87a31c34",
       "status": "active"
     },
     "https://www.ndis.gov.au/participants/creating-plan/compensation/what-statutory-scheme": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/participants/creating-plan/compensation/what-statutory-scheme/index.html",
-      "sha256": "0771328205d6bfb8a0e62cc67407ca15f92fa7670f961e43c455f8fea8c2c6cf",
+      "sha256": "1a46d1e244915a59d03e87ac3f6c6bfdfbecaeff0436871f9655f926e1699ed4",
       "status": "active"
     },
     "https://www.ndis.gov.au/participants/creating-plan/creating-your-first-plan": {
@@ -1917,9 +1917,9 @@
     "https://www.ndis.gov.au/participants/life-transitions/transitioning-other-systems/guide-residential-aged-care": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/participants/life-transitions/transitioning-other-systems/guide-residential-aged-care/index.html",
-      "sha256": "9a1082426afd3469f1c4a5c6d74f7c643614be137da015ce52239dd7a6a398a5",
+      "sha256": "b426675afa735611a2dbb832b014968259ccb189b57bb4a8b34088157b617ee2",
       "status": "active"
     },
     "https://www.ndis.gov.au/participants/life-transitions/transitioning-other-systems/guide-your-hospital-stay": {
@@ -2310,9 +2310,9 @@
     "https://www.ndis.gov.au/participants/working-providers/finding-providers/continence-provider-list": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/participants/working-providers/finding-providers/continence-provider-list/index.html",
-      "sha256": "718a3eff513dd8a482d3424ea1cf0bfdb31e4058af99493a661ddfbad8b2b425",
+      "sha256": "76466d8504a709d00c96fa05d4ce9302a993110c780e321c3005930f99caecbf",
       "status": "active"
     },
     "https://www.ndis.gov.au/participants/working-providers/finding-providers/how-find-and-choose-provider": {
@@ -2590,25 +2590,25 @@
     "https://www.ndis.gov.au/policies-rules-and-legal/about-freedom-information-foi/foi-disclosure-log": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/policies-rules-and-legal/about-freedom-information-foi/foi-disclosure-log/index.html",
-      "sha256": "a071b341c5384716b7db813466ece11d13b6183f2dae0c31b6c02f1daa2f46af",
+      "sha256": "259b5dcfcabf9e3841b425e8e7a8cbc8766ac4aa415635d8c33b426985dba309",
       "status": "active"
     },
     "https://www.ndis.gov.au/policies-rules-and-legal/about-freedom-information-foi/freedom-information-foi": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/policies-rules-and-legal/about-freedom-information-foi/freedom-information-foi/index.html",
-      "sha256": "e74404cbf99a3115fcd7884a67ce891738b77c79eb77b6067979a7f730567668",
+      "sha256": "342ea1e68aef2749ab20590bb97c20f75e57487214bd143487a54690bd38e7d2",
       "status": "active"
     },
     "https://www.ndis.gov.au/policies-rules-and-legal/about-freedom-information-foi/information-publication-scheme": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/policies-rules-and-legal/about-freedom-information-foi/information-publication-scheme/index.html",
-      "sha256": "b5519c7741514b5239d017e8be2e4f1408d00fc6cab373ec41f654c9ec886f87",
+      "sha256": "07fe7fce9bcf9ff5526182dccf87448b48c74afa6b741cff6397239a283fd8c5",
       "status": "active"
     },
     "https://www.ndis.gov.au/policies-rules-and-legal/legal": {
@@ -2630,25 +2630,25 @@
     "https://www.ndis.gov.au/policies-rules-and-legal/legal/how-serve-court-orders": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/policies-rules-and-legal/legal/how-serve-court-orders/index.html",
-      "sha256": "8ed757c2b6cf6fd9ac9d9eabefa72d9bc05f329a6c8cbf334512b6af3a193979",
+      "sha256": "539c7bfa689da46e257b76447792769aba6c15566e199aa7896c19b723708bb4",
       "status": "active"
     },
     "https://www.ndis.gov.au/policies-rules-and-legal/legal/legal-matters": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/policies-rules-and-legal/legal/legal-matters/index.html",
-      "sha256": "157febd19007632aa9d4f7d82f4da1b60ae12d3516ff5756f7879210fb7df67e",
+      "sha256": "a7091dacb36cbb83e898f4a97b709d1cb3a979aae23625ba30617711543fabd4",
       "status": "active"
     },
     "https://www.ndis.gov.au/policies-rules-and-legal/legal/our-model-litigant-guidelines": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/policies-rules-and-legal/legal/our-model-litigant-guidelines/index.html",
-      "sha256": "38ff5e9e3585aca3157be2f71dea35c340294964e526866f82517fc7523e9848",
+      "sha256": "1125bb9a3be93729d6954e95caa341b463fc760c309fc258c802e73c8ecac7e6",
       "status": "active"
     },
     "https://www.ndis.gov.au/policies-rules-and-legal/legal/senate-order-12-indexed-list-departmental-or-agency-files": {
@@ -2670,9 +2670,9 @@
     "https://www.ndis.gov.au/policies-rules-and-legal/policy": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/policies-rules-and-legal/policy/index.html",
-      "sha256": "96f32f21aa1f4543ea5cd780ba03981b3abd18047a0bd335d06ddb1e6ce6a65e",
+      "sha256": "0e6bfb85dc2bc49360f25ed21f76dc2df8ffe67eb1bb6c5c8648ee79ff17090b",
       "status": "active"
     },
     "https://www.ndis.gov.au/policies-rules-and-legal/policy/aps-code-conduct-procedures": {
@@ -2718,9 +2718,9 @@
     "https://www.ndis.gov.au/policies-rules-and-legal/policy/vulnerability-disclosure-policy": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/policies-rules-and-legal/policy/vulnerability-disclosure-policy/index.html",
-      "sha256": "68e3c4ca3e1227e343f839c24ffd61b604b59568204bb5593ee398d2e9e8b0c3",
+      "sha256": "8f25682964895d093b242646c18058ff486c97f10e8cb08db023905c06b23a88",
       "status": "active"
     },
     "https://www.ndis.gov.au/policies-rules-and-legal/using-our-websites-and-social-media": {
@@ -2758,9 +2758,9 @@
     "https://www.ndis.gov.au/policies-rules-and-legal/using-our-websites-and-social-media/privacy": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/policies-rules-and-legal/using-our-websites-and-social-media/privacy/index.html",
-      "sha256": "f4c9fdb7a066cd9dd53a2ee79388f5a11bad56daf1f8028c8a5a52d877e86b2c",
+      "sha256": "c68ea8e323349a2ff21efc477855978fd6a374b9180e0e01f72af2e60b441a4b",
       "status": "active"
     },
     "https://www.ndis.gov.au/policies-rules-and-legal/using-our-websites-and-social-media/social-media-terms-use": {
@@ -2814,9 +2814,9 @@
     "https://www.ndis.gov.au/providers/home-and-living-providers/home-and-living-providers/how-help-alternative-options-residential-aged-care": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/providers/home-and-living-providers/home-and-living-providers/how-help-alternative-options-residential-aged-care/index.html",
-      "sha256": "7d987fc13d89bc826122bcfa76828939c10921224268802622d4d8a8e4a7f31c",
+      "sha256": "55a30543077b8d0da3260b6c61da54850b13b2e084ade41983692564b50f5a19",
       "status": "active"
     },
     "https://www.ndis.gov.au/providers/home-and-living-providers/home-modifications": {
@@ -2862,17 +2862,17 @@
     "https://www.ndis.gov.au/providers/home-and-living-providers/specialist-disability-accommodation-sda-tools/find-specialist-disability-accommodation-sda-assessor": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/providers/home-and-living-providers/specialist-disability-accommodation-sda-tools/find-specialist-disability-accommodation-sda-assessor/index.html",
-      "sha256": "496eda10629880e132a79fd362430ac604eba55fe617e452b9224e0584adb6b4",
+      "sha256": "91d686d9fcc1094ebba28d890f874639d5d2219752bc5c8405b1259307a9ba16",
       "status": "active"
     },
     "https://www.ndis.gov.au/providers/home-and-living-providers/specialist-disability-accommodation-sda-tools/specialist-disability-accommodation-sda-design-standards": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/providers/home-and-living-providers/specialist-disability-accommodation-sda-tools/specialist-disability-accommodation-sda-design-standards/index.html",
-      "sha256": "a36b31cc22d623c7ac8c7a4ecbfa91c4eb8fa44c0734f62b7f26b58d8d6ed161",
+      "sha256": "4b2bbac40ba5b3ab1d5078e4f69eaaa93138d21a6c8897e0c3576e4fd1ac8718",
       "status": "active"
     },
     "https://www.ndis.gov.au/providers/home-and-living-providers/specialist-disability-accommodation-sda-tools/specialist-disability-accommodation-sda-pricing-arrangements": {
@@ -2886,9 +2886,9 @@
     "https://www.ndis.gov.au/providers/home-and-living-providers/specialist-disability-accommodation-sda-tools/specialist-disability-accommodation-sda-pricing-review": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/providers/home-and-living-providers/specialist-disability-accommodation-sda-tools/specialist-disability-accommodation-sda-pricing-review/index.html",
-      "sha256": "71728cf58b8ec682751772a4749046f3576c476b14219a00c1d3c556b16c3b50",
+      "sha256": "b1a37b5bba92ad7213539e7dcb0298ee97474121f0e841af10a843856dfb473f",
       "status": "active"
     },
     "https://www.ndis.gov.au/providers/home-and-living-providers/specialist-disability-accommodation-sda-tools/what-specialist-disability-accommodation-sda-demand-data": {
@@ -2918,9 +2918,9 @@
     "https://www.ndis.gov.au/providers/home-and-living-providers/specialist-disability-accommodation-sda/how-manage-specialist-disability-accommodation-sda-vacancies": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/providers/home-and-living-providers/specialist-disability-accommodation-sda/how-manage-specialist-disability-accommodation-sda-vacancies/index.html",
-      "sha256": "fa3ef06406c09a6ebdb83fdd4534282de22daae4ad70f3a4b717c0412c9185ad",
+      "sha256": "1ed524ccabc7d2a614d38245cf9122c5387f993170d5ae1c43004e8c405d76e6",
       "status": "active"
     },
     "https://www.ndis.gov.au/providers/home-and-living-providers/specialist-disability-accommodation-sda/how-provide-onsite-shared-support": {
@@ -2934,9 +2934,9 @@
     "https://www.ndis.gov.au/providers/home-and-living-providers/specialist-disability-accommodation-sda/investment-specialist-disability-accommodation-sda": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/providers/home-and-living-providers/specialist-disability-accommodation-sda/investment-specialist-disability-accommodation-sda/index.html",
-      "sha256": "3d2d26af033b3c48158a87fb5a8468c466cf90504d785f9c5ba366235f824651",
+      "sha256": "4c7c18ca0e552c37aa667719f4f7cbfe002e23136188689a8a9a88a53c1112ce",
       "status": "active"
     },
     "https://www.ndis.gov.au/providers/home-and-living-providers/support-live-independently": {
@@ -3038,9 +3038,9 @@
     "https://www.ndis.gov.au/providers/pricing-and-payments/payments/how-troubleshoot-claims-and-payments": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/providers/pricing-and-payments/payments/how-troubleshoot-claims-and-payments/index.html",
-      "sha256": "3d814fb8bab036a6a7eead785d1c6ead975f2a32c8a8b3884618ff0d14189a20",
+      "sha256": "d3ae1c2b0daf5e9f029bf407c007c9d231adbeefaacc8fb6364fb8d11b9c43b6",
       "status": "active"
     },
     "https://www.ndis.gov.au/providers/pricing-and-payments/payments/what-manual-payment-review": {
@@ -3102,9 +3102,9 @@
     "https://www.ndis.gov.au/providers/pricing-and-payments/pricing/pricing-updates": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/providers/pricing-and-payments/pricing/pricing-updates/index.html",
-      "sha256": "5796e04ac27f1b8d5ea81b253d801e01974743a1c0b6b942f1628f3905cf5c83",
+      "sha256": "fa786578d5d0a3582bdb2453b91704c7c11c828453a7ce2f1a53fd07bfdf9704",
       "status": "active"
     },
     "https://www.ndis.gov.au/providers/pricing-and-payments/pricing/what-annual-pricing-review-apr": {
@@ -3166,17 +3166,17 @@
     "https://www.ndis.gov.au/providers/working-participants/assistive-technology-providers/how-prepare-evidence-participants-assistive-technology-assessment": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/providers/working-participants/assistive-technology-providers/how-prepare-evidence-participants-assistive-technology-assessment/index.html",
-      "sha256": "c4e6f6ef99ec298ef51d5d2e9dc4f8bac7912fe3bbdf00f83aac38b952946a8f",
+      "sha256": "6aa9d9d2cd310497bb89a7a6e96b1ace83c7ef8f3a06f6f9691d189713a05450",
       "status": "active"
     },
     "https://www.ndis.gov.au/providers/working-participants/assistive-technology-providers/how-provide-assistive-technology-participants": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/providers/working-participants/assistive-technology-providers/how-provide-assistive-technology-participants/index.html",
-      "sha256": "35203cf43355f3eb223ec3275161c27b42fbc75e46ba53d6fbb251855b0e14d2",
+      "sha256": "7bd3ee24eb48d46e24000663f6a9d3f3320989b549d8936fc50cb71185b0645c",
       "status": "active"
     },
     "https://www.ndis.gov.au/providers/working-participants/early-childhood-providers": {
@@ -3206,9 +3206,9 @@
     "https://www.ndis.gov.au/providers/working-participants/employment-providers/employment-provider-reports": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/providers/working-participants/employment-providers/employment-provider-reports/index.html",
-      "sha256": "56644078a266f25a6cb69ed5c35f9004fc2427877d6ed2680fa80227c7db9700",
+      "sha256": "d1d6bb9e4bcc6a0e646d21e2d8c3f2b74fcf3f437454dac144389e7f73c6d7da",
       "status": "active"
     },
     "https://www.ndis.gov.au/providers/working-participants/employment-providers/guide-providing-employment-supports": {
@@ -3222,9 +3222,9 @@
     "https://www.ndis.gov.au/providers/working-participants/employment-providers/how-report-employment-outcomes": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/providers/working-participants/employment-providers/how-report-employment-outcomes/index.html",
-      "sha256": "d8106e572ec58eccfa0e9d872fb23f61a241e4a4ba521d6210521dce9d156914",
+      "sha256": "ecb1a8cc63f061ea251a0f38f8a497ba8aa90cd5a7b455b58b7eb09dd87bc3b5",
       "status": "active"
     },
     "https://www.ndis.gov.au/providers/working-participants/gps-and-health-professionals": {
@@ -3424,9 +3424,9 @@
     "https://www.ndis.gov.au/providers/working-provider/provider-responsibilities/how-access-interpreting-services-participants": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/providers/working-provider/provider-responsibilities/how-access-interpreting-services-participants/index.html",
-      "sha256": "a73fe067da985064a577b56bdd49c363ab578958875d6b3824d26196c38bc25f",
+      "sha256": "6a3b379c308101de029588901292551f73c5bb948adca1866eb4711b4e9a1f0a",
       "status": "active"
     },
     "https://www.ndis.gov.au/providers/working-provider/provider-responsibilities/how-do-right-thing-provider": {
@@ -3448,9 +3448,9 @@
     "https://www.ndis.gov.au/providers/working-provider/provider-responsibilities/what-are-responsibilities-provider": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/providers/working-provider/provider-responsibilities/what-are-responsibilities-provider/index.html",
-      "sha256": "7638945f4dc7224590f36aa8cefafa4f69981a33158d67af20ad7d2e4cbf601f",
+      "sha256": "a9aed183d944318e0b284f7c9a2f29d4cf2e2fb35fd912968e3e9dd1f4dc8d2e",
       "status": "active"
     },
     "https://www.ndis.gov.au/providers/working-provider/provider-responsibilities/what-conflict-interest": {
@@ -3496,9 +3496,9 @@
     "https://www.ndis.gov.au/providers/working-provider/using-provider-portals/how-connect-our-systems": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/providers/working-provider/using-provider-portals/how-connect-our-systems/index.html",
-      "sha256": "3591583e661ba21859d64b3deb5c3f803ec60601b300a43f219d1b944c7b6395",
+      "sha256": "613bdaed95d70a945f3528247cc0a52b4c32b774678f4514e83d5cabc684a179",
       "status": "active"
     },
     "https://www.ndis.gov.au/providers/working-provider/using-provider-portals/how-use-provider-portals": {
@@ -3824,9 +3824,9 @@
     "https://www.ndis.gov.au/reference-groups/co-design-advisory-group": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/reference-groups/co-design-advisory-group/index.html",
-      "sha256": "d719f263e520eac9f1bd11bd47cb1cb149541dfb5afdfc044c606519a1b77762",
+      "sha256": "9bbff246b42ac7254df258b8656ca2cfdeb0df6161964a56ec61e221315b6fc8",
       "status": "active"
     },
     "https://www.ndis.gov.au/reference-groups/disability-representative-and-carer-organisations": {
@@ -3864,9 +3864,9 @@
     "https://www.ndis.gov.au/reference-groups/participant-reference-group": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/reference-groups/participant-reference-group/index.html",
-      "sha256": "bb302a4d12803fe2e5b3dadc10a6efe342da00d75bfaeeb707fffd31b9538d11",
+      "sha256": "980f9b534e21ccb18cb938349d20387eabc337c35bb990b76c9d6addbaf182ff",
       "status": "active"
     },
     "https://www.ndis.gov.au/reference-groups/pricing-arrangement-reference-group": {
@@ -3897,9 +3897,9 @@
     "https://www.ndis.gov.au/reference-groups/sda-reference-group": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/reference-groups/sda-reference-group/index.html",
-      "sha256": "1bb6e0ce13d7e46cac49c858b0ae7e7c9ce68b5d4f97f038c80e6acf111b35e7",
+      "sha256": "f3e00f639576a1ebb7ff267bdb00397eee24d7c3c84fa42c353e529699341d27",
       "status": "active"
     },
     "https://www.ndis.gov.au/reference-groups/self-management-advisory-group": {
@@ -3961,9 +3961,9 @@
     "https://www.ndis.gov.au/strategies/first-nations-strategy": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/strategies/first-nations-strategy/index.html",
-      "sha256": "278bf6590efa9f876027d493e6afe65549fc3507b3ffa10cd3ccd4ff17cffb67",
+      "sha256": "217c7dfeaab38fdea81148a56bf60af45e4070ef737f1e19326ac24a050eeb97",
       "status": "active"
     },
     "https://www.ndis.gov.au/strategies/lgbtiqa-strategy": {
@@ -3985,9 +3985,9 @@
     "https://www.ndis.gov.au/strategies/participant-employment-strategy": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/strategies/participant-employment-strategy/index.html",
-      "sha256": "ae78b3d43399428320ad8a4848631e2280e469e989b6eda894dffc2103643ade",
+      "sha256": "fd2535d53ac2201e0b08c5f3d0fa90c1ed25de25daa740f77c9a0860eb3b0ae3",
       "status": "active"
     },
     "https://www.ndis.gov.au/strategies/pricing-work-plan": {
@@ -4081,9 +4081,9 @@
     "https://www.ndis.gov.au/understanding-ndis/people-help-you/what-remote-community-connector": {
       "content_type": "text/html; charset=UTF-8",
       "first_seen": "2026-08-19T06:08:51Z",
-      "last_changed": "2026-12-01T06:48:11Z",
+      "last_changed": "2026-12-02T13:51:23Z",
       "path": "archive/ndis/pages/understanding-ndis/people-help-you/what-remote-community-connector/index.html",
-      "sha256": "8204a5d7ecdc957a0b9449c8af23dc1bc2ed9af1f442482709a7ca73fa811aab",
+      "sha256": "f62f5d14d9d608002af65c0fbd5e23cd9d1c4ab9a1f8890b8353a41972c21398",
       "status": "active"
     },
     "https://www.ndis.gov.au/understanding-ndis/where-begin": {

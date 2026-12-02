@@ -2526,3 +2526,47 @@ The page bytes changed, but no visible main-content wording change was detected.
 -27 November 2026
 +1 December 2026
 ```
+
+## 2026-12-02T13:55:00Z — changed
+
+- Previous SHA-256: `a071b341c5384716b7db813466ece11d13b6183f2dae0c31b6c02f1daa2f46af`
+- New SHA-256: `259b5dcfcabf9e3841b425e8e7a8cbc8766ac4aa415635d8c33b426985dba309`
+- Visible text lines added: 18
+- Visible text lines removed: 1
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -446,6 +446,23 @@
+ Two documents were produced under s 17 of the Freedom of Information Act.
+ Full access was granted to a document showing the number of MLO complaints received by the NDIA in the 2025/26 year.
+ Partial access was granted to a document showing the number of MLO complaints upheld by the NDIA in the 2025/26 year.
++FOI 25/26-3537
++31/08/2026
++From 2013 to date, documents issued as Accountable Authority Instructions
++FOI 25/26-3537 (PDF 19MB)
++12 documents released in full.
++NDIA Policy Delegations 2014-15 CEO Signed – dated 13 March 2025
++NDIA Policy Delegations CEO Signed – dated 29 October 2015
++NDIA Policy Interim Financial Delegations 2017-18 – dated 7 September 2017
++NDIA AAIs Effective 01052018 signed – dated April 2018
++Accountable Authority Instructions V2.1 amended 28082019 (002)  - dated July 2019
++NDIA Accountable Authority Instructions and Financial Authorisations (002) – dated August 2020
++NDIA HR Delegations and Financial Authorisations Manual –  dated September 2021
++NDIA HR Delegations and Financial Authorisations Manual – dated July 2022
++NDIA Accountable Authority Instructions and Financial Authorisations (002) – dated 28 August 2023
++NDIA Accountable Authority Instructions and Financial Authorisations Oct 25 (002) – dated 1 October 2025
++Additional NDIA Accountable Authority Instructions and Financial Authorisations (002) – dated 5 January 2026
++NDIA Accountable Authority Instructions and Financial Authorisations updated June17 (002) – dated 18 May 2026
+ FOI 26/27-0454
+ 31/08/2026
+ Documents that provide an evidence base for occupational therapy hours in NDIS plans for adult participants.
+@@ -9265,4 +9282,4 @@
+ .
+ 2 documents released in full.
+ This page current as of
+-1 December 2026
++2 December 2026
+```
