@@ -1,5 +1,5 @@
 {
-  "bytes": 12604,
+  "bytes": 12605,
   "content_type": "application/pdf",
   "directory": "resources/51569200f5e890e2efbbe75e56f4c9f4d0924db4c4a8825387b3b1981c4254ab",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/3998",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-01T08:37:35Z",
+  "last_changed": "2026-12-02T15:10:17Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Global Developmental Delay.pdf\""
   },
-  "sha256": "a37c8602c89865ca6c25c0d711da77cc735075d0dcd5812537420b00c83de0cf",
+  "sha256": "22bf4ff8ed001aafb88e384fe65e8a5d1d68c5fce3c20e3290a910ca28af2f85",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/3998"
 }

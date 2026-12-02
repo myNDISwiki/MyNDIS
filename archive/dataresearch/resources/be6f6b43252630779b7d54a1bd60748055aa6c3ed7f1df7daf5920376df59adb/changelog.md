@@ -802,3 +802,30 @@ SHA-256: `b94ed5eaf35ba4f3226c275e7aceb6f113b127c842c6f005fed0a9733eeb11f8`
  24 November 2026
  First Nations
 ```
+
+## 2026-12-02T15:10:17Z — changed
+
+SHA-256: `fb44b2bbfafd4f04fdfe812617a08dfbe385012262d9628369af8e2ce979be03`
+
+```diff
+--- before
++++ after
+@@ -62,6 +62,8 @@
+ Save page as PDF
+ Page title
+ Updated
++Quarterly report supplements
++2 December 2026
+ Practice review into psychosocial disability and NDIA access
+ 30 November 2026
+ Gender
+@@ -78,8 +80,6 @@
+ 16 November 2026
+ Provider datasets
+ 16 November 2026
+-Quarterly report supplements
+-13 November 2026
+ The NDIS in focus
+ 12 November 2026
+ Social Menu
+```

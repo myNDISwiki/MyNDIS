@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/3986",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-01T08:37:35Z",
+  "last_changed": "2026-12-02T15:10:17Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Previous Annual Financial Sustainability Reports.pdf\""
   },
-  "sha256": "90abed222163f6772792bd047e65e23a9d4988c62ae6ad172ba983237b2151c4",
+  "sha256": "38f09392881c2a1fcd2368d8abf5331dc268d7caef04bdb76e209e4cc14bf4b2",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/3986"
 }

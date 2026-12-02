@@ -1,0 +1,21 @@
+{
+  "bytes": 150636,
+  "content_type": "text/css",
+  "directory": "resources/fa4873eb8fd80ef3e4f168838d8a0c6f3ec16cec1e8ecc00574bc639152b9428",
+  "embeds": [],
+  "files": [
+    "content.bin"
+  ],
+  "final_url": "https://dataresearch.ndis.gov.au/themes/custom/ndis/assets/dist/css/vendors.css?tped21=",
+  "first_seen": "2026-12-02T15:10:17Z",
+  "kind": "file",
+  "last_changed": "2026-12-02T15:10:17Z",
+  "links": [],
+  "response_headers": {
+    "ETag": "\"6ad8d92f-24c6c\"",
+    "Last-Modified": "Wed, 21 Oct 2026 15:24:31 GMT"
+  },
+  "sha256": "900cb97f4c590b1f82242fc1b1bd5be75388ce6dfd326bb78fc389d4be9fec37",
+  "status": "active",
+  "url": "https://dataresearch.ndis.gov.au/themes/custom/ndis/assets/dist/css/vendors.css?tped21="
+}

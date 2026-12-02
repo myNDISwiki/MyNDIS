@@ -532,3 +532,30 @@ No visible wording change; HTML bytes changed.
 SHA-256: `a5b4dbc63161b25a832093f36c297421b7ffcb938f20aaee833b21e4540b2f3f`
 
 No visible wording change; HTML bytes changed.
+
+## 2026-12-02T15:10:17Z — changed
+
+SHA-256: `fc3a20e5b6312b1ef059d7d4caf580f6c58504748272589ed1a35d11e5c8f7db`
+
+```diff
+--- before
++++ after
+@@ -69,7 +69,7 @@
+ Quarterly Report to Disability Ministers
+ .
+ Supplement to Quarterly Report 2026-27 Q1
+-Report to disability ministers for Q1 of 2026-27 Supplement (PDF 1.5MB)
++Report to disability ministers for Q1 of 2026-27 Supplement (PDF 1.8MB)
+ Supplement D State and Territory comparison 2026-27 Q1 (XLSX 249KB)
+ Supplement E National 2026-27 Q1 (XLSX 246KB)
+ Supplement P Specialist Disability Accommodation 2026-27 Q1 (XLSX 1.1MB)
+@@ -423,7 +423,7 @@
+ Quarterly report supplements
+ Specialist Disability Accommodation (SDA) Data
+ This page current as of
+-13 November 2026
++2 December 2026
+ Social Menu
+ Facebook
+ (External website)
+```

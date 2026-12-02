@@ -1,5 +1,5 @@
 {
-  "bytes": 1604896,
+  "bytes": 1789967,
   "content_type": "application/pdf",
   "directory": "resources/cc22b676ba4389a9ffb79170628f4975d575efa017ca2b9c745a8821439f20dc",
   "embeds": [],
@@ -9,14 +9,14 @@
   "final_url": "https://dataresearch.ndis.gov.au/media/4624/download?attachment=",
   "first_seen": "2026-11-13T23:35:33Z",
   "kind": "file",
-  "last_changed": "2026-11-13T23:35:33Z",
+  "last_changed": "2026-12-02T15:10:17Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "attachment; filename=\"Report to disability ministers for Q1 of 2026-27 Supplement.pdf\"",
-    "ETag": "\"1794454827:dtagent10349261020121938+8L7\"",
-    "Last-Modified": "Thu, 12 Nov 2026 03:40:26 GMT"
+    "ETag": "\"1796179357:dtagent10349261020121938+8L7\"",
+    "Last-Modified": "Wed, 02 Dec 2026 02:42:36 GMT"
   },
-  "sha256": "41e62a73582508f7fb7f416969dbb6a2b0e55f85cf372f5ccc21ef3b4e9c8f3c",
+  "sha256": "7ff61eee76aed72f9baa31ccc0560fac870eb14738cc5314d72d873121bcdc1c",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/media/4624/download?attachment="
 }

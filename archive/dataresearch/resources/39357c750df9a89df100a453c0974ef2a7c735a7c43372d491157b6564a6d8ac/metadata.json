@@ -1,0 +1,21 @@
+{
+  "bytes": 57,
+  "content_type": "text/css",
+  "directory": "resources/39357c750df9a89df100a453c0974ef2a7c735a7c43372d491157b6564a6d8ac",
+  "embeds": [],
+  "files": [
+    "content.bin"
+  ],
+  "final_url": "https://dataresearch.ndis.gov.au/modules/contrib/paragraphs/css/paragraphs.unpublished.css?tped21=",
+  "first_seen": "2026-12-02T15:10:17Z",
+  "kind": "file",
+  "last_changed": "2026-12-02T15:10:17Z",
+  "links": [],
+  "response_headers": {
+    "ETag": "\"6ad8d92f-39\"",
+    "Last-Modified": "Wed, 21 Oct 2026 15:24:31 GMT"
+  },
+  "sha256": "f1eea94c1d7f9c6747515e1d7af60618498e8197905f290bc3851da41fbd5588",
+  "status": "active",
+  "url": "https://dataresearch.ndis.gov.au/modules/contrib/paragraphs/css/paragraphs.unpublished.css?tped21="
+}

@@ -467,3 +467,9 @@ No visible wording change; HTML bytes changed.
 SHA-256: `90b4a0d6e2164e849380fa6fe9feddbb7fc1d70a2dbca5ef7570327e20591c9f`
 
 No visible wording change; HTML bytes changed.
+
+## 2026-12-02T15:10:17Z — changed
+
+SHA-256: `989f49f1eb63351806a003b24bbb432c4e80550a814507b3fe10c5c33c1932d1`
+
+No visible wording change; HTML bytes changed.

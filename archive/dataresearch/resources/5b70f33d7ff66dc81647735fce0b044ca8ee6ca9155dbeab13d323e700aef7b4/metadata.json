@@ -1,0 +1,23 @@
+{
+  "bytes": 317,
+  "content_type": "text/css",
+  "directory": "resources/5b70f33d7ff66dc81647735fce0b044ca8ee6ca9155dbeab13d323e700aef7b4",
+  "embeds": [],
+  "files": [
+    "content.bin"
+  ],
+  "final_url": "https://dataresearch.ndis.gov.au/modules/contrib/cacheflush/css/cacheflush.menu.css?tped21=",
+  "first_seen": "2026-12-02T15:10:17Z",
+  "kind": "file",
+  "last_changed": "2026-12-02T15:10:17Z",
+  "links": [
+    "https://dataresearch.ndis.gov.au/core/misc/icons/787878/cog.svg"
+  ],
+  "response_headers": {
+    "ETag": "\"6ad8d92e-13d\"",
+    "Last-Modified": "Wed, 21 Oct 2026 15:24:30 GMT"
+  },
+  "sha256": "a8dcc0182f872e74f03121fcd82927e821c8898b73415e2519fa84ce3ce1a33a",
+  "status": "active",
+  "url": "https://dataresearch.ndis.gov.au/modules/contrib/cacheflush/css/cacheflush.menu.css?tped21="
+}
