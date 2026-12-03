@@ -559,3 +559,9 @@ SHA-256: `fc3a20e5b6312b1ef059d7d4caf580f6c58504748272589ed1a35d11e5c8f7db`
  Facebook
  (External website)
 ```
+
+## 2026-12-03T19:35:34Z — changed
+
+SHA-256: `7af51de856dd4cd1863429d52fe83cb4b7fa215921da8b852ede77d0eca1c8a3`
+
+No visible wording change; HTML bytes changed.

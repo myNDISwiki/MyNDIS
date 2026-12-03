@@ -1,5 +1,5 @@
 {
-  "bytes": 56692,
+  "bytes": 56691,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/b3b76be70272203ad433e54b8a4fb985c99f102ed206a6e316e4a783161305b0",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses/outcomes-and-goals/covid-19-impact-participant-and-familycarer-outcomes-30-june-2020",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-02T15:10:17Z",
+  "last_changed": "2026-12-03T19:35:34Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses%2Foutcomes-and-goals%2Fcovid-19-impact-participant-and-familycarer-outcomes-30-june-2020",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -159,7 +159,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 03:11:32 GMT"
   },
-  "sha256": "e9c902b0c7bba31c83b9dca288a321839a22ab8aa2ec138fab19c12cc21bfa7f",
+  "sha256": "518733d18c8bfc3cc23fd1aa50704a92d3312b9a86b3e491f2c780788e574d3e",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/outcomes-and-goals/covid-19-impact-participant-and-familycarer-outcomes-30-june-2020"
 }

@@ -829,3 +829,9 @@ SHA-256: `fb44b2bbfafd4f04fdfe812617a08dfbe385012262d9628369af8e2ce979be03`
  12 November 2026
  Social Menu
 ```
+
+## 2026-12-03T19:35:34Z — changed
+
+SHA-256: `26ee4d62a7472a5e41ef14c5c5f7b1a86da401332d04869bc83cad62a8df8625`
+
+No visible wording change; HTML bytes changed.
