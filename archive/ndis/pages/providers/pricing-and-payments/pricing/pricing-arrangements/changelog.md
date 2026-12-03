@@ -808,3 +808,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  Download the NDIS pricing arrangements and price limits:
  NDIS pricing arrangements and price limits 2025–26
 ```
+
+## 2026-12-03T18:13:37Z — changed
+
+- Previous SHA-256: `64091af032cf5fb07eb910c07e14433304885fbeed5df1d88cd3e57aa68fc96f`
+- New SHA-256: `024c57e29a45af22a35f732e835077dcc235ef47add7fc7b60d42039f49a3279`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

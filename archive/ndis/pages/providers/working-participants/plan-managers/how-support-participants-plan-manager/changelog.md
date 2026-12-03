@@ -571,3 +571,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  . You also need to continue to meet their obligations until the relationship ends.
  Main navigation sidebar
 ```
+
+## 2026-12-03T18:13:37Z — changed
+
+- Previous SHA-256: `e4e706d877156b2a6316a614143a761b78dad11977cbf0427024d4d5b7905dc9`
+- New SHA-256: `8f862c518a7bf95c08bcbdb29093b69ca730bf07de6b1f88335892533182c1a5`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

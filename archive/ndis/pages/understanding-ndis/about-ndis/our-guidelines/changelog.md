@@ -992,3 +992,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  Reviewing our decisions
  Reviewing our decisions
 ```
+
+## 2026-12-03T18:13:37Z — changed
+
+- Previous SHA-256: `b4a6c5286ef7354fae348af26f554760eed44bbbe68ed7c44fe57386ba03bcf7`
+- New SHA-256: `8aaa003b5525a6158cb7277760e853533c21311781c8b6881b3336801691ee9d`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

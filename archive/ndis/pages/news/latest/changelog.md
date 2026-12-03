@@ -2625,3 +2625,84 @@ The page bytes changed, but no visible main-content wording change was detected.
  1
  2
 ```
+
+## 2026-12-03T18:13:37Z — changed
+
+- Previous SHA-256: `ca5a570aee67135db3b37d87d0b09044a7a981b82a65059ae729131df4fec117`
+- New SHA-256: `ef1c97052ef75d46c5ca88cb606d07de6fd0d8c95dc0f8c7f6748a73c57d5bd1`
+- Visible text lines added: 17
+- Visible text lines removed: 16
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -48,15 +48,15 @@
+ Provider news
+ (4)
+ Media release
+-(67)
++(68)
+ Media release from the Minister
+-(95)
++(96)
+ News - housing
+ (2)
+ Media statements
+ (5)
+ News
+-(347)
++(348)
+ Notification
+ (47)
+ News State or Territory
+@@ -78,7 +78,7 @@
+ (29)
+ News date
+ December 2026
+-(1)
++(3)
+ November 2026
+ (14)
+ October 2026
+@@ -365,6 +365,19 @@
+ Search
+ Category
+ News
++Planned system updates 4-5 December 2026
++There are upcoming multi-system updates. Planned outages allow us to update and improve our systems.
++Date
++3 December 2026
++Category
++Media release
++Media release from the Minister
++NDIS claiming rules tightened to protect participants from bad actors
++The Australian Government is slashing the timeframe for making an NDIS claim, cracking down on fraudulent attempts to drain NDIS participant plans.
++Date
++3 December 2026
++Category
++News
+ New pricing schedule – effective 1 December 2026
+ The updated pricing schedule includes price changes as part of the Fair Work Commission’s Gender-Based Undervaluation Priority Awards Review.
+ Date
+@@ -387,18 +400,6 @@
+ The National Disability Insurance Agency (NDIA) reviewed how we support people with psychosocial disability to access the NDIS.
+ Date
+ 24 November 2026
+-Category
+-Media release
+-Tougher controls target NDIS fraud as offender jailed
+-Stronger controls are making it harder to defraud the NDIS, with a Sydney man jailed last week.
+-Date
+-23 November 2026
+-Category
+-News
+-NDIS online data updated
+-The NDIA has updated our public data, now current as at 30 September 2026.
+-Date
+-23 November 2026
+ Pagination
+ 1
+ 2
+```

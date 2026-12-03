@@ -764,3 +764,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  You can get help to navigate the arrangements by talking about them with a family member, friend or someone who helps you with your plan, like your
  my NDIS contact
 ```
+
+## 2026-12-03T18:13:37Z — changed
+
+- Previous SHA-256: `faeb5a149df9e43f2f9b1478bb0b92483e3a0ad9a43ed81d19c86dd7d8c33523`
+- New SHA-256: `e7c0985e0ab97a35cb39bd5839005038df8f4591c9927a90309120682dc21aa1`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

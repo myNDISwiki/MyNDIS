@@ -2499,3 +2499,107 @@ The page bytes changed, but no visible main-content wording change was detected.
  1
  2
 ```
+
+## 2026-12-03T18:13:37Z — changed
+
+- Previous SHA-256: `bbfc5e857d57c523c61a1a890f939372134fff8aba38462b17b60492dd942566`
+- New SHA-256: `7259b6bbaad3e3cda2e946ea72789f9d465f91222809db05192602acdb0e384e`
+- Visible text lines added: 22
+- Visible text lines removed: 40
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -12,53 +12,29 @@
+ To filter, select an option and press the Apply button. Page will reload automatically.
+ Event Category
+ Community Engagement
+-(7)
+-Early Childhood
+-(2)
+-General information
+-(2)
+-Participant
+-(2)
++(5)
+ Online Event
+ (2)
+-Employment
+-(2)
++Early Childhood
++(1)
++General information
++(1)
+ Provider
+ (1)
+-New to the NDIS
++Participant
+ (1)
+-Consultation
++Employment
+ (1)
+ Provider Engagement
+ (1)
+ Event State or Territory
+ SA
+-(2)
++(1)
+ Event date
+ December 2026
+-(8)
++(6)
+ Search
+ Search
+-Category
+-Community Engagement
+-Consultation
+-Early Childhood
+-Employment
+-General information
+-New to the NDIS
+-Participant
+-NDIS Community Forum in Adelaide
+-Join us at a community forum in Adelaide on 1 December 2026. At the forum, you can learn about what changes to the NDIS might mean for you. You’ll have the chance to ask questions about what’s happening and what you need to do.
+-Event Date
+-Tuesday, 1 December 2026
+-Event address
+-Adelaide, SA 5000
+-Category
+-Community Engagement
+-An overview of changes to the NDIS laws
+-The NDIA is hosting a series of webinars to provide detailed information about changes introduced through the National Disability Insurance Scheme Amendment (Securing the NDIS for Future Generations) Bill 2026.
+-Event Date
+-Tuesday, 1 December 2026
+ Category
+ Community Engagement
+ Changes to NDIS support budgets - an overview for community and participants
+@@ -91,13 +67,19 @@
+ Are you a Specialist Disability Accommodation (SDA) provider? Join us for a webinar covering the key things you need to know about SDA Vacancy payments as an SDA provider.
+ Event Date
+ Thursday, 10 December 2026
+-Pagination
+-1
+-2
+-›
+-››
+-»
+-Last »
++Category
++Community Engagement
++Online Event
++Understanding the NDIS Webinar Series: NDIS Early childhood approach
++Join us to learn more about the NDIS early childhood approach and how early connections can help children and families find the right support.
++Event Date
++Tuesday, 15 December 2026
++Category
++Community Engagement
++An overview of changes to the NDIS laws
++The NDIA is hosting a series of webinars to provide detailed information about changes introduced through the National Disability Insurance Scheme Amendment (Securing the NDIS for Future Generations) Bill 2026.
++Event Date
++Wednesday, 16 December 2026
+ Couldn't make it to an event?
+ Watch our webinars
+ (External website)
+```

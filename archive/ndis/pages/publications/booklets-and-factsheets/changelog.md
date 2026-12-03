@@ -1174,3 +1174,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  Applying to the NDIS
  Factsheet: Applying to the NDIS
 ```
+
+## 2026-12-03T18:13:37Z — changed
+
+- Previous SHA-256: `512f687c42a6ce6502514a6bc7f26ee5987e24aff42b649ccfc9bc139e58dd45`
+- New SHA-256: `afa0f2461606e1d99962915a290ad8759e26110f9a3b9668fce94cbf1ae7af40`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

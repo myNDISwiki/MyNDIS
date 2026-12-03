@@ -761,3 +761,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  About
  About the NDIA
 ```
+
+## 2026-12-03T18:13:37Z — changed
+
+- Previous SHA-256: `956b49754f32a5f50bac4d99833ea775de0fcae4fe9f595832a83f79a7cfedc2`
+- New SHA-256: `4468fc4d2d999a74defd9943793b08d3c911cc73d0288bee889a2d100e58ac0e`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

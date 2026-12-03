@@ -692,3 +692,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  There are 3 platforms available to make a claim. You only need to claim through one platform. The 3 platforms are:
  my NDIS participant portal
 ```
+
+## 2026-12-03T18:13:37Z — changed
+
+- Previous SHA-256: `0f9eca3644152bf53eea578ba631204fbf5a7a5d30e3f8362fa435112c706d67`
+- New SHA-256: `171651c7f9bbf0688a7f0050cfc149b4712e24b1223a0879a7b17c1d50f5db14`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

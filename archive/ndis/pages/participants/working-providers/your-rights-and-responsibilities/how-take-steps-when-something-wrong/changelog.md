@@ -666,3 +666,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  When gathering information to help us fix an error or mistake, please think about:
  Who made the mistake – you, a provider, nominee or someone else?
 ```
+
+## 2026-12-03T18:13:37Z — changed
+
+- Previous SHA-256: `eb156edd8eebad8002f096b42d6e2e3f6a32b971336126d2828f4c0a6acd93aa`
+- New SHA-256: `a9f5e9e24f85ce8e58dbe19e9b7fd5fa6ca42a6548f5e2aff96d340e3b48e094`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

@@ -683,3 +683,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  The support catalogue gives information on what we consider to be an appropriate maximum price for each NDIS support item.
  It also shows which claim type applies to each support item.
 ```
+
+## 2026-12-03T18:13:37Z — changed
+
+- Previous SHA-256: `1d61b5b4b11c1b2877ffdd99eac26086b0f6dc9cd7bcc6b2ac618ad0542bcddd`
+- New SHA-256: `183608a2ebccbc9ed506ed78bbe5ed3d876bd9f55ad98481719d4088b1209ed8`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

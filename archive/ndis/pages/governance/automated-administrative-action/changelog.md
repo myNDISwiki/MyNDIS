@@ -57,3 +57,40 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-03T18:13:37Z — changed
+
+- Previous SHA-256: `d9e1fbfa5a73d53e27dfb8ef848231c32b61b7523e6baf88d8890cdeca42b742`
+- New SHA-256: `20c22608d4cad487c5f2f0ef52d02ab282b5208bbdf9cb8e5cd136c52a5d8a3d`
+- Visible text lines added: 9
+- Visible text lines removed: 7
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -17,13 +17,15 @@
+ The Chief Executive Officer of the NDIA has made an arrangement under subsection 59B (1) of the NDIS Act for the use of computer programs, under the CEO's oversight, in relation to the following designated provisions of the Act:
+ Section 45A(1).
+ This statement is published in accordance with subsection 59E(6) of the NDIS Act.
+-Standard Operating Procedure Instrument
+-The Standard Operating Procedure Instrument (SOPI) is a legal document that notifies what administrative action can be automated.
+-Update:
+-A draft SOPI has now been released. The signed SOPI will be published once registered.
+-Download the
+-Draft Standard Operating Procedure Instrument
+-(DOCX 90KB).
++Standard Operating Procedure Instruments
++Standard Operating Procedure Instruments (SOPIs) are legal documents that notify what administrative actions can be automated.
++Draft SOPIs
++Draft SOPIs are published on this page.
++There are currently no draft SOPIs.
++Registered SOPIs
++Learn more about
++registered SOPIs
++.
+ Main navigation sidebar
+ Governance
+ Automated administrative action
+```

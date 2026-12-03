@@ -2512,3 +2512,57 @@ The page bytes changed, but no visible main-content wording change was detected.
 +How to support participants as a plan manager
 +1 December 2026
 ```
+
+## 2026-12-03T18:13:37Z — changed
+
+- Previous SHA-256: `ba7c9cb16717a278e6a99a412c2edaf0499a7287ff35c0118de7736c4f4f7aec`
+- New SHA-256: `b7ad2ac5bf16b8c1aec059f6aaea7b02dca9f65e6c8532b3cb34d50852d78d5e`
+- Visible text lines added: 17
+- Visible text lines removed: 17
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -6,22 +6,22 @@
+ Page title
+ Updated
+ What is the support catalogue
+-1 December 2026
+-What are the NDIS pricing arrangements
+-1 December 2026
+-Pricing arrangements
+-1 December 2026
+-Guide to getting paid as a my provider
+-1 December 2026
+-How to make a claim
+-1 December 2026
+-Pricing arrangements archive
+-1 December 2026
+-New pricing schedule – effective 1 December 2026
+-1 December 2026
+-How to take steps when something is wrong
+-1 December 2026
++3 December 2026
++Automated administrative action
++3 December 2026
++Planned system updates 4-5 December 2026
++3 December 2026
++Legislation
++3 December 2026
++Local Area Coordinator (LAC) partner, Kadina, 5554
++2 December 2026
++Local Area Coordinator (LAC) partner, Mile End, 5031
++2 December 2026
++Board of the National Disability Insurance Agency
++2 December 2026
++Board profiles
++2 December 2026
++FOI disclosure log
++2 December 2026
+ How to troubleshoot claims and payments
+ 1 December 2026
+-How to support participants as a plan manager
+-1 December 2026
+```

@@ -1186,3 +1186,54 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-03T18:13:37Z — changed
+
+- Previous SHA-256: `e017d00c5086e93d5c70ae2fb4fe66717c46e37008f0871556948f32cc3c8633`
+- New SHA-256: `94980ddbfd453d7a7ddac4bce23c3c61e1dc654550f568253c7b38e85780483b`
+- Visible text lines added: 9
+- Visible text lines removed: 7
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -19,6 +19,8 @@
+ News
+ Media Release State or Territory
+ NT
++(1)
++December 2026
+ (1)
+ November 2026
+ (3)
+@@ -110,6 +112,13 @@
+ Search
+ Category
+ Media release
++Media release from the Minister
++NDIS claiming rules tightened to protect participants from bad actors
++The Australian Government is slashing the timeframe for making an NDIS claim, cracking down on fraudulent attempts to drain NDIS participant plans.
++Date
++3 December 2026
++Category
++Media release
+ Tougher controls target NDIS fraud as offender jailed
+ Stronger controls are making it harder to defraud the NDIS, with a Sydney man jailed last week.
+ Date
+@@ -141,13 +150,6 @@
+ More First Nations people with disability in remote communities will get trusted local, face-to-face help to understand and make the most of their NDIS supports closer to home.
+ Date
+ 7 October 2026
+-Category
+-Media release
+-Media release from the Minister
+-First phase of Thriving Kids supports start today
+-Families of children with extra developmental needs can now access expanded information and supports, as part of the Australian Government’s Thriving Kids program.
+-Date
+-1 October 2026
+ Pagination
+ 1
+ 2
+```

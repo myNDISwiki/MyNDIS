@@ -798,3 +798,12 @@ The page bytes changed, but no visible main-content wording change was detected.
 -23 November 2026
 +30 November 2026
 ```
+
+## 2026-12-03T18:13:37Z — changed
+
+- Previous SHA-256: `d832be1713b3daf85d3feac998453d37ffb252c3919e188e76bdeeccdffaba07`
+- New SHA-256: `ca21bea3ef8b893de6ad8373f235f750455f20d2d05f04e205ec2087a90dce5e`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

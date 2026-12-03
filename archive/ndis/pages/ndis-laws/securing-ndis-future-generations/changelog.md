@@ -1003,3 +1003,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  We’ll have new criteria to consider when we decide what are reasonable and necessary supports to fund in new participants’ plans.
  There’ll be clearer guidelines around what a parent is expected to provide for a child with disability, including supervision, personal care, transport, emotional support and behavioural support.
 ```
+
+## 2026-12-03T18:13:37Z — changed
+
+- Previous SHA-256: `cffe96e5b7ef3e12e8522dae978615919a22d6443e22a38dc5c28bc90bb99cde`
+- New SHA-256: `86d9f3ffc4efe050e4f4e18a96f3d63b7de0ff9191d0d7e911dcc18f2c2ebcbc`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

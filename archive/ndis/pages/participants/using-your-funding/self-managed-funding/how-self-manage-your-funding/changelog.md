@@ -763,3 +763,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  We check that funds are being spent on NDIS supports and in line with your plan.
  You can choose to keep track of payments by keeping hard copies or digital versions of your records, but your records need to have:
 ```
+
+## 2026-12-03T18:13:37Z — changed
+
+- Previous SHA-256: `51c37cf34772288f38a75286708c5ea496c150eae638e78deba21b959a09668d`
+- New SHA-256: `b7240ca286c87e8e1aa5fbb2b147e663d88589f137a0ba2b9fb6f31da787e4b5`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

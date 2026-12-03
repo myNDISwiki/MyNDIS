@@ -628,3 +628,46 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-03T18:13:37Z — changed
+
+- Previous SHA-256: `cbb033b437fdc10bb7a501492df593e167371b68b4f7f9a39fb74db9642b127c`
+- New SHA-256: `edda1eb931ed38fc7b81e88f2f2ba4e9a69c7b46cdc9706f3d71782bff843389`
+- Visible text lines added: 15
+- Visible text lines removed: 0
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -4,6 +4,14 @@
+ Listen
+ Print this page
+ Save page as PDF
++On this page:
++The NDIS Act
++The NDIS Rules
++Notifiable instruments
++On this page:
++1 - The NDIS Act
++2 - The NDIS Rules
++3 - Notifiable instruments
+ The NDIS Act
+ The
+ National Disability Insurance Scheme Act 2013 (NDIS Act)
+@@ -31,6 +39,13 @@
+ Registered Providers of Supports
+ Protection and Disclosure of Information
+ Inter-governmental agreements
++Notifiable instruments
++Notifiable instruments are published on the
++Federal Register of Legislation
++.
++The following instruments relating to automated administration action are published on the register:
++Claims made after the 90-day claiming period
++.
+ Main navigation sidebar
+ Governance
+ Automated administrative action
+```

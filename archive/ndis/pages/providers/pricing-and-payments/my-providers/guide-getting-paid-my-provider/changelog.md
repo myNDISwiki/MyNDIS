@@ -744,3 +744,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  you made an error in your claim, including:
  wrong dates
 ```
+
+## 2026-12-03T18:13:37Z — changed
+
+- Previous SHA-256: `d1216603d0f52acabcd56375768c959ebf5562eb7ae26b4082d56776af9e8c09`
+- New SHA-256: `79b26d876e481e00403cd45bb1821d161509dd14339d43fddb91be6127ebb6f7`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

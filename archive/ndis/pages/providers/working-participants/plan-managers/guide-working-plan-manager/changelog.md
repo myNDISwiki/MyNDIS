@@ -776,3 +776,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  how to be recorded as a my provider
  .
 ```
+
+## 2026-12-03T18:13:37Z — changed
+
+- Previous SHA-256: `7922e9b1f34f1c25ff807aa60ac3a022aa0516e4fc7973a4be9400cbade3d78d`
+- New SHA-256: `8b11f76068fdf1749affe771cf6f812037fda895b40a0068c7d957605bc3ce0c`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

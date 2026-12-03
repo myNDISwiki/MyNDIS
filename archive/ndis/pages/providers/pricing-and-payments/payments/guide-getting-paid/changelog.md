@@ -815,3 +815,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  Your responsibilities when requesting payment
  Make sure your claim details are accurate and in line with the approved funding in the participant's plan when you request a payment.
 ```
+
+## 2026-12-03T18:13:37Z — changed
+
+- Previous SHA-256: `7b95f56e60a56b40a52d9abe698da8d02b500a5aaddbba0b792318cfaadc1d81`
+- New SHA-256: `8c8a66a4703ee54959e061045327d7c622fc356f0edc5eef7c48fdf3eff7b089`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

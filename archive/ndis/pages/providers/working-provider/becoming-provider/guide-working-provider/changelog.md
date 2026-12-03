@@ -737,3 +737,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  how to get paid
  .
 ```
+
+## 2026-12-03T18:13:37Z — changed
+
+- Previous SHA-256: `0e1c7763a88ecd82b891a5d2682e3ab70ec125874ff341bc683085eb308b04a5`
+- New SHA-256: `578b3ee435989c4eb363e195690c9a66f1236aa5442bbc975afe9536c5ae6ea1`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.
