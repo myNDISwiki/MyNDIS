@@ -5,55 +5,55 @@
   },
   "archive/gov/aph/bills/r7487/changelog.md": {
     "domain": "aph",
-    "sha256": "2c379b4787d86e1c42fe2cc809357dca9c8efe7b7a93a393abfcb697a196c090"
+    "sha256": "6a663959d742c324fb9a6f0e8d612c1e865385984bfa32c4b9ce3fea15b09b73"
   },
   "archive/gov/aph/bills/r7487/current.html": {
     "domain": "aph",
-    "sha256": "2b6d562ad0d61d1401f484acc3d86d985c72015a6074fd3641c8eea579e23406"
+    "sha256": "1eba03aae4e4672316bdbc8fd5b2a4fb0a2e725a48539a8045bbf605750b3628"
   },
   "archive/gov/aph/bills/r7487/metadata.json": {
     "domain": "aph",
-    "sha256": "01f98712138ad1352c1c07e75b9b57fe9a7893873d23eff69576debf418e1f4b"
+    "sha256": "f852d979503df0051e9c6586bcb2ef5ec6e9c402db300912c0e0d4d0f10d735f"
   },
   "archive/gov/engage-ndis/home/changelog.md": {
     "domain": "engage-ndis",
-    "sha256": "a4aad97865f636962f9e53932be279e6301a5d174c7ed441096e49b1d44653eb"
+    "sha256": "a1a1baa6c9e949f4d56666286f416fb0a9d32e5c3383175117fb28ef684b71e8"
   },
   "archive/gov/engage-ndis/home/current.html": {
     "domain": "engage-ndis",
-    "sha256": "bb1dc3d8f36eb45166dda9120fcad0396c8ad2c9be520b903ba2facf22d2de8e"
+    "sha256": "29856269b47db9f2f2f12159ef08c81dc10170efb4279fd9d69efa434e320695"
   },
   "archive/gov/engage-ndis/home/metadata.json": {
     "domain": "engage-ndis",
-    "sha256": "31859fd7a5d9234892b9c4a9d62b8d50afafeaf894071599fdf01a3dd3772276"
+    "sha256": "43d2cc11670929a546ce696b79fdb71c7037f016b4bc0da8ea045e2293222844"
   },
   "archive/gov/engage-ndis/index.html": {
     "domain": "engage-ndis",
-    "sha256": "0f54c243cf7ce782a1c3f18e5d17bf856e80068a1ee74a9344a28b2c840bb918"
+    "sha256": "d5bfd11dcc17c0c6f6a2c5aeb129fbbff486b805c4a2589c1f4deb4ca8182336"
   },
   "archive/gov/engage-ndis/manifest.json": {
     "domain": "engage-ndis",
-    "sha256": "5aeacdf8b5c1beab173a140a267b344b50f7f703bad99f52b42ba9a193020c07"
+    "sha256": "59af03a5185bd4c03544df2b776fa6cee76ba77bd819ea7c6a01e51476f9c325"
   },
   "archive/gov/engage-ndis/pages/home/index.html": {
     "domain": "engage-ndis",
-    "sha256": "02f4b2584717b7e044bcaa2dcb75387500968f30904e5a42daaa3f7d4012f3a7"
+    "sha256": "6255ddad5fe924f365a6994ae47096088bd8176533a57721b5ddf48633360d91"
   },
   "archive/gov/engage-ndis/pages/projects/index.html": {
     "domain": "engage-ndis",
-    "sha256": "d4ae11bb220333a40f144677338bfab75c10a9926313c2c7d71aa80b37dcc2fc"
+    "sha256": "eecac5ab09fec03a147720a8c2219da19eeeb6a3587518231d5dd08111bdd000"
   },
   "archive/gov/engage-ndis/reforms-information/changelog.md": {
     "domain": "engage-ndis",
-    "sha256": "2d7c30759935e5e092843624090a00ca38b6c95e973cb8620259ad64e497ef19"
+    "sha256": "d14bb7703b9c7ef2344664e56d9f124abcaf33f89ba87779495484d3b473af43"
   },
   "archive/gov/engage-ndis/reforms-information/current.html": {
     "domain": "engage-ndis",
-    "sha256": "bbd50cfe5c17623891833a45c6def41d4e4a5f09b15bdb931ac7b6c7037ca1cf"
+    "sha256": "ff043132cfa0671984ba25f1b8bd08a6393f8ef2e8789469b43c7011597c3d57"
   },
   "archive/gov/engage-ndis/reforms-information/metadata.json": {
     "domain": "engage-ndis",
-    "sha256": "6a8163aa925a7e88a4dbc9c6dcb810286715d7b7dc3cfa97bb39b3f01eab735d"
+    "sha256": "2d56ea2f1104b78e9000326d8af9c3a42ab2a351c3821905397e4e67d15a66de"
   },
   "archive/gov/health/national-autism-strategy-reference-group/README.md": {
     "domain": "health",
@@ -689,27 +689,27 @@
   },
   "archive/gov/ndia/independent-advisory-council/changelog.md": {
     "domain": "ndia",
-    "sha256": "1c3d4bd191427e21dd412a0f09991dc2bcab3b6bc3f106bfbed7167937c58f52"
+    "sha256": "7012d060284c1f572a57d0360a74a1e32084fac169612cb0fbf893441b36dc29"
   },
   "archive/gov/ndia/independent-advisory-council/current.html": {
     "domain": "ndia",
-    "sha256": "9aadb7c7ee7326748b9963b01fa7354f38e2378951d90abb0c877f8c0c2e4819"
+    "sha256": "0cee35e9613b9608d1afcdf872d797c18e3e4ab9202f0d75593aea71bead9762"
   },
   "archive/gov/ndia/independent-advisory-council/metadata.json": {
     "domain": "ndia",
-    "sha256": "17db2daea4ef7e3348a0f71fbf726b409202d613e17df64b99316ce37a0ea224"
+    "sha256": "9ef2348080dbb49ca04a6d69c9e3b1e8315cb9489ba5eebd022d4d215e50d9fd"
   },
   "archive/gov/ndia/independent-advisory-council/site/changelog.md": {
     "domain": "ndia",
-    "sha256": "bcc7bb0b4119cc0ce986636c07a798804d427fd40b45c3186951b079a18fecfc"
+    "sha256": "37f2e07fc91ad6da90ad424812fb5318d9dead7f0286016e93d41fbd97a5535d"
   },
   "archive/gov/ndia/independent-advisory-council/site/current.html": {
     "domain": "ndia",
-    "sha256": "f923496fe591e1fb4d9035abc6a6113ef6f3859ac42e2164e7a5a424d5da25af"
+    "sha256": "0dbd6a2db4578365987dd4a230c787c8697142aec8700a98d64b0c091d19a6c8"
   },
   "archive/gov/ndia/independent-advisory-council/site/metadata.json": {
     "domain": "ndia",
-    "sha256": "6368a39c17b6f0f296c4d27a4c2bbf7ca37c69ab53a241f9d0ae6d08dbad348b"
+    "sha256": "f94718599e2f9226e41b81c0e021cc651f501db78224f092d5bc12a4c8eeb1ef"
   },
   "archive/gov/ndia/reviewing-actuary/README.md": {
     "domain": "ndia",
@@ -717,15 +717,15 @@
   },
   "archive/gov/ndia/reviewing-actuary/changelog.md": {
     "domain": "ndia",
-    "sha256": "25ed90533a103d93a01cb78333fe427ef236ed4b840d3cc0b101ad76e2ed49a2"
+    "sha256": "b511e127923cc3d9731e39c576b3d04f3ad3f150d1b59b8ab3d5cbe99e57b476"
   },
   "archive/gov/ndia/reviewing-actuary/current.html": {
     "domain": "ndia",
-    "sha256": "7a87bd5bc1f521cc34eead308eef701dda380456c1dc8b257f1c6beecb6bb395"
+    "sha256": "c1c99c79c5033290cd059901975cbf22495a5c58daab5daf6b29ce492b63b484"
   },
   "archive/gov/ndia/reviewing-actuary/metadata.json": {
     "domain": "ndia",
-    "sha256": "979bbfd69ee7a9aa17d25e17f2d25898650b7d90b2faebfca8e839798e71870f"
+    "sha256": "078b843ad1565d97522f0b11ccc8557bcbce24641cd37db6ae1640eb3b6cc5ab"
   },
   "archive/gov/ndia/scheme-actuary/README.md": {
     "domain": "ndia",
@@ -733,23 +733,23 @@
   },
   "archive/gov/ndia/scheme-actuary/changelog.md": {
     "domain": "ndia",
-    "sha256": "2b54e60817a1e72786db30d38202c47bbd44da0d225eb6d567cc45d360f73936"
+    "sha256": "fbf3b1ebea23920e6c8a557ba7a030f86996d3cda1720f3b540aac886953c04d"
   },
   "archive/gov/ndia/scheme-actuary/current.html": {
     "domain": "ndia",
-    "sha256": "7a87bd5bc1f521cc34eead308eef701dda380456c1dc8b257f1c6beecb6bb395"
+    "sha256": "c1c99c79c5033290cd059901975cbf22495a5c58daab5daf6b29ce492b63b484"
   },
   "archive/gov/ndia/scheme-actuary/metadata.json": {
     "domain": "ndia",
-    "sha256": "1a36bd2e24e9028a9a3f70814ae790bcc287ed2d5d60a39db81e2109cd385100"
+    "sha256": "3955a0caa0240e7dc4afc629dd586c463306f075f14a2d5712b383698f72d917"
   },
   "archive/gov/ndis-commission/manifest.json": {
     "domain": "ndis-commission",
-    "sha256": "9a15d9d0f7bf5b1ee2068676b3adbe1ee93f06a728e984026b1a8f8435691b85"
+    "sha256": "9ec28a07d9c2019bd22adde8b3a90789970243d75200259058b64ee3f909a141"
   },
   "archive/gov/ndis-review/about/current.html": {
     "domain": "ndis-review",
-    "sha256": "97e7d082db094f174fed3aef814b2d728903052b3ad25a4356038aa5291549b5"
+    "sha256": "d75d48c7846624e88120b0580626c928a0258973a84bcbb89faa9a09f7556ab8"
   },
   "archive/gov/ndis-review/accessibility.html/current.html": {
     "domain": "ndis-review",
@@ -757,7 +757,7 @@
   },
   "archive/gov/ndis-review/accessibility/current.html": {
     "domain": "ndis-review",
-    "sha256": "f763e7bbf2046fd002217fac161ec9ab01a44841edd18deb0634267de819f0af"
+    "sha256": "c2a02f77b906881a049ffee7e7ee554552bae20fcb69a70494dc3c21ce10aa66"
   },
   "archive/gov/ndis-review/contact-us.html/current.html": {
     "domain": "ndis-review",
@@ -765,7 +765,7 @@
   },
   "archive/gov/ndis-review/contact-us/current.html": {
     "domain": "ndis-review",
-    "sha256": "cd37faf54cc968922859a1da55150acdad8f0578df50af9f6ea5c80d98763571"
+    "sha256": "a3ff61099cb5f0894739646d59f26b14689f26d3da1bbe9817052a0be6701958"
   },
   "archive/gov/ndis-review/copyright-and-disclaimer.html/current.html": {
     "domain": "ndis-review",
@@ -773,55 +773,55 @@
   },
   "archive/gov/ndis-review/copyright-and-disclaimer/current.html": {
     "domain": "ndis-review",
-    "sha256": "ebdff581712f5f86553cea778a8673eeafadea995eddfd929cbe54659851be91"
+    "sha256": "014596e2ea0b9c6dd23bfa2a47975da312ddfbf91f07c013875ddaf0a4c7c6ad"
   },
   "archive/gov/ndis-review/events.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "beca82cb71e5a5e160941afddc90983db536145c9ccb2213fca2e7a75cb05618"
+    "sha256": "4ae0a6fd50a95cd74b64c15b224049f0898e441e5d4304f981f9e13436511365"
   },
   "archive/gov/ndis-review/events/current.html": {
     "domain": "ndis-review",
-    "sha256": "e232feb755de7b83ab8cbd74787791de741df73333bbbdc78dff16436b1621b6"
+    "sha256": "87f5d2b31ac8ea4ee4a78cc3118ab540251aef18c3617e49272d57749fc15397"
   },
   "archive/gov/ndis-review/index/current.html": {
     "domain": "ndis-review",
-    "sha256": "96ecb3a6319a6c30245c3ddb3e49dd39385ac5a91af9b3d2bafa1cb9db10a99f"
+    "sha256": "5726f7207fd0996adc6d2fa7b94e2ecf35559ae94a8a1caacf671d903e40800f"
   },
   "archive/gov/ndis-review/manifest.json": {
     "domain": "ndis-review",
-    "sha256": "8a0e21e27d3a2c63c7af6993832b64607a6975a4ea3fcd98942a2e85576057d2"
+    "sha256": "6f13bceb3da98c9d7b0afcd86de330c3efa2561c2ebbeabbc51f8195f632ed98"
   },
   "archive/gov/ndis-review/news/current.html": {
     "domain": "ndis-review",
-    "sha256": "0e042f9f79242e43d8d3c1e9796e0fbafd38ed95a169759839f5237ce88cdcf0"
+    "sha256": "122ed599cd325af553b8141878b0a508051b1c30ef6d9e4b2f4d85d924fcf3bf"
   },
   "archive/gov/ndis-review/news/final-report-has-been-published.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "281d1e5beb6b848fde46e4f25fbc7af04c41c091655ab886f2aab9f679303017"
+    "sha256": "2325398fb6b69dcdd4162e62c7b4fbedc9a44a8430318b5257f942963beec4d7"
   },
   "archive/gov/ndis-review/privacy/current.html": {
     "domain": "ndis-review",
-    "sha256": "b04fb68f74256963d1b9d4c82284b77982b3d5841555db0ba3e5e9ac594569e7"
+    "sha256": "d5b34a9071bb2fbffa1a2d5b88d7d7d3f6fe421e24bd3b3fa3b9284769f035db"
   },
   "archive/gov/ndis-review/resources.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "2ad5cab348e11802c993ec458f021237451fdb65f4c853784e8a4eed97e34473"
+    "sha256": "136a4fb81ba1a04d7ed565c04d7fc03eccb448e96c3e0229a3490239eacaffcb"
   },
   "archive/gov/ndis-review/resources/current.html": {
     "domain": "ndis-review",
-    "sha256": "6ce6076475c5b1b5e3445f14a8ab9a5e9e853488e507b1c2a1d5eafc8f467f90"
+    "sha256": "2ed0ae5bb4c3390dc549039f96bb67a2df37b44c07fdcf9cf0259632ff19141f"
   },
   "archive/gov/ndis-review/resources/fact-sheet/access-support-needs-assessment-and-budget-setting.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "1ef45011e85be443bfc6d3404de5ef66450f5f08f9ab9b7a20940dc27df3dc0d"
+    "sha256": "41bbcb0ab318051573386ec3941fdbf791197d980bcbe91a44334a7879ff5804"
   },
   "archive/gov/ndis-review/resources/fact-sheet/commissioned-reports.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "b57f9af2d744f29130ab593af581a61f55cedd621774f4823e65bc390f0e6aa8"
+    "sha256": "422f8d2dbb700684405651758140fc7545bf9f1bc0a4b68d3bfdee52da01d973"
   },
   "archive/gov/ndis-review/resources/fact-sheet/connected-system-supports-all-people-disability.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "df96a773ed20cd268746f4cf5d80fd7585bb3423d6a884f3cdd730c9d743ec3c"
+    "sha256": "09bf1a566c5af20b2a3df3b3fb1046c380b42e365a4b24000631605715e373f3"
   },
   "archive/gov/ndis-review/resources/fact-sheet/current.html": {
     "domain": "ndis-review",
@@ -829,51 +829,51 @@
   },
   "archive/gov/ndis-review/resources/fact-sheet/disability-service-providers.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "98989f3592b0ce3567e1cb389f4e2a118f9a28888f86f27a37d239a4a8ed22e7"
+    "sha256": "0f43287ee9c81cba406bf2352b02bb369700d924c9778a947b3584ec8d288e13"
   },
   "archive/gov/ndis-review/resources/fact-sheet/disability-support-workers.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "bbca62094ae76b415e2cf673fc16b0387d1abef55991bc421b62235ad1a29cf5"
+    "sha256": "d389ceb8e27de06ad0931624f9c16ef7f602638fa837a67955cfbdec80189fd0"
   },
   "archive/gov/ndis-review/resources/fact-sheet/finding-your-way-around-help-navigator.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "a0a2a6b00f410f43c0e19e9d56825220a29c3d9d25662f79177f32c8cceff8a4"
+    "sha256": "1f97d8d26a786fafdc20cb7c86d800f340d8be4799694ddc594fc4ecbc92f7c2"
   },
   "archive/gov/ndis-review/resources/fact-sheet/first-nations-communities.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "492c3946ce84191e24ece5fe42578430a9462ed72f53eb89f647e46af0d8e866"
+    "sha256": "d1e1f72bd5bfc9ea3c6d8a052aa0aeb81d148e1a0f1fd2d13d085bcc4130abbe"
   },
   "archive/gov/ndis-review/resources/fact-sheet/foundational-supports-all-people-disability.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "00b58cac48a8cc42c66f9e3f4d6f65a630a1c68d6e94cfc54c519dc79622ff4d"
+    "sha256": "0acc4dad0912e36652610e77bece82ed99c3fee6d3eb158247709e25c3aaa6d3"
   },
   "archive/gov/ndis-review/resources/fact-sheet/frequently-asked-questions.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "ba7bd9d7184b11acb0b289af395aa767ebf20f46248d44b09742c878aae0b752"
+    "sha256": "a707bdf95ffadf684bb1822c8e39be6e89c02d7fe38cd4b78e19bdb1da166f2d"
   },
   "archive/gov/ndis-review/resources/fact-sheet/housing-and-living-supports.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "51a407e7eb3d4c6d6ab7e8fe878e66967ab2012f18ed866d868ff4017fe7df38"
+    "sha256": "2cda814dc402a18ab5fc7eb2257fd4ded27c9eab3eabe855b50cefe5dbca27e8"
   },
   "archive/gov/ndis-review/resources/fact-sheet/new-connected-system-support-and-new-early-intervention-ndis-pathway.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "83e03d264d3852bc50146755e00aef587c1516826e35dc5a07542e31ca7db891"
+    "sha256": "98100c539f715fc6bb455535834c9a3ea7b0caace7550572793969ef4ee76a62"
   },
   "archive/gov/ndis-review/resources/fact-sheet/psychosocial-supports.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "9074f093172bd6816131892c43ed5bc26d06570b40f64e6b7db61c6f3074e6e8"
+    "sha256": "3b35eb2198ee8aa14caa58813b074937e0e06cae7e0eca3e763d2917c077ac81"
   },
   "archive/gov/ndis-review/resources/reports/our-final-report-guide-people-disability-and-their-families-2023.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "1177b475c0c2ae966c91279a5d720fa70f5e3366edff26fc5e81472267344a0b"
+    "sha256": "1a785b8c43e5f2349f3dcb8480730ddf7525f7ca500e92033656bdd2d9afc782"
   },
   "archive/gov/ndis-review/resources/reports/working-together-deliver-ndis-supporting-analysis.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "9d2cc06dc729f13a15d05cb38e936b3bc6f0d2724ce636322c42662d8b6ab8e1"
+    "sha256": "69f7e18fbecceea3ae1f4e798da7721a9f27e1868503fc2b82e806f98b62b0f6"
   },
   "archive/gov/ndis-review/resources/reports/working-together-deliver-ndis.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "7d958a87844805b3fd8c324b02674f28a16bb3560c73af17853b9d8be6d8af64"
+    "sha256": "9d5fe05f2847478d79ddd1ca6b74767d4ea221af8931eeddababb3cc198f66fd"
   },
   "archive/gov/ndis-review/resources/reports/working-together-deliver-ndis/current.html": {
     "domain": "ndis-review",
@@ -1209,7 +1209,7 @@
   },
   "archive/gov/ndis-review/sites/default/files/terms-of-reference-easy-read/current.html": {
     "domain": "ndis-review",
-    "sha256": "cd8010b1643a00570a565ee0862fe9439ec5f0c0b3780055de5220f27cc750f1"
+    "sha256": "fbe440e89c68e2077df3473a36d75aa0da98c1a7c25c05f68c621210a18295a5"
   },
   "archive/gov/vic-gov/pages/STEM-in-early-childhood/current.html": {
     "domain": "vic-gov",
@@ -1501,7 +1501,7 @@
   },
   "archive/gov/vic-gov/pages/early-childhood-school-closures/current.html": {
     "domain": "vic-gov",
-    "sha256": "18563d45ef4966b8e66872e85d0a425804d4b64cb4110146b6f9b258eb8d11d9"
+    "sha256": "6fac6c3676f23222e0911017462be9032948d3253e9ebee1e17ae7291ff77a77"
   },
   "archive/gov/vic-gov/pages/early-childhood-service-funding-and-grants/current.html": {
     "domain": "vic-gov",
@@ -1613,7 +1613,7 @@
   },
   "archive/gov/vic-gov/pages/early-childhood-update-28-october-2026/updated-victorian-early-years-learning-and-development-framework/current.html": {
     "domain": "vic-gov",
-    "sha256": "75adbc8beebd7e9ffb87c3877854043001316995295399e3a675fba0d1225b8a"
+    "sha256": "e5db323abcde8b2c46b2015144420a5a75dbe415f3144d7da0d61a6f5eaa85dd"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-28-october-2026/victorian-early-years-awards-2026-winners/current.html": {
     "domain": "vic-gov",
@@ -2085,7 +2085,7 @@
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2025/complying-australias-foreign-relations-act/current.html": {
     "domain": "vic-gov",
-    "sha256": "c3c7f706c89c68ee1f2df12febbfbeb639ec54811cc458d920e67f5929478779"
+    "sha256": "fabf1a4f3c17befe9332f62755acbf1578e15dc35234fd12997b339861685072"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2025/current.html": {
     "domain": "vic-gov",
