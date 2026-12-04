@@ -1,8 +1,9 @@
-# vic-gov latest archive changes
+# Victorian Government latest changes
+
+Checked: 2026-12-04T08:19:59Z
 
 ## MODIFIED
 
-- `archive/gov/vic-gov/pages/early-childhood-school-closures/current.html`
-- `archive/gov/vic-gov/pages/early-childhood-update-28-october-2026/updated-victorian-early-years-learning-and-development-framework/current.html`
-- `archive/gov/vic-gov/pages/early-childhood-update-february-2025/complying-australias-foreign-relations-act/current.html`
+- https://www.vic.gov.au/early-childhood-school-closures
+- https://www.vic.gov.au/early-childhood-update-february-2025/complying-australias-foreign-relations-act
 
