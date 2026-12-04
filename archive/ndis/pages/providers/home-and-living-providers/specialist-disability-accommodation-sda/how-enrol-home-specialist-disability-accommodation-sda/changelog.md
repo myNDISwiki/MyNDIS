@@ -678,3 +678,34 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-04T23:17:25Z — changed
+
+- Previous SHA-256: `7dce15591da14a783611ed2bc98437b1c9ba7ede85d152edb0f5ddf25f4bd6ff`
+- New SHA-256: `9263fc18147d2be913405b6a5b373dfd4ebda6b9d52f37d34c3ce1d5093b14d6`
+- Visible text lines added: 0
+- Visible text lines removed: 3
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -86,8 +86,6 @@
+ Pricing arrangements
+ What is the annual pricing review
+ What is the support catalogue
+-How we make pricing recommendations
+-Pricing updates
+ Pricing archive
+ Expand or collapse sub-menu for Pricing archive
+ Pricing arrangements archive
+@@ -189,7 +187,6 @@
+ Investment in SDA
+ SDA tools or resources
+ Expand or collapse sub-menu for SDA tools or resources
+-What are the SDA pricing arrangements
+ SDA pricing review
+ SDA demand data
+ SDA design standards
+```

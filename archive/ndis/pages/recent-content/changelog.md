@@ -2566,3 +2566,59 @@ The page bytes changed, but no visible main-content wording change was detected.
 -How to support participants as a plan manager
 -1 December 2026
 ```
+
+## 2026-12-04T23:17:25Z — changed
+
+- Previous SHA-256: `b7ad2ac5bf16b8c1aec059f6aaea7b02dca9f65e6c8532b3cb34d50852d78d5e`
+- New SHA-256: `ed0fb2ff68fe5ba3422218fcedc9b7d3a7d2959ca3f45f6add3227847cce7fc1`
+- Visible text lines added: 18
+- Visible text lines removed: 18
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -5,23 +5,23 @@
+ Save page as PDF
+ Page title
+ Updated
++Pricing arrangements
++4 December 2026
++Participant Service Guarantee
++4 December 2026
++What are the NDIS pricing arrangements
++4 December 2026
++National Disability Insurance Scheme (NDIS), Tennant Creek, 0862
++4 December 2026
++National Disability Insurance Scheme (NDIS), Victoria Park, 6100
++4 December 2026
++LGBTIQA+ Strategy
++4 December 2026
++Pricing changes to improve quality and accountability in the NDIS
++4 December 2026
++Local Area Coordinator (LAC) partner, Gympie, 4570
++3 December 2026
++NDIS claiming rules tightened to protect participants from bad actors
++3 December 2026
+ What is the support catalogue
+ 3 December 2026
+-Automated administrative action
+-3 December 2026
+-Planned system updates 4-5 December 2026
+-3 December 2026
+-Legislation
+-3 December 2026
+-Local Area Coordinator (LAC) partner, Kadina, 5554
+-2 December 2026
+-Local Area Coordinator (LAC) partner, Mile End, 5031
+-2 December 2026
+-Board of the National Disability Insurance Agency
+-2 December 2026
+-Board profiles
+-2 December 2026
+-FOI disclosure log
+-2 December 2026
+-How to troubleshoot claims and payments
+-1 December 2026
+```

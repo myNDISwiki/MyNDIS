@@ -671,3 +671,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  Governance
  Automated administrative action
 ```
+
+## 2026-12-04T23:17:25Z — changed
+
+- Previous SHA-256: `edda1eb931ed38fc7b81e88f2f2ba4e9a69c7b46cdc9706f3d71782bff843389`
+- New SHA-256: `f25b76e79b7b5b73e201ea8c423757c9e2e32fb07b92a0dc1b3a1f68262f7df8`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

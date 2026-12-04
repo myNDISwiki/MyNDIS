@@ -772,3 +772,12 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-04T23:17:25Z — missing
+
+- Previous SHA-256: `c6f2817729b53aed7aa26f6d985dd5fc6a5503ca6bcdc746c95217770cec4231`
+- New SHA-256: `c6f2817729b53aed7aa26f6d985dd5fc6a5503ca6bcdc746c95217770cec4231`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page disappeared from the current NDIS sitemap. Its last archived copy remains preserved.

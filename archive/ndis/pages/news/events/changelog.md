@@ -2603,3 +2603,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  Watch our webinars
  (External website)
 ```
+
+## 2026-12-04T23:17:25Z — changed
+
+- Previous SHA-256: `7259b6bbaad3e3cda2e946ea72789f9d465f91222809db05192602acdb0e384e`
+- New SHA-256: `a559895c64f0bf4452883a9dcc1eac5ab87c172c37e273cd990151d950568638`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

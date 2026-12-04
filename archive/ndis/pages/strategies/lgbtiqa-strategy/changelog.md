@@ -686,3 +686,103 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-04T23:17:25Z — changed
+
+- Previous SHA-256: `f33c0d9795657615857bd138b84642106c55dd3e89cf0aff9ad1630989f4b832`
+- New SHA-256: `d2251a058d12de8c8e50fcf5b45832fc52cd5206dfb7d2682513ac88c0e2a433`
+- Visible text lines added: 30
+- Visible text lines removed: 49
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -4,55 +4,36 @@
+ Listen
+ Print this page
+ Save page as PDF
+-The NDIA is committed to ensuring that people with disability from the lesbian, gay, bisexual, transgender, intersex, queer, asexual, sistergirl and brotherboy (LGBTIQASB+) communities have an equal and equitable chance to benefit from the NDIS.
+-The NDIA LGBTIQA+ Strategy (the strategy) outlines our commitment to being respectful and responsive to the diverse needs of people with disability who identify as LGBTIQA+, their families, carers and communities.
+-A range of actions have already been taken to improve the experience of LGBTIQA+ participants which are having a significant impact. Our strategy will build on these foundations to ensure the best outcomes for LGBTIQA+ participants and communities.
+-The strategy was developed in consultation with people with disability who identify as LGBTIQA+ and peak organisations in the LGBTIQA+ community and disability sector.
+-We are currently in the process of updating the NDIA LGBTIQASB+ Strategy.
+-To kick off this work, we met with a number of participants, carers, family members, and representative organisations at the LGBTIQASB+ Summit held at the Victorian Pride Centre in July.
+-Read the strategy:
+-LGBTIQA+ Strategy (DOCX 2.7MB)
+-LGBTIQA+ Strategy (PDF 1.2MB)
+-Or see the Easy Read strategy:
+-Easy Read - LGBTIQA+ Strategy (DOCX 43KB)
+-Easy Read - LGTIQA+ Strategy (PDF 4.9MB)
+-The strategy in other languages
+-Arabic
+-(DOCX 2.6MB)استراتيجية +LGBTIQA
+-(PDF 2.9MB)استراتيجية +LGBTIQA
+-Chinese (simplified)
+-LGBTIQA+战略 (PDF 2.9MB)
+-LGBTIQA+战略 (DOC 2.7MB)
+-Chinese (traditional)
+-LGBTIQA+策略 (PDF 3.2MB)
+-LGBTIQA+策略 (DOC 2.6MB)
+-Filipino (Tagalog)
+-Istratehiya sa LGBTIQA+ (PDF 2.7MB)
+-Istratehiya sa LGBTIQA+ (DOCX 2.7MB)
+-French
+-Stratégie LGBTIQA+ (PDF 2.7MB)
+-Stratégie LGBTIQA+ (DOCX 2.7MB)
+-Greek
+-Στρατηγική ΛΟΑΤΚΙΑ+ (PDF 2.8MB)
+-Στρατηγική ΛΟΑΤΚΙΑ+ (DOCX 2.6MB)
+-Hindi
+-एलजीबीटीआईक्यूए+ कार्यनीति (PDF 1.3MB)
+-एलजीबीटीआईक्यूए+ कार्यनीति (DOCX 2.7MB)
+-Italian
+-Strategia LGBTIQA+ (PDF 2.7MB)
+-Strategia LGBTIQA+ (DOCX 2.7MB)
+-Macedonian
+-ЛГБТИКА+ Стратегија (PDF 2.8MB)
+-ЛГБТИКА+ Стратегија (DOCX 2.7MB)
+-Samoan
+-Ta'iala mo le NDIA LGBTIQA+ (PDF 2.8MB)
+-Ta'iala mo le NDIA LGBTIQA+ (DOCX 2.6MB)
+-Spanish
+-Estrategia LGBTIQA+ (PDF 2.8MB)
+-Estrategia LGBTIQA+ (DOCX 2.6MB)
+-Vietnamese
+-Chiến lược LGBTIQA+ (PDF 2.8MB)
+-Chiến lược LGBTIQA+ (DOCX 2.7MB)
++We’re committed to  an equal and equitable NDIS for people with a disability from lesbian, gay, bisexual, transgender, intersex, queer, and asexual (LGBTIQA+) communities. The ‘+’ means other words people use to describe diverse bodies, genders or sexualities.
++The LGBTIQA+ Strategy will help improve experiences and outcomes for people with disability from LGBTIQA+ communities when accessing and using the NDIS.
++We thank the LGBTIQA+ participants, their families, chosen families, carers and communities who shared their experiences to help us develop this new strategy.
++Their lived experience is at the centre of the strategy.
++Strategy priorities
++The LGBTIQA+ Strategy has 4 priority areas.
++Work with and listen to LGBTIQA+ communities
++This helps us design an NDIS that respects and supports people with disability from LGBTIQA+ communities.
++Provide a culturally responsive service
++This helps us provide a service that is safe and responsive to the diverse needs of people with disability from LGBTIQA+ communities.
++Work with providers and mainstream services to improve the experience of LGBTIQA+ communities
++This helps providers and mainstream services understand how to deliver safe services to people with disability from LGBTIQA+ communities.
++Gather and share information to improve LGBTIQA+ participant outcomes
++This helps us understand participant needs, improve services and report improvements in outcomes for participants from LGBTIQA+ communities.
++Delivering the LGBTIQA+ Strategy
++We’ll work with LGBTIQA+ communities to deliver strategy commitments.
++We’ll advertise opportunities to get involved on
++NDIS Engage
++and through Participant First.
++LGBTIQA+ Strategy documents
++Download the LGBTIQA+ Strategy:
++LGBTIQA+ Strategy-2026-30
++(DOCX 2.7MB)
++LGBTIQA+ Strategy-2026-30
++(PDF 5.6MB)
++Download the LGBTIQA+ Strategy in Easy Read:
++Easy Read - LGBTIQA+ Strategy-2026-2030
++(DOCX 43KB)
++Easy Read -LGBTIQA+ Strategy-2026-2030
++(PDF 8.9MB)
+ Main navigation sidebar
+ Strategies
+ Artificial intelligence (AI)
+```

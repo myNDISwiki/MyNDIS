@@ -1237,3 +1237,53 @@ The page bytes changed, but no visible main-content wording change was detected.
  1
  2
 ```
+
+## 2026-12-04T23:17:25Z — changed
+
+- Previous SHA-256: `94980ddbfd453d7a7ddac4bce23c3c61e1dc654550f568253c7b38e85780483b`
+- New SHA-256: `25913214517ee48a78970d2f7bee42545c4f7bdccb5f2b4cd3662d414de68db3`
+- Visible text lines added: 8
+- Visible text lines removed: 7
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -21,7 +21,7 @@
+ NT
+ (1)
+ December 2026
+-(1)
++(2)
+ November 2026
+ (3)
+ October 2026
+@@ -113,6 +113,13 @@
+ Category
+ Media release
+ Media release from the Minister
++Pricing changes to improve quality and accountability in the NDIS
++The Australian Government is making important changes to NDIS pricing to encourage more providers to register to ensure stronger accountability and high-quality supports for NDIS participants.
++Date
++4 December 2026
++Category
++Media release
++Media release from the Minister
+ NDIS claiming rules tightened to protect participants from bad actors
+ The Australian Government is slashing the timeframe for making an NDIS claim, cracking down on fraudulent attempts to drain NDIS participant plans.
+ Date
+@@ -144,12 +151,6 @@
+ A Sydney man, 36, has been charged over his alleged role in a sophisticated $1.8 million fraud, following an investigation by the Australian Government Fraud Fusion Taskforce (FFT).
+ Date
+ 9 October 2026
+-Category
+-Media release
+-Trusted local NDIS support expands across remote Australia
+-More First Nations people with disability in remote communities will get trusted local, face-to-face help to understand and make the most of their NDIS supports closer to home.
+-Date
+-7 October 2026
+ Pagination
+ 1
+ 2
+```

@@ -689,3 +689,56 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-04T23:17:25Z — changed
+
+- Previous SHA-256: `22f842b7bfb7af7e9fab87ecf0bf2cf71c322b7041b926c707700d5eda844f4d`
+- New SHA-256: `213958c05f369bbff26a2078b9f4babcb18fb54b30cfac813d03f75842fd555f`
+- Visible text lines added: 6
+- Visible text lines removed: 11
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -19,12 +19,11 @@
+ What a check-in is
+ A check-in is when we talk with you about how your NDIS plan is going and if it still meets your needs.
+ What check-ins are for
+-You will usually have a check-in 2 to 3 months before your plan ends or if you have big changes coming up in your life. Changes could be things like moving house, changing jobs or starting a new relationship.
+-We’ll send you a letter about your check-in and what you need to do.
+-We might ask you for a check-in is if we notice you are spending your funding faster or slower than expected.
+-We may also check-in with you to make sure you are safe or if you’ve asked us to give you more support.
++We might ask you for a check-in if we notice you are spending your funding faster or slower than expected.
++We may also check-in with you to make sure you are safe, or if you’ve asked us to give you more support.
+ You can ask us for a check-in if your plan is no longer working for you, and you think you might need more, less or different supports.
+-You can also ask for more regular check-ins if this is your first plan and you want help to make sure it’s working for you.
++You can also ask for a check-in if you have big changes coming up in your life. Big changes could be things like moving house, changing jobs or starting a new relationship.
++You can ask for more regular check-ins if this is your first plan and you want help to make sure it’s working for you.
+ Having a check-in doesn’t mean your plan needs to change.
+ What a check-in is like
+ Your
+@@ -40,11 +39,6 @@
+ if your NDIS supports still meet your disability needs
+ if your life or goals have changed
+ if you know of any changes coming up in your life.
+-We’ll always let you know when we’d like to set up a check-in. This gives you time to
+-prepare
+-and
+-collect any information or evidence
+-that might help us understand your life and supports.
+ Check-ins are confidential. We won’t share the information you tell us at your check-in with anyone else, unless you have given us
+ consent
+ to share your information.
+@@ -53,7 +47,8 @@
+ You can bring a family member, trusted person or someone who helps you with your plan to your check-in.
+ Easy Read
+ Download check-ins in Easy Read:
+-Check-ins (PDF 3.5MB)
++Check-ins
++(PDF 3.5MB)
+ Main navigation sidebar
+ For participants
+ Creating a plan
+```

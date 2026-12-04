@@ -829,3 +829,54 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-04T23:17:25Z — changed
+
+- Previous SHA-256: `f33abc66d03494260601ff836ada538e3ef3cd39034927ecb7c0c03da768dea3`
+- New SHA-256: `48f769a20106fc7554b6ccb6a9dc2e8326a0f9ec743543e6c4f307efa60b9997`
+- Visible text lines added: 9
+- Visible text lines removed: 7
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -22,10 +22,8 @@
+ This could be ongoing changes to your:
+ ability to do daily activities
+ living arrangements, education, work or help from others.
+-We may contact you about a plan reassessment if:
+-you are coming to the end of your current plan and you need significant changes
+-we have information that your support needs have changed.
+-You can also request a plan reassessment if your situation has significantly changed your needs.
++You can ask for a plan reassessment if your situation has significantly changed your needs.
++We may also contact you about a plan reassessment at any time if we have information your support needs have changed.
+ What asking for a plan reassessment is like
+ Complete the plan reassessment request form
+ You, your plan nominee or child representative must give us a completed plan reassessment request form when you ask for a significant change to your plan.
+@@ -40,8 +38,10 @@
+ You only need to use this form when you need significant changes and you don’t have a regular check-in coming up.
+ Plan reassessment request form
+ Download the plan reassessment request form:
+-Plan reassessment request form (DOCX 125KB)
+-Plan reassessment request form (PDF 619KB)
++Plan reassessment request form
++(DOCX 125KB)
++Plan reassessment request form
++(PDF 619KB)
+ We need evidence to reassess your plan
+ You need to give us
+ evidence
+@@ -83,7 +83,9 @@
+ We’ll reassess your plan with you. We’ll look at the NDIS supports you need to meet your disability support needs.
+ We’ll send you a copy of your new plan within 7 days of your plan being approved, after we reassess your plan.
+ We decide to vary your plan
+-We may decide to make changes to vary your plan if your current plan is mostly working for you and we think it matches your situation, support needs and goals.
++We may decide to make changes to
++vary your plan
++if your current plan is mostly working for you and we think it matches your situation, support needs and goals.
+ We can vary your plan without doing a full reassessment.
+ If you don’t agree with our decision
+ If we make a decision about your plan you don’t agree with, you can request an internal
+```

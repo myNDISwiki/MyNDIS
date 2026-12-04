@@ -723,3 +723,127 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-04T23:17:25Z — changed
+
+- Previous SHA-256: `f2a1c8fa3aaf8753f5428bf8eccc1bd59db9160c5dd4ecb486e615c96351a324`
+- New SHA-256: `93f114629f896dc7cc2e367ffd1754b374d640ec9fa0a1748e10e428536b6a71`
+- Visible text lines added: 26
+- Visible text lines removed: 66
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -7,36 +7,34 @@
+ Print this page
+ Save page as PDF
+ On this page:
+-Learn about plan reassessments
+-What happens at your check-in
+-Asking for a change to your next plan
+-Keep your next plan the same as your current one
++When to start thinking about your next plan
++What happens at a plan check-in
++If you don't need changes to your plan
+ On this page:
+-1 - Learn about plan reassessments
+-2 - What happens at your check-in
+-3 - Asking for a change to your next plan
+-4 - Keep your next plan the same as your current one
++1 - When to start thinking about your next plan
++2 - What happens at a plan check-in
++3 - If you don't need changes to your plan
+ Update
+-: Due to
+-new NDIS laws
+-budgets will be progressively reduced for social, economic and community participation supports and improved daily living skills.
+-The budget reductions will be applied to new and reassessed plans from 1 October 2026 and renewed plans from 1 February 2027.
+-Learn more about the
+-legislation changes
+-.
+-Learn about plan reassessments
+-We’ll work with you to create a new plan when it’s 56 days from its reassessment date if your situation has significantly changed. We call this process a
+-plan reassessment
++: Plan renewals will start from 1 February 2027. Renewals will replace plan continuations or roll-overs. Renewals will happen automatically and won’t always involve a check-in. You can ask us for a check-in at any time to talk about your current or next plan.
++Learn more about
++plan renewals
+ .
+ When to start thinking about your next plan
+-Your
+-my NDIS contact
+-will contact you to organise a time to
+-check-in
+-about 2 to 3 months before your plan’s reassessment date.
+-Your my NDIS contact will get in touch with you the way you’ve asked us to contact you. This may be by phone, email or letter.
+-Your my NDIS contact will talk to you to about your current plan, how it’s been going and if the NDIS supports in it reflect your needs.
+-What happens at your check-in
++If your support needs have changed
++You don’t have to wait until your plan end date to ask for changes to your plan or NDIS supports. You can ask for a plan reassessment at any time if you have significant and ongoing changes to your support needs.
++You’ll need to provide evidence and complete the plan reassessment form.
++Find out more about
++plan reassessments
++.
++We can also
++vary your current plan
++if you need small changes.
++If you have a plan check-in
++We may contact you at any time to offer you a plan check-in.
++We’ll get in touch with you the way you’ve asked us to contact you. This may be by phone, email or letter.
++You can also ask us to schedule a check-in if you want to talk about your current or next plan and supports.
++We’ll talk to you to about your current plan, how it’s been going and if the NDIS supports in it reflect your needs. We can also talk to you about whether a plan reassessment might be an option for you.
++What happens at a plan check-in
+ At your check-in, your my NDIS contact might ask you:
+ how you’re going
+ how you’re tracking against your goals
+@@ -50,46 +48,8 @@
+ Learn more about
+ how to prepare for your check-in
+ .
+-Asking for a change to your next plan
+-Your my NDIS contact will talk to you about the kinds of information and evidence we need to make a change to your plan. They’ll also explain how to
+-gather this information
+-.
+-You can also ask your
+-support coordinator
+-or
+-recovery coach
+-for help to collect the information we need.
+-Your
+-NDIA planner
+-uses your information and evidence to decide about the change you’ve asked for and the types of NDIS supports you might need in your next plan.
+-Your NDIA planner will invite you to a plan meeting to talk about your new plan to explain the decisions they’ve made about your NDIS supports, if your next plan is different to your current one.
+-Tip: You don’t have to wait until your plan’s reassessment date to ask for changes.
+-You can ask for a
+-plan reassessment
+-at any time if you have significant and ongoing changes to your support needs.
+-Keep your next plan the same as your current one
+-You don’t have to change your plan if it’s working well
+-Let us know at your check-in if your plan’s working well for you. We can vary your current plan instead of creating a new one. Or we may continue your plan if it’s working for you.
+-Before you do that, here are some things to consider:
+-Do you have the right NDIS supports in place?
+-Have your circumstances changed since creating your last plan?
+-Are you happy with your goals?
+-Are your NDIS supports working well for you?
+-Has anything not worked so well in this plan?
+-Are you expecting any changes in your life in the coming months?
+-Changes can be small
+-We can vary your current plan if we need to make small changes.
+-Learn more about
+-plan variations
+-.
+-We may continue your plan
+-We call this a plan continuation. Your plan will continue for up to 12 months instead of being reassessed and getting a new plan.
+-Your continued plan will have the same funding amounts in your core and capacity building budgets as your previous plan. The funding amounts will be indexed.
+-Any unspent funding for NDIS supports from your previous plan can still be used. These funds will remain in the continued plan.
+-Tip: You don’t need to have a plan meeting.
+-You won’t need to have a
+-plan meeting
+-if we vary or continue your plan. It’ll automatically be uploaded to your participant portal and the my NDIS app.
++If you don't need changes to your plan
++You don’t need to do anything if your plan’s working well for you. Your plan will be continued or renewed, depending on its end date.
+ Main navigation sidebar
+ For participants
+ Creating a plan
+```

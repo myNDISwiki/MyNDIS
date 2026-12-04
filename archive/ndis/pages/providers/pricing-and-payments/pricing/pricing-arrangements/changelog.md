@@ -817,3 +817,128 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-04T23:17:25Z — changed
+
+- Previous SHA-256: `024c57e29a45af22a35f732e835077dcc235ef47add7fc7b60d42039f49a3279`
+- New SHA-256: `36ea47c3fa3605bed225c473d31c80a29abf749001c3318b0a1f1ba7fd433793`
+- Visible text lines added: 48
+- Visible text lines removed: 20
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -7,16 +7,22 @@
+ Print this page
+ Save page as PDF
+ On this page:
+-The NDIS pricing schedules
++NDIS pricing schedules
+ Other pricing and claiming guidance documents
++How we make pricing recommendations
+ On this page:
+-1 - The NDIS pricing schedules
++1 - NDIS pricing schedules
+ 2 - Other pricing and claiming guidance documents
+-Update: New pricing schedule – effective 1 December 2026.
+-An updated pricing schedule has been released. It includes price changes as part of the Fair Work Commission’s Gender-Based Undervaluation Priority Awards Review and new support items for high support needs plan variations. Learn more about the
++3 - How we make pricing recommendations
++Update: Upcoming changes to NDIS pricing schedules.
++We’ll release a summary of the NDIS price changes from 1 January 2027 soon.
++New pricing schedules will be published on 1 January 2027. These will have new price limits for some supports delivered by unregistered providers to plan-managed participants. Learn more about the
++upcoming pricing changes
++.
++An updated pricing schedule was released on 1 December 2026. Learn more about this
+ new pricing schedule
+ .
+-The NDIS pricing schedules
++NDIS pricing schedules
+ The Minister’s pricing determination sets price limits for NDIS supports.
+ The NDIS pricing schedules set out the price limits payable for NDIS supports, including
+ specialist disability accommodation (SDA).
+@@ -39,21 +45,15 @@
+ NDIS pricing schedule for SDA
+ (DOCX 363KB) – effective 24 September 2026
+ Other pricing and claiming guidance documents
+-We will shortly publish updated pricing and claiming guidance documents.
++We'll shortly publish updated pricing and claiming guidance documents.
+ Other previous versions of our pricing documents, including the pricing schedules, can be found in the
+ pricing archive
+ .
+-Pricing arrangements and price limits for 2025-26
+-Download the NDIS pricing arrangements and price limits:
+-NDIS pricing arrangements and price limits 2025–26
+-(PDF 1MB)
+-NDIS pricing arrangements and price limits 2025–26
+-(DOCX 381KB)
+-Pricing arrangements for specialist disability accommodation
+-Pricing arrangements for specialist disability accommodation (SDA) is a summary of prices that apply to SDA.
+-Learn more about the
+-SDA pricing arrangements
+-.
++SDA price calculator
++The SDA price calculator can help you understand the expected annual income for an enrolled SDA home.
++Download the SDA price calculator:
++NDIS SDA price calculator 2026-27
++(XLSX 128KB)
+ Bereavement addendum
+ The NDIS bereavement addendum lists NDIS supports providers can claim after a participant has died.
+ NDIS bereavement addendum 2025-26
+@@ -71,6 +71,37 @@
+ (PDF 600KB) - effective 1 July 2026
+ NDIS disability support worker cost model 2026–27
+ (DOCX 122KB) - effective 1 July 2026
++How we make pricing recommendations
++Developing pricing advice
++We have a key role in market stewardship across disability support markets, along with the:
++Department of Health, Disability and Ageing
++National Disability Insurance Scheme Quality and Safeguards Commission.
++NDIS prices need to be fair, based on evidence and sustainable so participants continue to have access to high-quality supports.
++Each year we complete detailed analysis called the
++annual pricing review (APR)
++. This work assesses NDIS prices based on a range of factors, including:
++supply and demand in the market
++prices in other markets
++wage rates
++broader economic factors.
++We then make pricing recommendations on what changes, if any, are required.
++We’ll use the APR process to inform our pricing advice to the Minister for Disability and the National Disability Insurance Scheme for the purpose of making a pricing determination.
++We regularly release
++market monitoring reports
++to assist stakeholders to understand market trends and
++quarterly reports
++on the performance of the NDIS.
++3-year pricing workplan
++The
++3-year pricing workplan
++sets out a program for pricing improvements designed to ensure NDIS markets can deliver high-quality, sustainable supports participants.
++Pricing Arrangement Reference Group (PARG)
++We have an
++independent Pricing Arrangement Reference Group (PARG)
++to provide advice on price arrangements to support the best possible outcomes for participants.
++Learn more about
++PARG
++and its terms of reference and current members.
+ Main navigation sidebar
+ For providers
+ Pricing and payments
+@@ -80,8 +111,6 @@
+ Pricing arrangements
+ What is the annual pricing review
+ What is the support catalogue
+-How we make pricing recommendations
+-Pricing updates
+ Pricing archive
+ Expand or collapse sub-menu for Pricing archive
+ Pricing arrangements archive
+@@ -183,7 +212,6 @@
+ Investment in SDA
+ SDA tools or resources
+ Expand or collapse sub-menu for SDA tools or resources
+-What are the SDA pricing arrangements
+ SDA pricing review
+ SDA demand data
+ SDA design standards
+```

@@ -773,3 +773,32 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-04T23:17:25Z — changed
+
+- Previous SHA-256: `e7c0985e0ab97a35cb39bd5839005038df8f4591c9927a90309120682dc21aa1`
+- New SHA-256: `b46c342361842b06e86836419568206282ca8eb14870c429d56e7cb187a4a273`
+- Visible text lines added: 6
+- Visible text lines removed: 2
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -14,8 +14,12 @@
+ 1 - What the NDIS pricing arrangements are
+ 2 - What the NDIS pricing arrangements are for
+ 3 - What the NDIS pricing arrangements are like
+-Update: New pricing schedule – effective 1 December 2026.
+-An updated pricing schedule has been released. It includes price changes as part of the Fair Work Commission’s Gender-Based Undervaluation Priority Awards Review and new support items for high support needs plan variations. Learn more about the
++Update: Upcoming changes to NDIS pricing schedules.
++We'll release a summary of the NDIS price changes from 1 January 2027 soon.
++New pricing schedules will be published on 1 January 2027. These will have new price limits for some supports delivered by unregistered providers to plan-managed participants. Learn more about the
++upcoming pricing changes
++.
++An updated pricing schedule was released on 1 December 2026. Learn more about this
+ new pricing schedule
+ .
+ What the NDIS pricing arrangements are
+```

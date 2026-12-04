@@ -680,3 +680,48 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-04T23:17:25Z — changed
+
+- Previous SHA-256: `ee42e7de9b9993b2a1e15474be3743e3ca571d2b3021ce13b15b00d4a2c616a5`
+- New SHA-256: `a5cf2ec89a9b35c902222bbec02ac5f8435762eab21dd3cb86b19d1aacff32d7`
+- Visible text lines added: 4
+- Visible text lines removed: 13
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -43,8 +43,8 @@
+ Tip: Write down the questions you want to ask.
+ We’ll work together during your check-in to see if your plan needs to change or stay the same. You can ask any questions you want during your check-in.
+ Step 2: Prepare any information or evidence we need to see
+-You’ll need to give us any new information to help us decide if we can make changes to your plan.
+-The information we need depends on the reason you’re asking for changes. We’ll need assessments, reports or other evidence if your disability support needs have changed.
++You may need to give us new information if you ask for changes to your plan or if we tell you we’ll reassess your plan.
++The information we need depends on the changes or NDIS supports you’re asking for. We’ll need assessments, reports or other evidence if your disability support needs have changed.
+ You can bring any evidence or information to your check-in you think will help us decide about the NDIS supports in your next plan. This could include letters, assessments, quotes or other reports.
+ Your treating health professional can give you advice about the NDIS supports you might need in your next plan. They can also give you evidence to support their suggestions.
+ Step 3: Decide if you want to bring someone
+@@ -63,17 +63,8 @@
+ On the day of your check-in, be at the location you have organised to have your check-in. This might be your local office or your home.
+ Your my NDIS contact will let you know how it’ll work if you’re having your check-in via phone or virtually through MS teams. You’ll will be given an online link before your check-in if you are meeting online.
+ Step 5: After your check-in
+-We can send you a summary of what we talked about at your check-in, if you want one.
+-Your current plan will continue.
+-We’ll start creating your next plan based on the information we talked about in your check-in, if you need a new plan.
+-A new plan that is like your current plan
+-We can continue your current plan if:
+-you tell us you are happy with your current plan
+-you have the right NDIS supports in place
+-we think your current plan is a package of NDIS supports matched to your situation, support needs and goals.
+-We’ll talk with you about changing your plan if your check-in shows your plan doesn’t meet your needs.
+-A new plan that is different to your current plan
+-We'll work with you to
++We can send you a summary of what we talked about at your check-in, if you want one. Your current plan will continue.
++We’ll talk with you about changing your plan if your check-in shows your plan doesn’t meet your needs. We’ll work with you to
+ reassess your plan
+ if your next plan needs more, less or different NDIS supports.
+ You can ask your treating health professionals to prepare the information and evidence we need to decide about more or different NDIS supports in your next plan.
+```

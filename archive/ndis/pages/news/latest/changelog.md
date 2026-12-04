@@ -2706,3 +2706,65 @@ The page bytes changed, but no visible main-content wording change was detected.
  1
  2
 ```
+
+## 2026-12-04T23:17:25Z — changed
+
+- Previous SHA-256: `ef1c97052ef75d46c5ca88cb606d07de6fd0d8c95dc0f8c7f6748a73c57d5bd1`
+- New SHA-256: `702da041d143699d46d281b5d3e6a0a1c9b09e7a384533fd3b1cf750d77ca807`
+- Visible text lines added: 10
+- Visible text lines removed: 9
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -48,9 +48,9 @@
+ Provider news
+ (4)
+ Media release
+-(68)
++(69)
+ Media release from the Minister
+-(96)
++(97)
+ News - housing
+ (2)
+ Media statements
+@@ -78,7 +78,7 @@
+ (29)
+ News date
+ December 2026
+-(3)
++(4)
+ November 2026
+ (14)
+ October 2026
+@@ -364,6 +364,13 @@
+ Search
+ Search
+ Category
++Media release
++Media release from the Minister
++Pricing changes to improve quality and accountability in the NDIS
++The Australian Government is making important changes to NDIS pricing to encourage more providers to register to ensure stronger accountability and high-quality supports for NDIS participants.
++Date
++4 December 2026
++Category
+ News
+ Planned system updates 4-5 December 2026
+ There are upcoming multi-system updates. Planned outages allow us to update and improve our systems.
+@@ -394,12 +401,6 @@
+ The NDIA is strengthening its checks on claims to protect participants’ NDIS funding from fraud, misuse and incorrect payments.
+ Date
+ 25 November 2026
+-Category
+-News
+-Improving how people with psychosocial disability apply to the NDIS
+-The National Disability Insurance Agency (NDIA) reviewed how we support people with psychosocial disability to access the NDIS.
+-Date
+-24 November 2026
+ Pagination
+ 1
+ 2
+```
