@@ -1674,3 +1674,49 @@ Page bytes changed, but no visible-text change was detected.
  Participant experiences
  Proud gay man and NDIS participant Andy is breaking down barriers around access and inclusion in the queer community and is enjoying a life he chooses to live.
 ```
+
+## 2026-12-04T23:32:33Z — changed
+
+- Previous SHA-256: `c1c99c79c5033290cd059901975cbf22495a5c58daab5daf6b29ce492b63b484`
+- New SHA-256: `6b4e167f047fd072aac9078234a1bf9a48067d251e964c6314ab6521ecaebb30`
+- Visible text lines added: 7
+- Visible text lines removed: 6
+
+```diff
+--- before
++++ after
+@@ -2,7 +2,7 @@
+ Skip to main content
+ Skip to main navigation
+ Welcome to the new NDIS website
+-03/12/2026, 12:21
++04/12/2026, 02:45
+ Notice
+ We are updating information on this website to reflect
+ new NDIS legislation
+@@ -125,6 +125,12 @@
+ Category
+ Media release
+ Media release from the Minister
++Pricing changes to improve quality and accountability in the NDIS
++Date
++4 December 2026
++Category
++Media release
++Media release from the Minister
+ NDIS claiming rules tightened to protect participants from bad actors
+ Date
+ 3 December 2026
+@@ -133,11 +139,6 @@
+ New pricing schedule – effective 1 December 2026
+ Date
+ 1 December 2026
+-Category
+-News
+-Stronger NDIS claim checks stop millions in suspicious claims
+-Date
+-25 November 2026
+ Read more news
+ Participant experiences
+ Proud gay man and NDIS participant Andy is breaking down barriers around access and inclusion in the queer community and is enjoying a life he chooses to live.
+```
