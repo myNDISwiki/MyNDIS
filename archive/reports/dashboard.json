@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:40:58Z",
+  "generated_at": "2026-12-04T21:49:32Z",
   "domains": [
     {
       "id": "dataresearch",
@@ -47,13 +47,13 @@
       "id": "vic-gov",
       "name": "Victorian Government reforms",
       "status": "complete",
-      "last_checked": "2026-12-04T08:19:59Z",
+      "last_checked": "2026-12-04T21:32:02Z",
       "tracked_pages": 250,
       "registry": "vic-gov/page-registry.csv",
       "latest": "vic-gov/latest-changes.md",
       "changes": {
         "NEW": 0,
-        "MODIFIED": 2,
+        "MODIFIED": 0,
         "REMOVED": 0
       }
     },
