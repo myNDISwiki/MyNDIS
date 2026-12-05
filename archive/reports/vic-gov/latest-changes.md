@@ -1,3 +1,8 @@
-# vic-gov latest archive changes
+# Victorian Government latest changes
 
-No changes detected in this run.
+Checked: 2026-12-05T09:13:46Z
+
+## MODIFIED
+
+- https://www.vic.gov.au/early-childhood-update-april-2025
+
