@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses/outcomes-and-goals/previous-family-and-carer-outcomes-reports/family-and-carer-outcomes-30-june-2020",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-03T19:35:34Z",
+  "last_changed": "2026-12-05T00:59:49Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses%2Foutcomes-and-goals%2Fprevious-family-and-carer-outcomes-reports%2Ffamily-and-carer-outcomes-30-june-2020",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -181,7 +181,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 11:11:49 GMT"
   },
-  "sha256": "06f575b53689191d3edb8076d33e6e3cab6461d0ecc3a9aa50c933495d69d1f5",
+  "sha256": "77037b29bcf013f202af2c2264ed72f30d3890667fc1ef84b34a6c4b12c1e155",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/outcomes-and-goals/previous-family-and-carer-outcomes-reports/family-and-carer-outcomes-30-june-2020"
 }

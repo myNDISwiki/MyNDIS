@@ -1,5 +1,5 @@
 {
-  "bytes": 73657,
+  "bytes": 73656,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/0da36dad2b0a3442e54295791df0bea20393db785b84185bb90ee3185a032122",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation/early-interventions-and-high-volume-cohorts/evidence-review-early-interventions-children-autism/animal-assisted-interventions",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-03T19:35:34Z",
+  "last_changed": "2026-12-05T00:59:49Z",
   "links": [
     "https://9ae36e61-4b22-4230-bb95-f39083f7936e.filesusr.com/ugd/78eed2_40866d1ffc634bb997c914f82d4b4b14.pdf",
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation%2Fearly-interventions-and-high-volume-cohorts%2Fevidence-review-early-interventions-children-autism%2Fanimal-assisted-interventions",
@@ -158,7 +158,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 03:16:22 GMT"
   },
-  "sha256": "5f6bc79b80f01a2edf0dd4539ce9a0c0a50651eba749617b55be509f83dcbc82",
+  "sha256": "9f4fda975d55f7e60e3d089c6d6028c6e3d0f7ef662d82bc31782d2514fcad2c",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/research-and-evaluation/early-interventions-and-high-volume-cohorts/evidence-review-early-interventions-children-autism/animal-assisted-interventions"
 }

@@ -1,5 +1,5 @@
 {
-  "bytes": 78078,
+  "bytes": 78079,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/59f7186d23c54f3d648dd509b7518a37bfce0d18b99c5521cdbb8c97690c7fc4",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation/early-interventions-and-high-volume-cohorts/evidence-review-early-interventions-children-autism/sensory-based-interventions",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-03T19:35:34Z",
+  "last_changed": "2026-12-05T00:59:49Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation%2Fearly-interventions-and-high-volume-cohorts%2Fevidence-review-early-interventions-children-autism%2Fsensory-based-interventions",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -159,7 +159,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 03:22:48 GMT"
   },
-  "sha256": "1cfb8756875457a86ba578d07255aa13a69dea647e9287c944f407a5dcb0f045",
+  "sha256": "82977e22bbe6ebda49ed6303fe9aa7e6c08247ed6ffb05b987f7b4b0f4a20a0e",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/research-and-evaluation/early-interventions-and-high-volume-cohorts/evidence-review-early-interventions-children-autism/sensory-based-interventions"
 }

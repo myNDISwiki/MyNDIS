@@ -1,5 +1,5 @@
 {
-  "bytes": 3910,
+  "bytes": 3909,
   "content_type": "application/pdf",
   "directory": "resources/1bc1b9b379de27ae6102957fd79ac196b7b59c500e31ef0b866671897548656c",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4017",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-03T19:35:34Z",
+  "last_changed": "2026-12-05T00:59:49Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Cognitive remediation evidence snapshot.pdf\""
   },
-  "sha256": "83b53160770f193232943d62413848d9556708be93726f2d33bf8f7c835c992f",
+  "sha256": "67391c43acf9ed2cd5499f0d7f32e195157bb3186c8b1c818c53c60bc2684f98",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4017"
 }

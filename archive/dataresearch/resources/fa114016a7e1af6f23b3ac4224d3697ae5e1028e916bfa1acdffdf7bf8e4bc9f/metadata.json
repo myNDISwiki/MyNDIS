@@ -1,5 +1,5 @@
 {
-  "bytes": 10795,
+  "bytes": 10794,
   "content_type": "application/pdf",
   "directory": "resources/fa114016a7e1af6f23b3ac4224d3697ae5e1028e916bfa1acdffdf7bf8e4bc9f",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4078",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-03T19:35:34Z",
+  "last_changed": "2026-12-05T00:59:49Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Copyright.pdf\""
   },
-  "sha256": "d5fbbd8120ba8253759a370b4739f15cf9b5bcde170e7f5cacdea35ade18cbf8",
+  "sha256": "6cb82d8dd473d9ed8b2bb016f0103f840400fd008b1d7260d4ed11700d0ff7f6",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4078"
 }

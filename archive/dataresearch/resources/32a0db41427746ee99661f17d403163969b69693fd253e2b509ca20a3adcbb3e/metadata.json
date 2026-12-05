@@ -1,5 +1,5 @@
 {
-  "bytes": 66475,
+  "bytes": 66474,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/32a0db41427746ee99661f17d403163969b69693fd253e2b509ca20a3adcbb3e",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses/ndis-focus",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-03T19:35:34Z",
+  "last_changed": "2026-12-05T00:59:49Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses%2Fndis-focus",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -186,7 +186,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 02:52:53 GMT"
   },
-  "sha256": "fd6ce5f34532925afe06015726bff2f8b6c45494557b67df4a147ae097049cf0",
+  "sha256": "ffb322c43a977397900f87a9451e639b0c9978200fa9e4e50ce2d2892f00d04e",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/ndis-focus"
 }
