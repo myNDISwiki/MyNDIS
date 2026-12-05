@@ -2622,3 +2622,12 @@ The page bytes changed, but no visible main-content wording change was detected.
 -How to troubleshoot claims and payments
 -1 December 2026
 ```
+
+## 2026-12-05T22:46:19Z — changed
+
+- Previous SHA-256: `ed0fb2ff68fe5ba3422218fcedc9b7d3a7d2959ca3f45f6add3227847cce7fc1`
+- New SHA-256: `cd927a05ed483d2fdd751960af69c875189281b341b8b9ef7036cf91e28fb3d9`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

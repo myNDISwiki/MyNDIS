@@ -802,3 +802,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  .
  What the NDIS pricing arrangements are
 ```
+
+## 2026-12-05T22:46:19Z — changed
+
+- Previous SHA-256: `b46c342361842b06e86836419568206282ca8eb14870c429d56e7cb187a4a273`
+- New SHA-256: `edbf153684b8368ace13e402a9251e3ceb9801e76aae4d1ced28cd58c181de6e`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

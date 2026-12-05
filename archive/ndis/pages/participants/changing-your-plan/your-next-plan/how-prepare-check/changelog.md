@@ -725,3 +725,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  if your next plan needs more, less or different NDIS supports.
  You can ask your treating health professionals to prepare the information and evidence we need to decide about more or different NDIS supports in your next plan.
 ```
+
+## 2026-12-05T22:46:19Z — changed
+
+- Previous SHA-256: `a5cf2ec89a9b35c902222bbec02ac5f8435762eab21dd3cb86b19d1aacff32d7`
+- New SHA-256: `2c7ebeef803c54bbe419e34f39e8873054b59e9fe8fab28889019321653eb68a`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

@@ -847,3 +847,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  For participants
  Creating a plan
 ```
+
+## 2026-12-05T22:46:19Z — changed
+
+- Previous SHA-256: `93f114629f896dc7cc2e367ffd1754b374d640ec9fa0a1748e10e428536b6a71`
+- New SHA-256: `4edff75018152dc342c0cf2cb2f5443453f5f5a1779843e15cccf3f8b6b72144`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

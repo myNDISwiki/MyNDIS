@@ -1031,3 +1031,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  SDA demand data
  SDA design standards
 ```
+
+## 2026-12-05T22:46:19Z — changed
+
+- Previous SHA-256: `2ce171bdccc37a5afed4855f304269301aeda324df424ca95ab09f82908bd62b`
+- New SHA-256: `4bbaec5b10e343eea7e6d26774beee4b107dae235e1377147cd23f876b0a896f`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

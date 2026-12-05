@@ -786,3 +786,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  Strategies
  Artificial intelligence (AI)
 ```
+
+## 2026-12-05T22:46:19Z — changed
+
+- Previous SHA-256: `d2251a058d12de8c8e50fcf5b45832fc52cd5206dfb7d2682513ac88c0e2a433`
+- New SHA-256: `34dbba8da5f1f8a4daacf96a627f3727db46bd0b004f1df9a308a10aae828828`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.
