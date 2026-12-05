@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:34:58Z",
+  "generated_at": "2026-12-05T00:15:49Z",
   "domains": [
     {
       "id": "dataresearch",
@@ -33,13 +33,13 @@
       "id": "health",
       "name": "Health.gov.au NDIS material",
       "status": "partial",
-      "last_checked": "2026-11-28T22:46:28Z",
+      "last_checked": "2026-12-04T23:53:50Z",
       "tracked_pages": 582,
       "registry": "../gov/health/ndis/manifest.json",
       "latest": "health/latest-changes.md",
       "changes": {
         "NEW": 0,
-        "MODIFIED": 6,
+        "MODIFIED": 10,
         "REMOVED": 0
       }
     },
@@ -103,13 +103,13 @@
       "id": "reports/health",
       "name": "Reports / Health",
       "status": "recorded changes",
-      "last_checked": "2026-11-28T23:08:35Z",
+      "last_checked": "2026-12-05T00:15:48Z",
       "tracked_pages": 0,
       "registry": "health/change-ledger.csv",
       "latest": "health/changes.html",
       "changes": {
         "NEW": 156,
-        "MODIFIED": 692,
+        "MODIFIED": 702,
         "REMOVED": 0
       }
     },
