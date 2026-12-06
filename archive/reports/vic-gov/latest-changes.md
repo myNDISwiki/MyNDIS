@@ -1,8 +1,8 @@
-# Victorian Government latest changes
-
-Checked: 2026-12-06T21:22:23Z
+# vic-gov latest archive changes
 
 ## MODIFIED
 
-- https://www.vic.gov.au/early-childhood-update-december-2025/get-ready-new-kindergarten-year
+- `archive/gov/vic-gov/pages/early-childhood-update-december-2025/get-ready-new-kindergarten-year/current.html`
+- `archive/gov/vic-gov/pages/early-childhood-update-february-2024/support-our-revision-victorian-early-years-learning/current.html`
+- `archive/gov/vic-gov/pages/early-childhood-update-february-2025/kinder-kits-are-here-2025/current.html`
 
