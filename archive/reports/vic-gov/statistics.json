@@ -1,11 +1,11 @@
 {
   "domain": "vic.gov.au",
   "seed": "https://www.vic.gov.au/thriving-kids",
-  "checked_at": "2026-12-05T21:21:17Z",
+  "checked_at": "2026-12-06T08:58:29Z",
   "status": "complete",
   "tracked_pages": 250,
   "new": 0,
-  "modified": 3,
+  "modified": 2,
   "removed": 0,
   "fetch_failures": 0
 }
