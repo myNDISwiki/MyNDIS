@@ -1,5 +1,5 @@
 {
-  "bytes": 33408,
+  "bytes": 33409,
   "content_type": "application/pdf",
   "directory": "resources/6781080d1ff7e6089cdd2f4a72f357fdb6ef4a8f66516d5cce2b68c74c7d4cc1",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/3698",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-05T00:59:49Z",
+  "last_changed": "2026-12-06T00:06:23Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Market monitoring  Tas ACT and other territories.pdf\""
   },
-  "sha256": "49d0ee5dd837eccc0507a6bed8258f3174e6354aa086b44d7cb7fcc16392c6e5",
+  "sha256": "d1138c41d8dc3e8b30237492d0b9dc75aa9dadc7df58f61d29d1a5946b86121c",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/3698"
 }

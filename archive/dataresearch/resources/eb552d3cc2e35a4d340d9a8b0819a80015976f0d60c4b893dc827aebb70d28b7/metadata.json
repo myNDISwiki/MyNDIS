@@ -1,5 +1,5 @@
 {
-  "bytes": 5295,
+  "bytes": 5296,
   "content_type": "application/pdf",
   "directory": "resources/eb552d3cc2e35a4d340d9a8b0819a80015976f0d60c4b893dc827aebb70d28b7",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4015",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-05T00:59:49Z",
+  "last_changed": "2026-12-06T00:06:23Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Decisionmaking for access and planning.pdf\""
   },
-  "sha256": "27a0dbda0c3c938bca2f6685812872b455ca50b1512c51eb6324a8288f192f71",
+  "sha256": "b4232ba97c93fa27ad4b0cdcdccb01ae91c092a27d098b7845abc293afa0b78d",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4015"
 }

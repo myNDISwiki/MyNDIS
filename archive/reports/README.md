@@ -1,10 +1,10 @@
 # Tracking dashboard
 
-Generated: 2026-12-05T22:54:26Z
+Generated: 2026-12-06T00:55:51Z
 
 | Tracker | Status | Last checked | Pages | New | Modified | Removed | Registry | Latest |
 |---|---:|---:|---:|---:|---:|---:|---|---|
-| NDIS data and research | partial | 2026-12-05T00:59:49Z | 131 | 0 | 253 | 0 | [open](../dataresearch/manifest.json) | [open](../dataresearch/latest-run.json) |
+| NDIS data and research | partial | 2026-12-06T00:06:23Z | 131 | 0 | 253 | 0 | [open](../dataresearch/manifest.json) | [open](../dataresearch/latest-run.json) |
 | NDIS website | active | — | 0 | 0 | 0 | 0 | [open](../ndis/manifest.json) | [open](../ndis/changes/) |
 | Health.gov.au NDIS material | partial | 2026-12-04T23:53:50Z | 582 | 0 | 10 | 0 | [open](../gov/health/ndis/manifest.json) | [open](health/latest-changes.md) |
 | Victorian Government reforms | complete | 2026-12-05T21:21:17Z | 250 | 0 | 3 | 0 | [open](vic-gov/page-registry.csv) | [open](vic-gov/latest-changes.md) |

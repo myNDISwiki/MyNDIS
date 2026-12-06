@@ -1,5 +1,5 @@
 {
-  "bytes": 105360,
+  "bytes": 105359,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/3fbcd31e8bd3c97b217aad53ec51312a9e927011d71d79793ccc55c4e2ebb630",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses/market-monitoring/market-monitoring-qld",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-05T00:59:49Z",
+  "last_changed": "2026-12-06T00:06:23Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses%2Fmarket-monitoring%2Fmarket-monitoring-qld",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -302,7 +302,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 03:57:57 GMT"
   },
-  "sha256": "0930e0eedb955927986dcc27cfa70296ec7f22132846f8e4d9dc228cde75b420",
+  "sha256": "7cddd0144a46331d683b799ab3456486320f3a5374b0d620a303dd2c4fe64cc2",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/market-monitoring/market-monitoring-qld"
 }

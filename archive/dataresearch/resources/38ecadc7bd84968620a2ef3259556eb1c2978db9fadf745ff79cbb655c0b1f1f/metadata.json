@@ -1,5 +1,5 @@
 {
-  "bytes": 63030,
+  "bytes": 63032,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/38ecadc7bd84968620a2ef3259556eb1c2978db9fadf745ff79cbb655c0b1f1f",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses/outcomes-and-goals",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-05T00:59:49Z",
+  "last_changed": "2026-12-06T00:06:23Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses%2Foutcomes-and-goals",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -167,7 +167,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 03:12:30 GMT"
   },
-  "sha256": "a9b7592db87c17cb7b54b2050a4259e8c185fd7cff58db8ddc40d99e2e2a2f40",
+  "sha256": "47fb257ad2b93f79973b929f6cd7760eb2fceff4b5c68621cbf3bca901861767",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/outcomes-and-goals"
 }
