@@ -1,5 +1,5 @@
 {
-  "bytes": 58426,
+  "bytes": 58427,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/5555ed3fd9cfc6d3cf55875760cbd7aa92e1458e7f95eafa3ebbe9c29fa3bc43",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation/home-and-living-supports/home-and-living-demonstration-project-evaluation",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-06T00:06:23Z",
+  "last_changed": "2026-12-07T00:14:39Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation%2Fhome-and-living-supports%2Fhome-and-living-demonstration-project-evaluation",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -151,7 +151,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 08:43:57 GMT"
   },
-  "sha256": "df15afd14d4a667b335f7df5112ca7e8e7f9e49523d43d9aa94ea98f97fc2b1f",
+  "sha256": "440866221b4cd87df0604dc73eb06e3a07d99baf0ef16cdef7ce99c03b844772",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/research-and-evaluation/home-and-living-supports/home-and-living-demonstration-project-evaluation"
 }

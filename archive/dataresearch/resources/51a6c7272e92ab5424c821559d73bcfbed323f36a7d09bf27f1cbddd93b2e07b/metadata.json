@@ -1,5 +1,5 @@
 {
-  "bytes": 65575,
+  "bytes": 65576,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/51a6c7272e92ab5424c821559d73bcfbed323f36a7d09bf27f1cbddd93b2e07b",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation/early-interventions-and-high-volume-cohorts/evidence-review-early-interventions-children-autism",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-06T00:06:23Z",
+  "last_changed": "2026-12-07T00:14:39Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation%2Fearly-interventions-and-high-volume-cohorts%2Fevidence-review-early-interventions-children-autism",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -154,7 +154,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 03:09:28 GMT"
   },
-  "sha256": "22e3258e7678d293fd7367699472c97417a15843107348fc8c5bad49fe0af54f",
+  "sha256": "1eb53c4b7bfdbb8b3f789a53a6043e96ed586b239c4d68b6e78b418546504c79",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/research-and-evaluation/early-interventions-and-high-volume-cohorts/evidence-review-early-interventions-children-autism"
 }
