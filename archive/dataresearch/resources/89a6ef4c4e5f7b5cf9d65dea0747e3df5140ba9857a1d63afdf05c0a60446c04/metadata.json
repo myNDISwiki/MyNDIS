@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation/evidence-helps-us-improve-ndis/examining-links-between-disability-support-risk-and-release-custody-desktop-review-summary",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-07T00:14:39Z",
+  "last_changed": "2026-12-08T06:20:59Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation%2Fevidence-helps-us-improve-ndis%2Fexamining-links-between-disability-support-risk-and-release-custody-desktop-review-summary",
     "https://cij.org.au/research-projects/leaving-prison-disability-support/",
@@ -148,7 +148,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 04:03:58 GMT"
   },
-  "sha256": "9b3fa755a5720f77d74f78599b54b62889126451f52aa51dd1e77ac7825b5b31",
+  "sha256": "8d31d02c717b76ad5530118d0c1b0798fa82b47911c40153451cbf82256113cc",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/research-and-evaluation/evidence-helps-us-improve-ndis/examining-links-between-disability-support-risk-and-release-custody-desktop-review-summary"
 }

@@ -1,5 +1,5 @@
 {
-  "bytes": 61687,
+  "bytes": 61685,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/f79df323e3df1b069116652a27209cbe8b14774bd6888ee82cfaeb993193337e",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-07T00:14:39Z",
+  "last_changed": "2026-12-08T06:20:59Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -154,7 +154,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 03:12:31 GMT"
   },
-  "sha256": "67bb3f9bfb12cd4e6c6634fbb54d4ca544c821c1f411f8deaef23d65647f2dbe",
+  "sha256": "6e6210352fc5295a4c2b10101bd2a7e31202db3610c1aa6b79e18a3f69e26ebe",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/research-and-evaluation"
 }

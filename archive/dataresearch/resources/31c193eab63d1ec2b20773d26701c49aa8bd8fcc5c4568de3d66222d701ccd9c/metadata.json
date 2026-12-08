@@ -1,5 +1,5 @@
 {
-  "bytes": 19195,
+  "bytes": 19196,
   "content_type": "application/pdf",
   "directory": "resources/31c193eab63d1ec2b20773d26701c49aa8bd8fcc5c4568de3d66222d701ccd9c",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4047",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-07T00:14:39Z",
+  "last_changed": "2026-12-08T06:20:59Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Social inclusion and community access research.pdf\""
   },
-  "sha256": "4be7a25fb48dbdc4ea364cf0899b1c704b9ed4c9b870b3c4877a2ea39d459623",
+  "sha256": "e42de17fefce61e499f454c3dd58797e6810e808b4626426a16edcb7be8244ad",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4047"
 }

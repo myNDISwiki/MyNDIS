@@ -1,5 +1,5 @@
 {
-  "bytes": 33585,
+  "bytes": 33586,
   "content_type": "application/pdf",
   "directory": "resources/fc8311aabb378bd3b28d40e8b7d79dfef2acfc5fdaf59da09a203b066a05909a",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4026",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-07T00:14:39Z",
+  "last_changed": "2026-12-08T06:20:59Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Sensorybased interventions.pdf\""
   },
-  "sha256": "f93b8791a212d0f9aeb41dbe70bac46dc9e7ad3fa9be93a288ee6a8529b40d60",
+  "sha256": "63e89baf6c1cf116054885f5ac874074f1a3230296ca3f7997c88dbaaf33208c",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4026"
 }

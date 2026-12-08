@@ -1,5 +1,5 @@
 {
-  "bytes": 27119,
+  "bytes": 27120,
   "content_type": "application/pdf",
   "directory": "resources/06434f87f3e804a79f9270d04eaa7e2ac4ae9940ad8660bed2bd33bee2e22d0e",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4027",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-07T00:14:39Z",
+  "last_changed": "2026-12-08T06:20:59Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"TEACCH interventions.pdf\""
   },
-  "sha256": "d6c9eb3db73b8196a78c7ee3b1cd4f7ced4484cc4fd7748ff5f6e5a87862a5cc",
+  "sha256": "db9259d49a1af88dcc4702afe0ccd1bebcca439841981b24961a6c1f09fb1a34",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4027"
 }

@@ -1,5 +1,5 @@
 {
-  "bytes": 56956,
+  "bytes": 56955,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/2e5a6e87b1b9d08a6e432bd0ffc95488854e959af85968cd4ec3e0677681d366",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation/improving-outcomes-participants",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-07T00:14:39Z",
+  "last_changed": "2026-12-08T06:20:59Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation%2Fimproving-outcomes-participants",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -144,7 +144,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 03:12:34 GMT"
   },
-  "sha256": "adb56586ffdeff54f85b128e1bb3e32edeb8a52b6891bce3bb9aee19ec6b5762",
+  "sha256": "f1f88bedccd1b4cdce1b5d33400aa132f14be5fd19736bb408a3377da5db18dc",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/research-and-evaluation/improving-outcomes-participants"
 }

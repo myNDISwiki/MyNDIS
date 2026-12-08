@@ -1,5 +1,5 @@
 {
-  "bytes": 8786,
+  "bytes": 8787,
   "content_type": "application/pdf",
   "directory": "resources/c737167242f137af2844e205e55003f6466822a7653c1f305f7e824b89fd7053",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4063",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-07T00:14:39Z",
+  "last_changed": "2026-12-08T06:20:59Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Assistance dogs for people with autism.pdf\""
   },
-  "sha256": "05a5b7eb356cc53f4db69df94c0c0568f3bdaae5969fbf9737497d520d94e17e",
+  "sha256": "34a1aa5310e41c5b5584ef521416e5abc0760679ec1a4c2fc0bb3333cf49f4c0",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4063"
 }
