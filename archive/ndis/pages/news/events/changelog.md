@@ -2621,3 +2621,80 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-08T05:05:13Z — changed
+
+- Previous SHA-256: `f84780eac3a9f8b9c18ebc9c0dc36e3158a8abee8d7d9b60c3c23f3d7cfe0ffa`
+- New SHA-256: `9c29492321bbb2d889190c7a5c16b3e4a2a0b0cc72a2aee5f624a4ea454902d7`
+- Visible text lines added: 11
+- Visible text lines removed: 24
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -15,24 +15,16 @@
+ (5)
+ Online Event
+ (2)
+-Early Childhood
+-(1)
+-General information
+-(1)
+-Provider
+-(1)
+-Participant
+-(1)
+-Employment
+-(1)
+ Provider Engagement
+ (1)
+ Event State or Territory
+ SA
+ (1)
+ Event date
++March 2027
++(1)
+ December 2026
+-(6)
++(5)
+ Search
+ Search
+ Category
+@@ -48,19 +40,6 @@
+ Community connections are all about helping you find the supports you need in your local community.
+ Event Date
+ Wednesday, 9 December 2026
+-Category
+-Community Engagement
+-Early Childhood
+-Employment
+-General information
+-Participant
+-Provider
+-NDIS Community Forum in Mt Gambier
+-Join us at a community forum in Mount Gambier on 10 December 2026. At the forum, you can learn about what changes to the NDIS might mean for you. You’ll have the chance to ask questions about what’s happening and what you need to do.
+-Event Date
+-Thursday, 10 December 2026
+-Event address
+-Mount Gambier , SA 5290
+ Category
+ Provider Engagement
+ SDA Vacancy Payments Webinar
+@@ -80,6 +59,14 @@
+ The NDIA is hosting a series of webinars to provide detailed information about changes introduced through the National Disability Insurance Scheme Amendment (Securing the NDIS for Future Generations) Bill 2026.
+ Event Date
+ Wednesday, 16 December 2026
++Category
++Community Engagement
++NDIS Community Forum in Mt Gambier
++Join us at a community forum in Mount Gambier on 17 March 2027. At the forum, you can learn about what changes to the NDIS might mean for you. You’ll have the chance to ask questions about what’s happening and what you need to do.
++Event Date
++Wednesday, 17 March 2027
++Event address
++Mount Gambier, SA 5290
+ Couldn't make it to an event?
+ Watch our webinars
+ (External website)
+```

@@ -1158,3 +1158,36 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-08T05:05:13Z — changed
+
+- Previous SHA-256: `e0dc2cde394a84f37e24381beaab596372c71033ecb22be9217108ccd8ab5c7f`
+- New SHA-256: `5cab51b3ecc73d8cb724d6acb765b60b692f85274c759cc83a580ab78ab9478c`
+- Visible text lines added: 2
+- Visible text lines removed: 7
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -30,16 +30,11 @@
+ Adelaide, SA 5000
+ Category
+ Community Engagement
+-Early Childhood
+-Employment
+-General information
+-Participant
+-Provider
+ NDIS Community Forum in Mt Gambier
+ Event Date
+-Thursday, 10 December 2026
++Wednesday, 17 March 2027
+ Event address
+-Mount Gambier , SA 5290
++Mount Gambier, SA 5290
+ Category
+ Community Engagement
+ Online Event
+```

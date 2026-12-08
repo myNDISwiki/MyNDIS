@@ -2606,3 +2606,214 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-08T05:05:13Z — changed
+
+- Previous SHA-256: `bdcb08043c1666fc8a5253ddb9a1202ad81092d85139377254d72875b2e81b71`
+- New SHA-256: `7854b7a0d815779f1cdef02c922fe8dad88ec7b8c3324b53029246ce9aa514ab`
+- Visible text lines added: 157
+- Visible text lines removed: 1
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -27,6 +27,123 @@
+ FOI request
+ Information published in the disclosure log
+ Comment
++FOI 26/27-0995
++24/11/2026
++This request is about Internal Review Guidance materials and Statistics for date range covering 2021-2023
++FOI 26/27-0995 (PDF 6.9MB)
++17 documents released in full.
++14 documents released in part.
++Internal review statistics 2021-22, by quarter.
++Guidance - IRT - Internal Review Writing Guide
++Guidance - IRT - Principles for s100 Decision Making
++Guidance - IRT - Principles for s100 Decision Making
++Guidance - IRT - Principles of In Scope for s100 Planning Review
++IRT Triage Phone Script
++Managing Planner Error in Internal Review Planning Requests Standard Operating Procedure
++Managing Planner Error in Internal Review Planning Requests Standard Operating Procedure
++IRT - Complete a Planning Internal Review Decision Standard Operating
++IRT - Complete a Planning Internal Review Decision Standard Operating Procedure
++IRT - Complete a Planning Internal Review Decision Standard Operating Procedure
++SOP - IRT - Complete a s100 Decision
++IRT - Complete a s100 Decision
++SOP - IRT - Complete a s100 Decision
++SOP - IRT - Complete a s100 Decision
++IRT - Contact Process Standard Operating Procedure
++IRT - Contact Process Standard Operating Procedure
++IRT - Intake of a Planning Internal Review Request Standard Operating Procedure
++Intake of a Planning Internal Review Request Standard Operating Procedure
++Intake of a Planning Internal Review Request Standard Operating Procedure
++IRT - Intake of a Planning Internal Review Request Standard Operating Procedure
++IRT - Managing Miscategorised Internal Review Requests Standard Operating Procedure
++IRT - Managing Miscategorised Internal Review Requests Standard Operating Procedure
++SOP - IRT - Managing Miscategorised s100 Requests
++SOP - IRT - S100 Withdrawal
++IRT - Self Allocation on the System Standard Operating Procedure
++IRT - Complete a Planning Internal Review Decision Standard Operating Procedure
++Template - IRT - Interaction Templates for Internal Review of Decisions (s100)
++Template - IRT - Interaction Templates for Internal Review of Decisions (s100)
++Template - IRT - Interaction Templates for Internal Review of Decisions (s100
++Template - Internal Review Planning Decision Letter Templates 2022-04-29
++FOI 25/26-3512
++24/11/2026
++Document issued as Strategic Commissioning Framework core work assessment, 2024-25
++FOI 25/26-3512 (PDF 905KB)
++1 Document released in part.
++Strategic Commissioning Framework core work assessment – Dated 2024-25
++FOI 26/27-0898
++18/11/2026
++Documents relating to internal operational processes, staff guidance, financial and HR policies for managing participant communications
++FOI 26/27-0898 (PDF 36MB)
++8 documents released in full.
++20 documents released in part.
++Archived Actioning Enquiries about NDIS SMS in PACE KA-v15 – Released in part.
++Archived Amazon Connect App Access Request Process TL-v11 – Released in part.
++Archived Amazon Connect Webchat Guidance KA-v30 – Released in part.
++Archived Amazon Connect Wrap Codes QRG-v27 – Released in part.
++Archived Amazon Webchat Canned Responses QRG-v6 – Released in part.
++Archived Communicating with and about people with disabilities KA-v11 – Released in part.
++Archived Disability Awareness and Language QRG-v16 – Released in part.
++Archived Handling Challenging Calls NCC KA-v12 – Released in part.
++Archived How to navigate KNOWA 2.0 KA-v9 – Released in part.
++Archived How to Order NDIS Printed Publications KA-v6 – Released in part.
++Archived NCC PACE Enquiry Categorisation Guide-v90 – Released in part.
++Archived PACE Terminology Definitions KA-v8 – Released in part.
++Archived Professional Writing Email Enquiry KA-v26 – Released in part.
++Comcover Statement of Cover  – Released in full.
++Consent Phone Enquiry Knowledge Article-v59 – Released in full.
++General Enquiries Knowledge Article-v36 – Released in part.
++Guideline - AAI - Duties of Officials – Released in full.
++Guideline - AAI - Indemnities and other contingencies – Released in full.
++Instrument - Human Resources Delegations – Released in part.
++Internal Review Team Quality and Continuous Improvement Form – Released in full.
++Legislation Enquiry Knowledge Article-v70 – Released in part.
++NDIA Finance Policies Effective Date: 15 June 2026 – Released in part.
++Outbound Call Script Guidance Knowledge Article-v33 – Released in full.
++PACE System Guidance-v18 – Released in part.
++Policy - Gifts and Benefits – Released in part.
++Privacy Phone Enquiry Knowledge Article-v40 – Released in part.
++RMG 414 Indemnities, guarantees and warranties by the Commonwealth – Released in full.
++SOP Add or Remove Workflow Identifiers retired – Released in full
++FOI 26/27-1422
++18/11/2026
++Documents relating to NDIA's Impairment Categories Guide, application guidelines, review processes & safeguards to align with current medical & scientific evidence
++FOI 26/27-1422 (PDF 2MB)
++The following 15 documents were located and released in full:
++1. Knowledge Article - Descriptions of impairment categories V2.0
++2. Knowledge Article - Descriptions of impairment categories v1.0
++3. Knowledge Article - Impairment categories guide V5.0
++4. Knowledge Article - Impairment categories guide V4.0
++5. Knowledge Article - Impairment categories guide V3.0
++6. Knowledge Article - Impairment categories guide V2.0
++7. Knowledge Article - Impairment categories guide V1.0
++8. Knowledge Article - Understand highly likely and commonly associated impairment categories V2.0
++9. Knowledge Article - Understand highly likely and commonly associated impairment categories V1.0
++10. Knowledge Article - Submit an application to change the participant’s impairment categories information V8.0
++11. Knowledge Article - Submit an application to change the participant’s impairment categories information V7.0
++12. Knowledge Article - Submit an application to vary the participant’s Notice of impairments v6.0
++13. Knowledge Article - Submit an application to vary the participant’s Notice of impairments v5.0
++14. Knowledge Article - Submit an application to vary the participant’s Notice of impairments v3.0
++15. Knowledge Article - Submit an application to vary the participant’s Notice of impairments v2.0
++FOI 26/27-1151
++18/11/2026
++Documents relating to NDIA's internal guidance, policies and procedures relating to the classification, allocation and calculation of daily living and personal care
++FOI 26/27-1151 (PDF 6.3MB)
++15 documents released in full.
++1. Knowledge Article - Understand and action support determinations v2.0
++2. Knowledge Article - Understand self-care and community access supports v9.0
++3. Knowledge Article - Understand psychosocial disability - Guide to supports V6.0
++4. Operational Guideline – Including Specific Types of Supports in Plans v3.0
++5. Operational Guideline - Your plan v21.0
++6. Operational Guideline - Creating your plan V20.0
++7. Operational Guideline - Reasonable and necessary supports V10.0
++8. Operational Guideline - Supported independent living v9.0
++9. Knowledge Article - Shared living arrangements – Develop a social and community participation budget v7.0
++10. Knowledge Article - Understand and update the plan conversation support tool v13.0
++11. Knowledge Article - Shared living arrangements – Understand supports for participants who can move independently v9.0
++12. Knowledge Article - Shared living arrangements – Understand supports for participants who need help to move v4.0
++13. Knowledge Article - Shared living arrangements – Understand social and community participation supports for a participant – Case examples v5
++14. Knowledge Article - Shared living arrangements – Understand social and community participation supports v6.0
++15. Plan conversation support tool v23.0
+ FOI 26/27-0616
+ 16/11/2026
+ This request is about:
+@@ -98,6 +215,21 @@
+ 6. Talking Points - Deep Dive Psychosocial Hazards PPT
+ 7. Presentation - Deep Dive: Psychosocial Hazards and Risk Management
+ 8. Report - Findings Diversity Groups and All of Staff Psychosocial Hazard Workshops
++FOI 26/27-0356
++04/09/2026
++From 28 April 2026, document issued as NDIA and AFP – Project Preveze
++FOI 26/27-0356 (PDF 4.7MB)
++1 Document released in Part.
++Memorandum of Understanding – NDIA and AFP – Project Preveze – Dated 28 April 2026
++FOI 25/26-3142
++04/09/2026
++From 18 October 2024 to 5 March 2026, documents issued as Our Model Litigation Guidelines
++FOI 25/26-3142 (PDF 1.2MB)
++4 documents released in full.
++Our model litigation guidelines – Dated 18 October 2024
++Our model litigation guidelines – Dated 15 November 2024
++Our model litigation guidelines – Dated 4 March 2026
++Our model litigation guidelines Dated – 5 March 2026
+ FOI 26/27-0105
+ 03/09/2026
+ Internal guidance documents about applying human-rights and child-rights obligations in decisions affecting children with disability.
+@@ -131,6 +263,17 @@
+ 2 documents released in part, one document refused in full:
+ 1. Email - Psycho-Social Safety
+ 3. Email – Re: ATO Contact Centre - Same Job Same Pay Case
++FOI 25/26-3605
++29/10/2026
++1 November 2022 to date, documents issued as fraud fusion taskforce governance documents and verification procedures
++FOI 25/26-3605 (PDF 4.4MB)
++4 documents released in full and 2 documents released in part.
++Fraud Fusion Taskforce Terms of Reference – Dated 22 May 2023
++Intelligence and Operations Committee Terms of Reference – Dated 27 May 2026
++Inter-Departmental Committee Terms of Reference – Dated 22 May 2023
++Fraud Fusion Taskforce Risk Appetite Statement – Dated 6 August 2024
++Fraud Fusion Taskforce Risk Management Strategy – Dated 6 August 2026
++Strategic Prevention Committee Terms of Reference – Dated 27 May 2026
+ FOI 25/26-2476
+ 27/10/2026
+ Operational guidelines, internal guidance/advice, policies and decision-making tools held by the NDIA between 31 May 2024 until 18 March 2026
+@@ -144,6 +287,12 @@
+ Knowledge Article: IRT – Enacting a planning review decision – dated 13 October 2025
+ Guidelines – Principles of s100 Planning Review – dated 27 March 2024
+ Guidelines – Principles of s100 Planning Review – dated 20 November 2024
++FOI 26/27-0948
++26/10/2026
++Document issued as NDIA Freedom of Information’s Department APS staffing levels, position title and employment type as at 9 September 2026.
++FOI 26/27-0948 (PDF 990KB)
++1 Document released in full
++NDIA FOI staffing levels, position title and employment type – Dated 9 September 2026
+ FOI 26/27-0866
+ 26/10/2026
+ Operational documents, procedures, knowledge articles, task cards and decision matrices governing the Participant Information Access (PIA) scheme
+@@ -642,6 +791,13 @@
+ FOI 25/26-3612 (PDF 225KB)
+ The following 1 document was created pursuant section 17 of the FOI Act and released in full:
+ Data regarding use of AUSLAN and interpreting service per financial years (19/20-25/26)
++FOI 25/26-2910
++06/08/2026
++From 19 September 2025 to 14 November 2025, documents issued as Ministerial Briefs relating to Salesforce
++FOI 25/26-2910 (PDF 1.4 MB)
++2 Documents released in part
++Ministerial Brief MS25-000177 – Dated 14 November 2025
++Document 2 - Ministerial Brief MS25-000118 – Dated 19 September 2025
+ FOI 25/26-2694
+ 4/08/2026
+ The number of registered NDIS providers since 1 July 2017 who have not submitted any payment requests (claims) through the NDIS.
+@@ -9282,4 +9438,4 @@
+ .
+ 2 documents released in full.
+ This page current as of
+-2 December 2026
++8 December 2026
+```

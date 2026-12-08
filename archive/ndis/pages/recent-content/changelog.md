@@ -2631,3 +2631,57 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-08T05:05:13Z — changed
+
+- Previous SHA-256: `cd927a05ed483d2fdd751960af69c875189281b341b8b9ef7036cf91e28fb3d9`
+- New SHA-256: `37a152e7ea9c6ccd17cca5a8c8f2cf344f06ccee41c0a3e326eb17be50a9d5b3`
+- Visible text lines added: 16
+- Visible text lines removed: 16
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -5,23 +5,23 @@
+ Save page as PDF
+ Page title
+ Updated
++NDIS Community Forum in Mt Gambier
++7 December 2026
++How to use the provider portals
++7 December 2026
++National Disability Insurance Scheme (NDIS), Tennant Creek, 0862
++7 December 2026
++Local Area Coordinator (LAC) partner, Narellan, 2567
++7 December 2026
++What is a check-in
++4 December 2026
++What is a plan reassessment
++4 December 2026
++How to prepare for a check-in
++4 December 2026
++Guide to your next plan
++4 December 2026
+ Pricing arrangements
+ 4 December 2026
+ Participant Service Guarantee
+ 4 December 2026
+-What are the NDIS pricing arrangements
+-4 December 2026
+-National Disability Insurance Scheme (NDIS), Tennant Creek, 0862
+-4 December 2026
+-National Disability Insurance Scheme (NDIS), Victoria Park, 6100
+-4 December 2026
+-LGBTIQA+ Strategy
+-4 December 2026
+-Pricing changes to improve quality and accountability in the NDIS
+-4 December 2026
+-Local Area Coordinator (LAC) partner, Gympie, 4570
+-3 December 2026
+-NDIS claiming rules tightened to protect participants from bad actors
+-3 December 2026
+-What is the support catalogue
+-3 December 2026
+```

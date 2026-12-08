@@ -894,3 +894,27 @@ The page bytes changed, but no visible main-content wording change was detected.
  NDIS supports Andy to live with pride and purpose
  30 October 2026
 ```
+
+## 2026-12-08T05:05:13Z — changed
+
+- Previous SHA-256: `54cc004d34fd552d3c050c52aecd49facff20c8ca9458256baddab22bd7f5287`
+- New SHA-256: `06de922a98dbc06051646ffe5fe2565960f7ed91c4acada29d2f02fca3fc4511`
+- Visible text lines added: 0
+- Visible text lines removed: 3
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -47,9 +47,6 @@
+ (56)
+ Search
+ Search
+-After a stroke left proud Aurukun Wik-Mungkan man Peter in hospital 1000km from his community, the NDIS helped him get back home to recover on Country with family, friends and culturally fit support.
+-Peter is back on Country with support from his community
+-31 October 2025
+ Proud gay man and NDIS participant Andy is breaking down barriers around access and inclusion in the queer community and is enjoying a life he chooses to live.
+ NDIS supports Andy to live with pride and purpose
+ 30 October 2026
+```
