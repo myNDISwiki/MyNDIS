@@ -1,6 +1,9 @@
-# vic-gov latest archive changes
+# Victorian Government latest changes
+
+Checked: 2026-12-08T19:37:55Z
 
 ## MODIFIED
 
-- `archive/gov/vic-gov/pages/early-childhood-update-december-2025/get-ready-new-kindergarten-year/current.html`
+- https://www.vic.gov.au/early-childhood-school-closures
+- https://www.vic.gov.au/early-childhood-services-suitable-staff-and-volunteers
 
