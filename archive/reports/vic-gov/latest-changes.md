@@ -1,5 +1,6 @@
-# Victorian Government latest changes
+# vic-gov latest archive changes
 
-Checked: 2026-12-08T03:02:37Z
+## MODIFIED
 
-No page changes detected in this run.
+- `archive/gov/vic-gov/pages/early-childhood-update-december-2025/get-ready-new-kindergarten-year/current.html`
+

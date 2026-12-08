@@ -1,6 +1,6 @@
 # Tracking dashboard
 
-Generated: 2026-12-08T05:05:39Z
+Generated: 2026-12-08T05:30:05Z
 
 | Tracker | Status | Last checked | Pages | New | Modified | Removed | Registry | Latest |
 |---|---:|---:|---:|---:|---:|---:|---|---|
@@ -9,12 +9,12 @@ Generated: 2026-12-08T05:05:39Z
 | Health.gov.au NDIS material | partial | 2026-12-04T23:53:50Z | 582 | 0 | 10 | 0 | [open](../gov/health/ndis/manifest.json) | [open](health/latest-changes.md) |
 | Victorian Government reforms | complete | 2026-12-08T03:02:37Z | 250 | 0 | 0 | 0 | [open](vic-gov/page-registry.csv) | [open](vic-gov/latest-changes.md) |
 | Reports / .Gitkeep | recorded changes | 2026-09-04T09:54:31Z | 0 | 1 | 0 | 0 | [open](.gitkeep/change-ledger.csv) | [open](.gitkeep/changes.html) |
-| Reports / Aph | recorded changes | 2026-12-06T22:59:50Z | 0 | 3 | 264 | 0 | [open](aph/change-ledger.csv) | [open](aph/changes.html) |
-| Reports / Engage Ndis | recorded changes | 2026-12-06T22:59:50Z | 0 | 10 | 794 | 0 | [open](engage-ndis/change-ledger.csv) | [open](engage-ndis/changes.html) |
+| Reports / Aph | recorded changes | 2026-12-08T05:30:03Z | 0 | 3 | 267 | 0 | [open](aph/change-ledger.csv) | [open](aph/changes.html) |
+| Reports / Engage Ndis | recorded changes | 2026-12-08T05:30:03Z | 0 | 10 | 804 | 0 | [open](engage-ndis/change-ledger.csv) | [open](engage-ndis/changes.html) |
 | Reports / Health | recorded changes | 2026-12-05T00:15:48Z | 0 | 156 | 702 | 0 | [open](health/change-ledger.csv) | [open](health/changes.html) |
-| Reports / Ndia | recorded changes | 2026-12-06T22:59:50Z | 0 | 16 | 900 | 0 | [open](ndia/change-ledger.csv) | [open](ndia/changes.html) |
-| Reports / Ndis Commission | recorded changes | 2026-12-06T22:59:50Z | 0 | 1 | 79 | 0 | [open](ndis-commission/change-ledger.csv) | [open](ndis-commission/changes.html) |
-| Reports / Ndis Review | recorded changes | 2026-12-06T22:59:50Z | 0 | 116 | 2291 | 0 | [open](ndis-review/change-ledger.csv) | [open](ndis-review/changes.html) |
-| Reports / Vic Gov | recorded changes | 2026-12-07T09:56:39Z | 0 | 267 | 2626 | 17 | [open](vic-gov/change-ledger.csv) | [open](vic-gov/changes.html) |
+| Reports / Ndia | recorded changes | 2026-12-08T05:30:03Z | 0 | 16 | 912 | 0 | [open](ndia/change-ledger.csv) | [open](ndia/changes.html) |
+| Reports / Ndis Commission | recorded changes | 2026-12-08T05:30:03Z | 0 | 1 | 80 | 0 | [open](ndis-commission/change-ledger.csv) | [open](ndis-commission/changes.html) |
+| Reports / Ndis Review | recorded changes | 2026-12-08T05:30:03Z | 0 | 116 | 2320 | 0 | [open](ndis-review/change-ledger.csv) | [open](ndis-review/changes.html) |
+| Reports / Vic Gov | recorded changes | 2026-12-08T05:30:03Z | 0 | 267 | 2626 | 17 | [open](vic-gov/change-ledger.csv) | [open](vic-gov/changes.html) |
 
 The Victorian tracker begins at the Thriving Kids page, expands through the Victorian sitemap and relevant links, and automatically registers newly discovered pages. Full response bytes are hashed so even small source changes are retained.
