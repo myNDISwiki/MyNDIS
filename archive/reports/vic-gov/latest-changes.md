@@ -1,7 +1,8 @@
-# vic-gov latest archive changes
+# Victorian Government latest changes
+
+Checked: 2026-12-09T12:56:29Z
 
 ## MODIFIED
 
-- `archive/gov/vic-gov/pages/early-childhood-school-closures/current.html`
-- `archive/gov/vic-gov/pages/early-childhood-services-suitable-staff-and-volunteers/current.html`
+- https://www.vic.gov.au/early-childhood-services-suitable-staff-and-volunteers
 
