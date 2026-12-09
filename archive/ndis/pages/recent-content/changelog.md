@@ -2685,3 +2685,36 @@ The page bytes changed, but no visible main-content wording change was detected.
 -What is the support catalogue
 -3 December 2026
 ```
+
+## 2026-12-09T01:56:34Z — changed
+
+- Previous SHA-256: `37a152e7ea9c6ccd17cca5a8c8f2cf344f06ccee41c0a3e326eb17be50a9d5b3`
+- New SHA-256: `6a6c5ad5d2c907f3fc24a4266e2dc96b20157f6dbd4d9492ec60175c3c2e474d`
+- Visible text lines added: 4
+- Visible text lines removed: 4
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -5,6 +5,10 @@
+ Save page as PDF
+ Page title
+ Updated
++FOI disclosure log
++8 December 2026
++National Disability Insurance Scheme (NDIS), Victoria Park, 6100
++8 December 2026
+ NDIS Community Forum in Mt Gambier
+ 7 December 2026
+ How to use the provider portals
+@@ -21,7 +25,3 @@
+ 4 December 2026
+ Guide to your next plan
+ 4 December 2026
+-Pricing arrangements
+-4 December 2026
+-Participant Service Guarantee
+-4 December 2026
+```
