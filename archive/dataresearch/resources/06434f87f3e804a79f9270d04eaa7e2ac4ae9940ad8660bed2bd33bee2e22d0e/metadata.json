@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4027",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-08T06:20:59Z",
+  "last_changed": "2026-12-09T03:47:34Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"TEACCH interventions.pdf\""
   },
-  "sha256": "db9259d49a1af88dcc4702afe0ccd1bebcca439841981b24961a6c1f09fb1a34",
+  "sha256": "7c70af045a9a2c5725de4724763d361173a833e00a8c1dcd1e38148c743abb39",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4027"
 }

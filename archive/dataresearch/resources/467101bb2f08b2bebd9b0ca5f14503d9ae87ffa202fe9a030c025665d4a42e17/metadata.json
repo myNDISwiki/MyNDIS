@@ -13,7 +13,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/about/insights-forums",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-08T06:20:59Z",
+  "last_changed": "2026-12-09T03:47:34Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fabout%2Finsights-forums",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -122,7 +122,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 03:12:06 GMT"
   },
-  "sha256": "a75c179718f2cf216271314ed6be0f14f69911cf1b21b380fd7b034335b5ca98",
+  "sha256": "64e05ec9792197e68f4f1e6c1f66949a76fa01eefc350eb9443c8c1010306cfe",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/about/insights-forums"
 }
