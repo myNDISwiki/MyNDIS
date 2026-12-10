@@ -1,5 +1,5 @@
 {
-  "bytes": 61276,
+  "bytes": 61274,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/c76c16d231d8c147a592506ab1d45ffbd40849656aad4897ceaf8a85f4dfd51d",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses/outcomes-and-goals/previous-participant-outcomes-reports/participant-family-and-carer-outcomes-tas-and-act",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-09T03:47:34Z",
+  "last_changed": "2026-12-10T07:40:26Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses%2Foutcomes-and-goals%2Fprevious-participant-outcomes-reports%2Fparticipant-family-and-carer-outcomes-tas-and-act",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -173,7 +173,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 04:18:16 GMT"
   },
-  "sha256": "cea1ca32992a323ecbe91f4839cd8cd4d692e5e9b9affe02ef3b3b6857ff9d5e",
+  "sha256": "39955460377b935005c4b739b9c2e68212bf6d7a6b8711dc803ade74a17c9e25",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/outcomes-and-goals/previous-participant-outcomes-reports/participant-family-and-carer-outcomes-tas-and-act"
 }

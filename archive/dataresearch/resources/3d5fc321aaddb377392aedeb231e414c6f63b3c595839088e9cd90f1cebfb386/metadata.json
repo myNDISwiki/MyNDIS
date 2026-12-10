@@ -1,5 +1,5 @@
 {
-  "bytes": 5871,
+  "bytes": 5870,
   "content_type": "application/pdf",
   "directory": "resources/3d5fc321aaddb377392aedeb231e414c6f63b3c595839088e9cd90f1cebfb386",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4035",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-09T03:47:34Z",
+  "last_changed": "2026-12-10T07:40:26Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Employment research.pdf\""
   },
-  "sha256": "2f38e88880e5fa584e5d0e1ce6fe398e3ea4cd8f4b079d1a8615ee4bcc4dae9d",
+  "sha256": "83da610888e7730e9be498f9f08778391637f3559580206ea7774237c612f77e",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4035"
 }
