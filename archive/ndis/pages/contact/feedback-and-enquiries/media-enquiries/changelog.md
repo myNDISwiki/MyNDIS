@@ -948,3 +948,26 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-10T06:19:48Z — changed
+
+- Previous SHA-256: `c03b1a0aa8b8a2ba524bc12dec723cf2bf8f5883831d96848a3c9c7de3cc9016`
+- New SHA-256: `dbb9cb8fd000410e14c3f0a9f31ab55aa1a0aa1cbf4de00e7b6c8442f421b228`
+- Visible text lines added: 0
+- Visible text lines removed: 2
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -8,8 +8,6 @@
+ How to make a media enquiry
+ For all media enquiries, please email
+ [email protected]
+-or call the media duty officer on
+-0477 703 960
+ .
+ For all other enquiries please phone
+ 1800 800 110
+```

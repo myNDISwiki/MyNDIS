@@ -704,3 +704,187 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-10T06:19:48Z — changed
+
+- Previous SHA-256: `ffd67265180cf4d3f661ef4dc7c7799a5c7187b0c4e0c07b0643983c78b3f76e`
+- New SHA-256: `420a84fe0c6dcc025c1ab709d2d6a323e6aeab3736c29b2201a387a2de217f8a`
+- Visible text lines added: 77
+- Visible text lines removed: 58
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -8,25 +8,17 @@
+ Cultural and Linguistic Diversity (CALD) Strategy 2024-2028
+ The Action Plan 2024 – 2028
+ CALD Strategy and Action Plan documents
+-Discover Phase Report (2022)
+-CALD Strategy Annual Reports
+-CALD Strategy 2025 annual progress report summary
++2025-2026 CALD Strategy Annual Report
++Previous CALD Strategy Annual Reports
+ On this page:
+ 1 - Cultural and Linguistic Diversity (CALD) Strategy 2024-2028
+ 2 - The Action Plan 2024 – 2028
+ 3 - CALD Strategy and Action Plan documents
+-4 - Discover Phase Report (2022)
+-5 - CALD Strategy Annual Reports
+-6 - CALD Strategy 2025 annual progress report summary
++4 - 2025-2026 CALD Strategy Annual Report
++5 - Previous CALD Strategy Annual Reports
+ Cultural and Linguistic Diversity (CALD) Strategy 2024-2028
+ We are committed to meeting the cultural and language needs of all our participants.
+ The NDIS Cultural and Linguistic Diversity (CALD) Strategy 2024-2028 sets out this commitment.
+-We co-designed the CALD Strategy (the Strategy) with over 800 people from CALD backgrounds.
+-This includes:
+-participants, friends, family, carers
+-peak bodies and sector representatives
+-NDIS staff.
+-Co-design means working with the disability community to make the NDIS better.
+ The Strategy aims to:
+ make it easier for CALD communities to participate in the NDIS
+ improve how NDIS plans reflect the needs of CALD participants
+@@ -46,7 +38,7 @@
+ Outreach
+ Providing supports and services to educate and connect with CALD communities, who have not accessed the NDIS.
+ The Action Plan 2024 – 2028
+-We co-designed the Action Plan to help us deliver the Strategy.
++We developed the Action Plan to help us deliver the Strategy.
+ The Action Plan includes 28 actions and sits side-by side the Strategy.
+ Each action is linked to one of our 6 priorities.
+ The Action Plan:
+@@ -87,14 +79,78 @@
+ CALD 전략에 대해 한국어로 더 자세히 알아보기
+ CALD ਰਣਨੀਤੀ ਬਾਰੇ ਪੰਜਾਬੀ ਵਿੱਚ ਹੋਰ ਜਾਣੋ
+ Tìm hiểu thêm về Chiến lược CALD trong tiếng Việt
+-Discover Phase Report (2022)
+-The NDIA released the Discover Report which details what we heard and learned from the experiences of NDIS participants from cultural and linguistically diverse (CALD) backgrounds.
+-Summary of Discover Phase Report (DOCX 97KB)
+-Summary of Discover Phase Report (PDF 279KB)
+-Easy Read Summary of Discover Phase Report (PDF 7MB)
+-Easy Read (text only) Summary of Discover Phase Report (DOCX 71KB)
+-CALD Strategy Annual Reports
+-The NDIA will publish annual reports on what we are doing to deliver the actions in the CALD Strategy and Action Plan.
++2025-2026 CALD Strategy Annual Report
++Download the 2025-2026 CALD Strategy Annual Report:
++2025-2026 CALD Strategy Annual Report
++(PDF 5.2MB)
++2025-2026 CALD Strategy Annual Report
++(DOCX 1.8MB)
++Download the 2025-2026 CALD Strategy Annual Report in Easy Read:
++Easy Read: 2025-2026 CALD Strategy Annual Report
++(PDF 6.8MB)
++Easy Read: 2025-2026 CALD Strategy Annual Report
++(DOCX 53KB)
++Priority areas
++In the period May 2025 to April 2026:
++1 action was completed
++24 actions were in progress
++3 actions were yet to start.
++Priority area 1: Infrastructure
++Released ‘Conversations with participants’ videos to help frontline staff communicate effectively with participants. Topics include accessibility awareness and cultural awareness.
++Developed guidelines on linguistic and cultural biases, and non-English languages in the workplace.
++Developed principles for CALD-informed communication.
++Developed training, ‘How we engage with respect’.
++Began developing NDIA equity and inclusion design principles.
++Continued to consult with multicultural communities and stakeholders to update NDIS guidance. We incorporated feedback into guidelines for therapy supports, short-term respite and behaviour support.
++Continued supporting equitable access to information on the NDIS website, including providing guidance in 18 languages.
++Began developing a video series, ‘Conversations with participants’.
++Continued to provide guidance and support to NDIA partners about priority access for refugees and newly arrived migrants.
++Continued to engage with the Administrative Review Tribunal to support accessible review processes for CALD participants.
++Priority area 2: Staff capability
++Recruited a team of internal National Accreditation Authority for Translators and Interpreters (NAATI)-accredited Auslan interpreters.
++Continued supporting staff who are D/deaf or hard of hearing through the Employee Disability Network and the Accessible Communications team.
++Delivered training to staff in multicultural awareness and accessibility; trauma-informed practice; the National Relay Service; and working with interpreters and supporting diverse communication needs.
++Continued giving staff access to learning resources on diversity and inclusion provided by the Australian Public Service (APS) Academy.
++Continued implementing the CALD Inclusion Plan 2024–27.
++Started to introduce targeted recruitment initiatives to strengthen diversity and inclusion outcomes.
++Continued offering a community language allowance to staff who communicate in their work in languages other than English.
++Priority area 3: Accessible communications
++Engaged with CALD communities in the design and testing of NDIS website content and digital services.
++Published NDIS-specific terms in multiple languages.
++Continued to follow Australian Government Style Manual and Australian Government Language Services guidelines.
++Continued to make sure our website meets Web Content Accessibility Guidelines (WCAG), including writing content in plain language.
++Continued to participate in a cross-government Multicultural Community Engagement Group.
++Continued exploring how NDIA staff who are fluent in Auslan can provide services directly to participants.
++Continued promoting translation and interpreting services through our digital channels, community engagement activities and multilingual communications.
++Continued including CALD participants in testing activities and communication approaches for the new way of planning.
++Continued to update our accessibility hub to improve staff and partners’ capability to create accessible and inclusive communications.
++Priority area 4: Markets
++Delivered 191 targeted community engagement activities with CALD communities. Sessions covered culturally safe and appropriate supports, finding and choosing providers, working with providers, service agreements, participant safeguards, and complaints processes.
++Published information about working with providers and participant safeguards on the NDIS website.
++Supported the NDIS Commission's review of service agreements. We facilitated consultation between the Commission and the CALD Expert Advisory Group.
++Continued providing information about provider responsibilities on the NDIS website.
++Continued to send monthly newsletters to providers with relevant news, events and information.
++Continued to publish and promote findings from engagement activities within the NDIA. We discuss these findings with the CALD Expert Advisory Group.
++Priority area 5: Data
++Developed and published a new CALD participant dashboard.
++Introduced mandatory recording of country of birth and language spoken at home when creating participant records.
++Priority area 6: Outreach
++Delivered 18 engagement events with CALD community organisations to promote awareness of the NDIS.
++Delivered 21 CALD-focused engagement and training activities for mainstream services, health professionals, settlement services and educators.
++Delivered an in-language workshop in partnership with Inclusion Australia.
++Supported NDIA local area coordinator partner Settlement Services International (SSI) to deliver 29 ‘Navigate the NDIS with confidence’ sessions
++Continued to promote the NDIS Commission's ‘Make it known, make it better’ videos, available in 17 languages.
++Download the 2025-2026 CALD Strategy Annual Report in your language
++ܡܲܫܟܼܚܘܼܢ ܡܵܘܕܥܵܢܘܼܬܵܐ ܒܘܼܫ ܙܵܘܕܵܐ ܒܘܼܬ ܣܬܪܵܬܝܼܓ̰ܝܼܵܐ ܕ CALD ܒܠܸܫܵܢܵܐ ܐܵܬܘܿܪܵܝܵܐ
++درباره استراتجی CALD به دری بیشتر بدانید
++Yök käjuëc në biäk Ajuɛɛr Loi de CALD në Thuɔŋjäŋ yic
++درباره استراتژی CALD به زبان فارسی بیشتر بیاموزید
++CALD Tuahtonak kong tamdeuh ah Laiholh in kawl
++ဃုသ့ၣ်ညါအါထီၣ်ဘၣ်ဃး CALD Strategy လၢ ကညီကျိာ်
++Previous CALD Strategy Annual Reports
++The NDIA will publish annual reports on what we are doing to deliver the actions in the CALD Strategy and Action Plan. To request this document in languages other than English, please contact
++[email protected]
++.
+ Download the CALD Strategy Annual Report 2025 full version:
+ CALD Strategy Annual Report 2025 (PDF 438KB)
+ CALD Strategy Annual Report 2025 (DOCX 10.7MB)
+@@ -105,43 +161,6 @@
+ Transcript for '
+ Auslan Video – CALD Strategy Annual Report
+ '
+-CALD Strategy 2025 annual progress report summary
+-The summary shows progress of our short-term outcomes in the strategy and action plan from 30 April 2024 to 30 April 2025.
+-Find the summary report in your language.
+-قم بتنزيل ملخص تقرير التقدم السنوي لاستراتيجية التنوع الثقافي واللغوي لعام 2025 بالعربية (PDF 266KB)
+-قم بتنزيل ملخص تقرير التقدم السنوي لاستراتيجية التنوع الثقافي واللغوي لعام 2025 بالعربية (DOCX 2.2MB)
+-ܡܲܨܠܹܝܡܘܼܢ ܠܵܗܿ ܓܕܝܼܡܘܼܬܵܐ ܕܫܘܼܘܫܵܛܵܐ ܕܬܲܫܪܵܪܵܐ ܫܲܢܬܵܝܵܐ ܕܪܚܵܫܬܵܐ ܠܵܩܵܕ݇ܡܵܐ ܕܣܬܪܵܬܝܼܓ̰ܵܐ ܕ CALD 2025 ܒܠܸܫܵܢܵܐ ܐܵܬܘܿܪܵܝܵܐ ܕܫܲܢ݇ܬܵܐ (PDF 326KB)
+-ܡܲܨܠܹܝܡܘܼܢ ܠܵܗܿ ܓܕܝܼܡܘܼܬܵܐ ܕܫܘܼܘܫܵܛܵܐ ܕܬܲܫܪܵܪܵܐ ܫܲܢܬܵܝܵܐ ܕܪܚܵܫܬܵܐ ܠܵܩܵܕ݇ܡܵܐ ܕܣܬܪܵܬܝܼܓ̰ܵܐ ܕ CALD 2025 ܒܠܸܫܵܢܵܐ ܐܵܬܘܿܪܵܝܵܐ ܕܫܲܢ݇ܬܵܐ (DOCX 2.2MB)
+-ဓလေ့ထုံးတမ်းမတူ ဘာသာစကားကွဲပြားသူများအတွက် စီမံချက် ၂၀၂၅ နှစ်ပတ်လည် တိုးတက်မှုအစီရင်ခံစာအကျဉ်းကို မြန်မာဘာသာဖြင့် ရယူပါ။ (PDF 203KB)
+-ဓလေ့ထုံးတမ်းမတူ ဘာသာစကားကွဲပြားသူများအတွက် စီမံချက် ၂၀၂၅ နှစ်ပတ်လည် တိုးတက်မှုအစီရင်ခံစာအကျဉ်းကို မြန်မာဘာသာဖြင့် ရယူပါ။ (DOCX 3MB)
+-下载《2025 年 CALD 战略年度进展报告摘要》（简体中文版 (PDF 347KB)
+-下载《2025 年 CALD 战略年度进展报告摘要》（简体中文版 (DOCX 2.2MB)
+-下载简体中文版《2025 年 CALD 战略年度进展报告摘要》(PDF 374KB)
+-下载简体中文版《2025 年 CALD 战略年度进展报告摘要》(DOCX 2.3MB)
+-.را به دری دانلود کنیدCALD 2025 خلاصه گزارش پیشرفت سالانه استراتژی (PDF 262KB)
+-.را به دری دانلود کنیدCALD 2025 خلاصه گزارش پیشرفت سالانه استراتژی (DOCX 2.2MB)
+-Miɛ̈ɛ̈të athöör de wël matnhïïm ke Rïpɔt guïïr kɔc lɔtueŋ de Ajuiɛɛr de CALD 2025 në ruɔ̈ɔ̈nic ëben ne Dinka (PDF 242KB)
+-Miɛ̈ɛ̈të athöör de wël matnhïïm ke Rïpɔt guïïr kɔc lɔtueŋ de Ajuiɛɛr de CALD 2025 në ruɔ̈ɔ̈nic ëben ne Dinka (DOCX 2MB)
+-خلاصه گزارش پیشرفت سالانه راهبرد CALD 2025.را به فارسی دانلود کنید (PDF 262KB)
+-خلاصه گزارش پیشرفت سالانه راهبرد CALD 2025.را به فارسی دانلود کنید (DOCX 2.2MB)
+-Hakha holh in CALD Tuahto ning 2025 kum fatin thanchonak a tawinak in tialmi kha download tuah (PDF 195KB)
+-Hakha holh in CALD Tuahto ning 2025 kum fatin thanchonak a tawinak in tialmi kha download tuah (DOCX 1.9MB)
+-خلاصه گزارش پیشرفت سالانه استراتجی تنوع فرهنگی و زبانی 2025 ره د زبان هزارگی دانلود کید (PDF 260KB)
+-خلاصه گزارش پیشرفت سالانه استراتجی تنوع فرهنگی و زبانی 2025 ره د زبان هزارگی دانلود کید (DOCX 2.2MB)
+-ထုးန့ၢ် CALD အတၢ်မၤအကျဲခိၣ်သ့ၣ် ၂၀၂၅ တနံၣ်စုာ်စုာ်တၢ်ဂုာ်ထီၣ်ပသီထီၣ်အတၢ်ပာ်ဖျါအတၢ်ကွဲးဖှိၣ်လၢကညီကျိာ်တက့ၢ် (PDF 233KB)
+-ထုးန့ၢ် CALD အတၢ်မၤအကျဲခိၣ်သ့ၣ် ၂၀၂၅ တနံၣ်စုာ်စုာ်တၢ်ဂုာ်ထီၣ်ပသီထီၣ်အတၢ်ပာ်ဖျါအတၢ်ကွဲးဖှိၣ်လၢကညီကျိာ်တက့ၢ် (DOCX 3MB)
+-ទាញយកសេចក្តីសង្ខេបរបាយការណ៍វឌ្ឍនភាពប្រចាំឆ្នាំ យុទ្ធសាស្ត្រ CALD ឆ្នាំ 2025 ជាភាសាខ្មែរ (PDF 224KB)
+-ទាញយកសេចក្តីសង្ខេបរបាយការណ៍វឌ្ឍនភាពប្រចាំឆ្នាំ យុទ្ធសាស្ត្រ CALD ឆ្នាំ 2025 ជាភាសាខ្មែរ (DOCX 2.3MB)
+-2025 CALD 전략 연간 진행 보고서 요약본을 한국어로 다운로드하십시오 (PDF 293KB)
+-2025 CALD 전략 연간 진행 보고서 요약본을 한국어로 다운로드하십시오 (DOCX 2.1MB)
+-CALD रणनीति २०२५ को वार्षिक प्रगति प्रतिवेदनको सारांश नेपाली भाषामा डाउनलोड गर्नुहोस्। (PDF 271KB)
+-CALD रणनीति २०२५ को वार्षिक प्रगति प्रतिवेदनको सारांश नेपाली भाषामा डाउनलोड गर्नुहोस्। (DOCX 4.1MB)
+-Soo dejiso Istaraatiijiyada CALD 2025 warbixinta horumarka sanadlaha ah oo kooban ayadoo Somali ku (PDF 193KB)
+-Soo dejiso Istaraatiijiyada CALD 2025 warbixinta horumarka sanadlaha ah oo kooban ayadoo Somali ku (DOCX 2MB)
+-Pakua muhtasari wa ripoti ya maendeleo ya mwaka ya Mkakati wa CALD 2025 katika Kiswahili (PDF 194KB)
+-Pakua muhtasari wa ripoti ya maendeleo ya mwaka ya Mkakati wa CALD 2025 katika Kiswahili (DOCX 1.9KB)
+-Tải xuống bản tóm tắt báo cáo tiến độ hàng năm của Chiến lược CALD 2025 bằng tiếng Việt (PDF 229KB)
+-Tải xuống bản tóm tắt báo cáo tiến độ hàng năm của Chiến lược CALD 2025 bằng tiếng Việt (DOCX 1.9MB)
+ Main navigation sidebar
+ Strategies
+ Artificial intelligence (AI)
+```

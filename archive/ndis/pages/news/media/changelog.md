@@ -971,3 +971,27 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-10T06:19:48Z — changed
+
+- Previous SHA-256: `03078ab83d1a29649506d13bd03ae826139b837d1c7486bb84f7a8a80352ba9d`
+- New SHA-256: `e9742209a2811591159b9867c44119265c37d59cc84383df80cb0c4059288662`
+- Visible text lines added: 0
+- Visible text lines removed: 3
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -9,9 +9,6 @@
+ [email protected]
+ .
+ For all other enquiries please phone
+-1800 800 110
+-.
+-Note: The Media team cannot answer questions about a participant’s supports or escalate individual matters. Anyone who is not from a media outlet should continue to contact the enquiries line on
+ 1800 800 110
+ .
+ Latest news and media releases
+```

@@ -2718,3 +2718,61 @@ The page bytes changed, but no visible main-content wording change was detected.
 -Participant Service Guarantee
 -4 December 2026
 ```
+
+## 2026-12-10T06:19:48Z — changed
+
+- Previous SHA-256: `6a6c5ad5d2c907f3fc24a4266e2dc96b20157f6dbd4d9492ec60175c3c2e474d`
+- New SHA-256: `fd25e9454e7b0c4b6d92fa8da43d059bb788ec5dba87d30effa77f3f107cbf4d`
+- Visible text lines added: 20
+- Visible text lines removed: 20
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -5,23 +5,23 @@
+ Save page as PDF
+ Page title
+ Updated
+-FOI disclosure log
+-8 December 2026
+-National Disability Insurance Scheme (NDIS), Victoria Park, 6100
+-8 December 2026
+-NDIS Community Forum in Mt Gambier
+-7 December 2026
+-How to use the provider portals
+-7 December 2026
+-National Disability Insurance Scheme (NDIS), Tennant Creek, 0862
+-7 December 2026
+-Local Area Coordinator (LAC) partner, Narellan, 2567
+-7 December 2026
+-What is a check-in
+-4 December 2026
+-What is a plan reassessment
+-4 December 2026
+-How to prepare for a check-in
+-4 December 2026
+-Guide to your next plan
+-4 December 2026
++Privacy
++10 December 2026
++Early Childhood partner, Niddrie, 3042
++10 December 2026
++Local Area Coordinator (LAC) partner, Niddrie, 3042
++10 December 2026
++Local Area Coordinator (LAC) partner, Greensborough, 3088
++10 December 2026
++Early Childhood partner, Greensborough, 3088
++10 December 2026
++Local Area Coordinator (LAC) partner, Preston, 3072
++10 December 2026
++Early Childhood partner, Preston, 3072
++10 December 2026
++Local Area Coordinator (LAC) partner, South Morang, 3752
++10 December 2026
++Early Childhood partner, South Morang, 3752
++10 December 2026
++Local Area Coordinator (LAC) partner, Broadmeadows, 3047
++10 December 2026
+```

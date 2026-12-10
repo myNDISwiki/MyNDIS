@@ -2707,3 +2707,53 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-10T06:19:48Z — changed
+
+- Previous SHA-256: `0dadd4d7ca08e9f36a6a785157de73ab1bd252ab65d851533e18737adab12e14`
+- New SHA-256: `588607e79c514c4bc3ea257e43b73f077a422c28e2bbbb21b65c176d86f3a31b`
+- Visible text lines added: 3
+- Visible text lines removed: 16
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -12,9 +12,9 @@
+ To filter, select an option and press the Apply button. Page will reload automatically.
+ Event Category
+ Community Engagement
+-(5)
++(3)
+ Online Event
+-(2)
++(1)
+ Provider Engagement
+ (1)
+ Event State or Territory
+@@ -24,22 +24,9 @@
+ March 2027
+ (1)
+ December 2026
+-(5)
++(3)
+ Search
+ Search
+-Category
+-Community Engagement
+-Changes to NDIS support budgets - an overview for community and participants
+-The NDIA is hosting a series of webinars to provide information about changes to NDIS support budgets. The sessions will focus on budget reductions (also called Support Determinations).
+-Event Date
+-Tuesday, 8 December 2026
+-Category
+-Community Engagement
+-Online Event
+-Understanding the NDIS Webinar Series: Applying to the NDIS: Community Connections
+-Community connections are all about helping you find the supports you need in your local community.
+-Event Date
+-Wednesday, 9 December 2026
+ Category
+ Provider Engagement
+ SDA Vacancy Payments Webinar
+```

@@ -2826,3 +2826,165 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-10T06:19:48Z — changed
+
+- Previous SHA-256: `40ca43e4d6ae24b56638f458a66fb39532909c93d9069fcd2398e1970a8c9064`
+- New SHA-256: `f8a4a3bb9454ff506ebec163461861702ae18d3bbe9f328840fd9156c9406c0a`
+- Visible text lines added: 101
+- Visible text lines removed: 7
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -27,6 +27,49 @@
+ FOI request
+ Information published in the disclosure log
+ Comment
++FOI 26/27-1340
++1/12/2026
++Documents relating to mandatory referral criteria, therapy funding thresholds and approval requirements
++FOI 26/27-1340 (PDF 3.1MB)
++The following 5 documents were located and released as follows:
++1. Knowledge Article – Understand therapy supports v7.0 APPROVED – Released in full.
++2. Guide - Mandatory and Non-Mandatory Advice Requests – Technical Advice and Practice Improvement Branch – Released in part.
++3. Knowledge Article – Understand disability-related health supports –  capacity building supports – Released in full.
++4. Knowledge Article – Understand therapy supports – Released in full.
++5. Knowledge Article – EC Early childhood intervention supports guide (EC Guide) – Released in part
++FOI 25/26-1341
++26/11/2026
++Guides, procedures, instructions and reference materials relating to the interpretation, application, approval, claiming and payment of NDIS support items and funding categories, including internal support item mapping, planner decision-making processes, PACE support item guidance, and circumstances in which training, assessment, recommendation or similar supports may be funded, approved or claimed under alternative support item codes or funding categories.
++FOI 25/26-1341 (PDF 6.5MB)
++18 documents in full, 8 documents in part and
++9 documents refused access
++SOP - Change the draft budget v19.0 Date: 17 November 2025
++SOP - Resolve a payment related enquiry Date: 14 October 2025
++SOP - Understand and check the level of delegation required to approve a plan v5.0 Date: 27 March 2025
++SOP - Understand and update the plan conversation support tool v12 Date: 25 June 2025
++SOP - View plan-managed and Agency-managed payment claim v2.0 Date: 30 June 2025
++Individualised Living Options (ILO)
++Medium Term Accommodation (MTA)
++PCH - Agency or Plan Managed - Alt Service Booking Resolution
++PCH - Education for Self-Resolution Requirements
++PCH - Invoice and Manual Claim Form Requirements
++NDIS Supports Section 10
++Over Budget - CRM Tier 3 Manual Payments
++Over Budget - Tier 3 Payment Requirements CRM Plan
++PACE Over Budget Threshold - Manual Payment Process
++PACE Payment Threshold
++Participant Exits SOP
++Payment Cancellation Requirements
++Payments Participant Exits Requirements
++Plan Adjustment Failure Payment Requirements
++Plan Adjustment Requirements
++Unpaid or delayed - older claims
++Within Budget Threshold Manual Payment Requirements CRM plans
++Short term accommodation (STA) payments
++Specialist Disability Accommodation (SDA) CRM Plan Manual Payment Requirements
++Supported independent living (SIL) payments
++Younger People in Residential Aged Care (YPIRAC)
++Payments Refused Documents
+ FOI 26/27-0995
+ 24/11/2026
+ This request is about Internal Review Guidance materials and Statistics for date range covering 2021-2023
+@@ -360,7 +403,7 @@
+ FOI 26/27-0534
+ 14/09/2026
+ Current internal guidance documents used by NDIA staff when reviewing supports or reports from allied health professionals.
+-FOI 26/27-0534 (PDF 2.4 MB)
++FOI 26/27-0534 (PDF 2.4MB)
+ 3 documents released in full;
+ 3 documents released in part – under section 47E(d) of the FOI Act
+ 1. Knowledge Article – Understand therapy supports v7.0
+@@ -372,6 +415,36 @@
+ 5. Knowledge Article - Create and submit a home and living application v11.0
+ 6. Knowledge Article - Understand personal care for younger people in residential aged care (YPIRAC) v3.0 –
+ released in part
++FOI 26/27-0468
++31/08/2026
++Case Management Guides and Research Papers on Assistance Animals and Capacity Building supports.  A list of Case management Guides
++FOI 26/27-0468 (PDF 4.5MB)
++10 documents released – 3 documents in full and 9 documents in part
++1 Case Management Guide Assistance Animals Obsolete 04/01/2023
++2 Case Management Guide Assistance Animals Obsolete 28/10/2024
++3 Case Management Guide Assistance Animals Obsolete 20/03/2025
++4 Case Management Guide Assistance Animals 20/03/2025
++5 Case Management Guide Assistance Animals May 2026
++6 AAT Case Management Guide Capacity Building Supports 5 July 2023
++7 Case Management Guide Capacity Building Supports June 2026 June 2026
++8 Research Paper Efficacy of Equine Therapy 13/09/2022
++9 Research Therapy Animals Models of Practice for ending involvement in therapy10 Research Paper Dissociative Identity Disorder and Assistance Animals programs 06/04/2021
++10 Research Paper Dissociative Identity Disorder and Assistance Animals
++11 Research Paper Animal Assisted Therapy and Assistance Animals 14/04/2022
++12 List of Case Management Guides Aug 2026
++FOI 25/26-2509
++20/08/2026
++Produced document regarding allegations of discrimination and victimisation reports received in 2025/26
++FOI 25/26-2509 (PDF 1.8MB)
++One document released in full.  This document was created pursuant to section 17 of the
++Freedom of Information Act 1982
++Allegations of discrimination and victimisation reports received in 2025/26
++FOI 26/27-0715
++13/10/2026
++Number of staff and their specialties within the Technical Advice and Practice Improvement Branch (TAPIB) from dates: 1 September 2026, 1 August 2025 and 9 January 2024
++FOI 26/27-0715 (PDF 175KB)
++1 document released in full.
++1. S17 TAPIB Staffing and Specialties & Number of Requests for Advice Received
+ FOI 26/27-0722
+ 9/10/2026
+ Documents issued as briefs, drafts and communication schedule regarding payment and funding policy review as well as integrity transformation and technology services
+@@ -979,6 +1052,30 @@
+ FOI 25/26-3230 (PDF 85KB)
+ 1 document was released in full
+ 1. S17 – Data – Participant Mortality Data
++FOI 25/26-2824
++16/07/2026
++Ministerial briefing materials and related correspondence concerning a meeting between the Minister for the NDIS, disability advocates and providers.
++FOI 25/26-2824 (PDF 8MB)
++3 documents in full and 16 documents in part.
++Brief Template - MB26-000059
++Email - Subject: FW: Meet | Alliance 20 - Wed 11 March 2026 11am-11:30am
++Email - Subject: FW: Meet | Alliance 20 - Wed 11 March 2026 11am-11:30am
++Alliance 20 priorities and attendees
++Ministerial Meeting Brief - MB26-000075
++Talking points
++Briefing notes
++Email - Subject: Meeting brief: Meet (Joint) | Alliance 20 & Ability First w/ Min. Butler, Blair
++Background and talking points
++Email - Subject: Request for TP's on AI and NFP - MB26-000075 Meeting Brief - Alliance20 & Ability First Australia
++Email - Subject: RE: Seeking integrity check for Alliance20 and Ability First members - EC26- 000971 and MB26-000075
++Email - Subject: RE: For review by CoB Monday: Talking Points for Minister meeting with Alliance20 & Ability First
++Background information
++Email - Subject: RE: Seeking contribution for meeting with Alliance20 and Ability First members - EC26-000971 and MB26-000075
++Email - Subject: Meeting brief: Meet (Joint) | Alliance 20 & Ability First w/ Min. Butler, Blair Comley, & Graham Head
++Ministerial Meeting Brief - MB26-000077
++USDA Letter
++Talking points
++Email - Subject: RE: Meeting brief request | USDAC
+ FOI 25/26-3438
+ 16/07/2026
+ Guidance regarding calls to participants from NDIA planners, specifically when a participant is looking to postpone the meeting.
+@@ -4796,12 +4893,9 @@
+ FOI 24/25-0473
+ 05/02/2025
+ TAB documents
+-The documents are available on request by emailing the Freedom of Information Team at
+-[email protected]
+-.
+-The following 10 documents were located and released in part:
++FOI 24/25-0473 (PDF 10MB)
++The following 9 documents were located and released in part:
+ Research paper: Manual therapy to address neuromusculoskeletal function
+-Research request: NAPA therapy
+ Research paper: Osteopathy
+ Research request: Delivery of Speech Pathology Support via Telehealth
+ Research Paper: Lokomat Therapy and robot assisted gait training
+@@ -9438,4 +9532,4 @@
+ .
+ 2 documents released in full.
+ This page current as of
+-8 December 2026
++9 December 2026
+```

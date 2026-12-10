@@ -1734,3 +1734,27 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-10T06:19:48Z — changed
+
+- Previous SHA-256: `8611e572dc12ee422e9fafab22fc949d2f6e29cf4a3023f5f3b1c169f1def10c`
+- New SHA-256: `b37af065a8a15e7dda2567ae73a03159337a9160fc242545924f0d1c1ff40bce`
+- Visible text lines added: 0
+- Visible text lines removed: 3
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -83,9 +83,6 @@
+ Download the NDIA privacy policy:
+ Privacy policy (PDF 296KB)
+ Privacy policy (DOCX 350KB)
+-Download the NDIA privacy policy in Easy Read:
+-Privacy policy (PDF 328KB)
+-Privacy policy (DOCX 207KB)
+ Privacy collection notices
+ In addition to the privacy policy, we may provide a privacy collection notice that contains important information about a specific collection of personal information, such as when you download the my NDIS app.
+ You can download our privacy collection notices in the participant and
+```
