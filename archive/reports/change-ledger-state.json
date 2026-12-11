@@ -61,7 +61,7 @@
   },
   "archive/gov/health/ndis/changelog.md": {
     "domain": "health",
-    "sha256": "6df38d99f6ae376e56948a23a8df58c4ce2d88886cf382546a108f9608335ece"
+    "sha256": "5fde56c35897ea3bc885af546b4aba5b379a3c8be6504fccbd12018333a29d18"
   },
   "archive/gov/health/ndis/committees-and-groups/ndis-reform-advisory-committee/current.md": {
     "domain": "health",
@@ -69,7 +69,7 @@
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/ndis-access-changes-consultation/consult_view/current.html": {
     "domain": "health",
-    "sha256": "7cd322772e0b138b51bac2a86c1d50e77f781733db407f287b36cbba2e7d93dd"
+    "sha256": "6b7eef1a33f67dd09aff073967e264ca535dc8072b19567010ce12ae27d83c78"
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/ndis-access-changes-consultation/consultation/current.html": {
     "domain": "health",
@@ -81,7 +81,7 @@
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/ndis-access-changes-consultation/current.html": {
     "domain": "health",
-    "sha256": "7cd322772e0b138b51bac2a86c1d50e77f781733db407f287b36cbba2e7d93dd"
+    "sha256": "6b7eef1a33f67dd09aff073967e264ca535dc8072b19567010ce12ae27d83c78"
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/ndis-access-changes-consultation/user_uploads/public-consultation-paper---ndis-access-changes---easy-read---word-version.docx": {
     "domain": "health",
@@ -117,7 +117,7 @@
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/nfp-ndis-supports/consult_view/current.html": {
     "domain": "health",
-    "sha256": "17bdc1b20e35e6529eb90bac024e4afced1b58e2009a722390e72e1ea3d39529"
+    "sha256": "67864b36d241c7afe1de2a06ccbed4fb74b11244a7e5dcaf03ce8d711450d664"
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/nfp-ndis-supports/consultation/current.html": {
     "domain": "health",
@@ -129,7 +129,7 @@
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/nfp-ndis-supports/current.html": {
     "domain": "health",
-    "sha256": "ea1999a353e0b881e3695d42bacc179933d3409b5c6f9b8902057ad774ffa2d5"
+    "sha256": "aad00059881ea9db7fad8141274e5e41cb36b500c44007a398fc9586a882a2d1"
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/nfp-ndis-supports/user_uploads/consultation-paper---ndis-supports_final.docx": {
     "domain": "health",
@@ -293,83 +293,83 @@
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/consultation-paper---ndis-supports_final.docx/current.md": {
     "domain": "health",
-    "sha256": "e52df7a510ce3d0a1ad5bd7c033ae06f7602c9a18a14f0ca4b5e97dbef2ee724"
+    "sha256": "0677bc114a66a219cf09a22d8404fa0029a6f8fffe9553fd932b4a773fa204a3"
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/consultation-paper---ndis-supports_final.pdf/current.md": {
     "domain": "health",
-    "sha256": "7047969e51a78fcb272cd41743701873d0504e77251a6a3dfe9f0fd11111fb52"
+    "sha256": "02ff8dd138872d2ff2776c53113d95e7b8ac60584ecea7c1a35738408760d536"
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-new-framework-planning---ndis-supports---fact-sheet_final-1.docx/current.md": {
     "domain": "health",
-    "sha256": "94e397f5f3f521984b9cb4899ed7a8a0c85c79f32994121661ffe7209613ff0c"
+    "sha256": "d08ac41d5d7dd568e53dd3915d3c4804985af3907f7f4d81ec457f1777145bd6"
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-new-framework-planning---ndis-supports---fact-sheet_final-2.pdf/current.md": {
     "domain": "health",
-    "sha256": "17b64f17607f4c77970ff79a1d5d25d8817f2207f8a2af45b5914e3460357068"
+    "sha256": "3d274eab8c8540741523938ad6dd3e3590bb10c420ba117b5ad3cd6d120d09c5"
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-new-framework-planning---plan-variations-and-reassessments---fact-sheet_final-1.docx/current.md": {
     "domain": "health",
-    "sha256": "1133d0c041042dc63d04f48666d723af3f3f7074a4b71a292d30a1a4f56f1a46"
+    "sha256": "f2091dd688564fad32a2963fd6bfedef5b94f3b84ce81ff5e6badecc9bedeb93"
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-new-framework-planning---plan-variations-and-reassessments---fact-sheet_final-1.pdf/current.md": {
     "domain": "health",
-    "sha256": "568295508aa1fecbdf40813b7a0ddb90b0a362051cb71465563b52d3a744daea"
+    "sha256": "a955eef8e67fa4dcb1de7248d54e817b8c7c90bd80fdb947f2094cfc8ec86509"
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-new-framework-planning---support-needs-assessment---fact-sheet_updated-20261006-1.docx/current.md": {
     "domain": "health",
-    "sha256": "b57230d4c576a343906d7ed51626e34aa55805babba0fe14d2d5d70c2b205845"
+    "sha256": "c2e2118f66fd57f92f7540b326b1c20123be4b5ecb5838ec654e5fe2729e5719"
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-new-framework-planning---support-needs-assessment---fact-sheet_updated-20261006-2.pdf/current.md": {
     "domain": "health",
-    "sha256": "39349770b7c4bfacae668bb0319a880bf01774779acf4995ae82314065acbc77"
+    "sha256": "2a1a34e9f62b7973c648c09eaa574443e6d82f0197027aa3205dfcb6884cd44f"
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-new-framework-planning---working-out-a-budget---fact-sheet_final-1.docx/current.md": {
     "domain": "health",
-    "sha256": "da4a196d3a367aef27326863f92fb702324c39c1c5e322513040ab280192c8ac"
+    "sha256": "98669295d40a23b50908c49e74659155420196b672bb4c65990a94009a08902c"
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-new-framework-planning---working-out-a-budget---fact-sheet_final-1.pdf/current.md": {
     "domain": "health",
-    "sha256": "f95963b3f879b05796240c05eabe2d21c77d695c555e471f0177a11b83f91cdc"
+    "sha256": "9c0976f4a4acd56fbaf374f3c31c42b1a1fd1a2ee654b06a6de0c3097ea28f38"
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes---easy-read---word-version.docx/current.md": {
     "domain": "health",
-    "sha256": "67c6dce2a304760bbc42db87afc92f0b4528d5089aeff8f0f6ed5f4b6ef371b9"
+    "sha256": "5199623973ed5555ced3cb4aaba86fa5cad5048be6097fe57bcfb692b5762f26"
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes---pdf-2.pdf/current.md": {
     "domain": "health",
-    "sha256": "65542db53558183bffd29cb737d81b81866a65e7617cd6a74758ea82b2e6e3d1"
+    "sha256": "339c63129558008f31d493e8f0017c9ae4d132cd1530630d6af765d244b80eea"
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes---word-1.docx/current.md": {
     "domain": "health",
-    "sha256": "b0d562b4c0e5923ed99bab4a22159d34a13321a9e12ab038ac1faf830d076eb9"
+    "sha256": "99eb07ffa2245f53b5bbfde93c740cdada24044bcd38fbd9b0134572f76a7d6c"
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes-easy-read---pdf.pdf/current.md": {
     "domain": "health",
-    "sha256": "06989f225987eb3d86d4585638b648149a0999c469f281a9b2aad92ebbdf7002"
+    "sha256": "c84635f2eaf2b6e39e8b7e70da8d459fdf43284d5fa8bb1ac939ae8b0c57e98f"
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/public-consultation-summary---consultation-on-ndis-access-changes-1.pdf/current.md": {
     "domain": "health",
-    "sha256": "f56b96e77fce165618e8d340c4ff12e98f86fd09e65d1c36ddf3c6c07e2ce4d2"
+    "sha256": "5bb84f8500fcd35ef2cb49d9e5e5baa48ff44f06bd108634859595904fb6aa9b"
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/summary-paper---ndis-supports---easy-read---words-only_final.docx/current.md": {
     "domain": "health",
-    "sha256": "a80d8d27c64ae8407cf473c41231886f133998125129ebad15fea7d2158e6000"
+    "sha256": "e739698183c376cab57c9dc486ab447ea7cd36b9233efefd184104a6bdc75017"
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/summary-paper---ndis-supports---easy-read_final.pdf/current.md": {
     "domain": "health",
-    "sha256": "f28f4e0ceb9fbd10937b65eca49754876412a31b3ae1a1d21f4ec157c67e9687"
+    "sha256": "fb8491f3a6eec236eb60bded7dfd36bece056a6d023aa10598a6d177a73af76b"
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/summary-paper---ndis-supports_final.docx/current.md": {
     "domain": "health",
-    "sha256": "e47494e4b2135b92c4f5b35b91412a9eb0c00cb91c793d65baac997e09117958"
+    "sha256": "cdbdb51d8a65c5825946d2b9f84f179e59eb7cca6420a7976d2ff366cae1cf51"
   },
   "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/summary-paper---ndis-supports_final.pdf/current.md": {
     "domain": "health",
-    "sha256": "a7923cdd275b7804a3afe8fba4eaa3cca64e7251ac3e0e91c4ac494db1ebc043"
+    "sha256": "606327cdadea7abbbe32f7ced11502870954c682dfd30178d6ea62fea3d0f5a2"
   },
   "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consult_view/current.html": {
     "domain": "health",
-    "sha256": "165381f83a1ec28d8a9c45b9569528b97e12391f912c031e63fc5e8a835f9abc"
+    "sha256": "e4517b9d08c760d83a5c338194a5521a3526e8894f01f87e24c5c553be18895e"
   },
   "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/download_public_attachment/current.html": {
     "domain": "health",
@@ -377,15 +377,15 @@
   },
   "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/published_select_respondent/current.html": {
     "domain": "health",
-    "sha256": "8226891067b963c0c53b7ad272573fa66ee7d361590f61beb48f0fae8d9734b1"
+    "sha256": "294671fc96ab871cfa2be270e03b8361a3d862a1b3bc21bd598fee6b30b1492e"
   },
   "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html": {
     "domain": "health",
-    "sha256": "cbeba26504ef421606b24a1ab83e758340c6ede8ee2088c726f27065d816d1df"
+    "sha256": "6adaea214ca6d97d165aa2126dd1ff740998886e9651aedc8b4f7d667bd7649a"
   },
   "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/current.html": {
     "domain": "health",
-    "sha256": "497af98580168d23e98bd7f677b55a1d940c907993c2ca05f11e796590640a01"
+    "sha256": "b3549ef6baa5e4036bf3c5f51ce53c551dc8a8dcb23b492072b31f2bc314b8b1"
   },
   "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/user_uploads/discussion-paper-on-new-framework-planning--easy-read---pdf-.pdf": {
     "domain": "health",
@@ -509,123 +509,127 @@
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/discussion-paper-on-new-framework-planning--easy-read---pdf-.pdf/current.md": {
     "domain": "health",
-    "sha256": "5f49ad685772eb7c9b5352bc08f801e7723d29605ce547e894127e45218744d6"
+    "sha256": "c5e4c67dc47cb28b20017742443db800f9411b8e938dc0050bbc27f70fc6e6a7"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/discussion-paper-on-new-framework-planning--text-only-easy-read---word-.docx/current.md": {
     "domain": "health",
-    "sha256": "613648fba847de0c124b378e531f00ad2095a5ab6cb1ec2452bb3fb477e00642"
+    "sha256": "40d6c8c8711e847ac5ad561ed1edd404a87d109ed3a24cdafe24f1957368ad55"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/explanatory-document---new-framework-plan-spending-rules-1.docx/current.md": {
     "domain": "health",
-    "sha256": "c0ef302b8434baffba01145704f6226cb61bc074a036cd7b257e072d83b34408"
+    "sha256": "34da290ec886f3a9b9106492d01a604d237ff732f4edc5b4ce9927f497ca68e4"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/explanatory-document---new-framework-plan-spending-rules-1.pdf/current.md": {
     "domain": "health",
-    "sha256": "b7152bf8f777c4fa61967e9457dfdc5cb3631daf605b408be46a1135d26baaac"
+    "sha256": "a5a13f671261836814eb4973edffc46335beca07ab4e1d791ff2be547024b2d7"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/explanatory-document---notice-of-impairments.docx/current.md": {
     "domain": "health",
-    "sha256": "9212276fcba8b7c5e41a597d6878b27f534872e9883a1aa992cc22406d68d40e"
+    "sha256": "af0736319a467613a25739f5aae49d6b6cfe37088fa88f4f8505d9ecde1c9a59"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/explanatory-document---notice-of-impairments.pdf/current.md": {
     "domain": "health",
-    "sha256": "e5377d7a76e65c09a64a9a8cccd956c729fc2636cefa8fceaa9bcb69e9a31daf"
+    "sha256": "c60fa9f3955a16bf722a8e315b885a3b9767be0d266fc8aaafe415178815850d"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/explanatory-document---stated-supports-1.docx/current.md": {
     "domain": "health",
-    "sha256": "ece2b4d50414ebfc222dd95f25cbc12ed4b766301a0e06c2c8e3aa6a07360778"
+    "sha256": "96e1d5186dcf4e77eba42900e7de12366085194180ee817919eb5269300f076b"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/explanatory-document---stated-supports-1.pdf/current.md": {
     "domain": "health",
-    "sha256": "5d6083876a646cb170937d98bd54e1e07be9453d0f1786ce48d07b5574d8bdea"
+    "sha256": "e353570ea39cfb93fa4fcf9eb07c2b2b847ca8eac4c5a08393de7f1476338287"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/explanatory-document---transition-to-new-framework-plan-2.docx/current.md": {
     "domain": "health",
-    "sha256": "92ed984e5fcad668f1db199c80865e2563440603a33907247c356287614a215a"
+    "sha256": "ffb3517150f1357312a2aa9ce3f0eb0adb34025c729883884b8b6cd47d3da5f1"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/explanatory-document---transition-to-new-framework-plan-2.pdf/current.md": {
     "domain": "health",
-    "sha256": "05a6bd12d5166ce07519375bca25412afc6c6dd494ee0b020513edcf9bee26bc"
+    "sha256": "5b87516490ef7a3d47059a041e2660d34af26cafe6c45fd766a543ba9dc2e046"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---reviews-and-appeals-under-the-new-way-of-planning--1.pdf/current.md": {
     "domain": "health",
-    "sha256": "43fc35e26da1948c098368d773267f20d1958058e2837ed7b602bfc9b6e4e4ea"
+    "sha256": "5b7ab77258730aa91688041286eb3a3669a66f1f9a06ca6af9165274e3e42ee6"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---reviews-and-appeals-under-the-new-way-of-planning-.docx/current.md": {
     "domain": "health",
-    "sha256": "e99223d6ff57343f470ef4c2b3349ed8cf9a474c166b3fad0349a26fc92fc63f"
+    "sha256": "2b2b2802c73203b43b8366beec2726bd22ee654f0a12171d366aea94e8ff72a3"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---step-1.-preparing-for-a-support-needs-assessment.docx/current.md": {
     "domain": "health",
-    "sha256": "0007a7846f82183c9407ff875cd0514394e2331bea88d9e748176fa8364250bd"
+    "sha256": "20da515a664a8a67be80be581c5a507f740b5fe744fdf9e1ec40bf5ac165260c"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---step-1.-preparing-for-a-support-needs-assessment.pdf/current.md": {
     "domain": "health",
-    "sha256": "9736b39ab1c7b4e338175b14c42899efc0a74001bae1b8088b1a352d14a2ca42"
+    "sha256": "7cb0ebb5b42aa3459b3a3b6567da27572e4117c3462117c1ccdd18e139c96aba"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---step-2-1.-the-support-needs-assessment.pdf/current.md": {
     "domain": "health",
-    "sha256": "0ca6d8ebca2a359da84ed273a362ceb0ffa0437ea3ad3884797b7de4ab7d999f"
+    "sha256": "f5725d32d2eb8f8b906c0f709b06da9d91d54e9dc3bec623de1a63b85bfc71e5"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---step-2-2.-the-support-needs-assessment.docx/current.md": {
     "domain": "health",
-    "sha256": "e9e415d6ef415e585ce35025a3df6dca0a478cbe2add1a923a84792658b95211"
+    "sha256": "865c61da27d9e3f5ae098c66687ec70aa788f09430d24c7c4804ab3a66a083bd"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---step-3.-building-a-plan.docx/current.md": {
     "domain": "health",
-    "sha256": "27db4220ab3f873a66916c334fe712e738168762ede812476bd64911e18f4d78"
+    "sha256": "ffc032e7e535a951cdf04dda0d9c59a10f6b480039a48ae4aeac051919f11b10"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---step-3.-building-a-plan.pdf/current.md": {
     "domain": "health",
-    "sha256": "cdd102d70f87455d44e8e2d427282dd052c9cb5643137d810008574022ce4a49"
+    "sha256": "e1202a51d7ae6507cc2c55d49179bfb2b374fb7b8558a3cc9a6434bc1874829d"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---step-4.-using-a-plan.docx/current.md": {
     "domain": "health",
-    "sha256": "daa869c4ac98e8e97e1de79e17be4b0330dbee43b0700e7b28235fea0b61c0b5"
+    "sha256": "6b7bc259d85dd3bbdeba8fc008fb13f02e987ef4b3d2c165ded3743a070c70eb"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---step-4.-using-a-plan.pdf/current.md": {
     "domain": "health",
-    "sha256": "3bcc14842c8b506d9e98469ca072c73902dac621e711beca2d0fef85428dad61"
+    "sha256": "5714289e75cb2ec9009c5ee8b4c67000d8dd2eafdf4573afe7d256d504d635a8"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/ndis-new-framework-planning-what-we-heard-summary-report.docx/current.md": {
     "domain": "health",
-    "sha256": "6f5364ea41b0366b2a737693ccaa6757b80e63e29a2083685795efa77a6120f9"
+    "sha256": "fca8ea71e28a65e7e933a1ecbb5c26a040b7861060570675d77ba8aba68a0ae6"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/ndis-new-framework-planning-what-we-heard-summary-report.pdf/current.md": {
     "domain": "health",
-    "sha256": "d704c31a750deb81296ea8e6fff68c3cbe54043a5d68b46941917f2c4f90d0f3"
+    "sha256": "cb13a6ab56a9f131c0be9717c2d05b003e1c1c03061ecc63822458254cd86eda"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---full-report---final.docx/current.md": {
     "domain": "health",
-    "sha256": "fede0e81203ef59f742c7f039076b7b5c9ee6ac809f8b3d22c2f6de9b16e0c53"
+    "sha256": "b2f14a11af15af9ad2c3e737bb6322d0d6e3a00b6da0417cb0e0a9128cec6ce7"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---full-report---final.pdf/current.md": {
     "domain": "health",
-    "sha256": "982655c05b0b3f7ee51ffafc471cd634a8596b34a9b9fa24e41cb4609c2f1bb9"
+    "sha256": "5214f9b2f9e1437868a5bdf3460a34acecfec4ee3cd0cd57029dd7958b92d69e"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---summary---final.docx/current.md": {
     "domain": "health",
-    "sha256": "717791fd790b4cde60c0c313b8fea390d2b506187d94334336137e47d41b12a3"
+    "sha256": "9d1f7ce8c71d89c8e0f6f0da575811d5266bc0f4c6520f22ac5b591b26ac48b8"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---summary---final.pdf/current.md": {
     "domain": "health",
-    "sha256": "f2eb8afac40f3fcb4426053bc729630c107e5c915fd7c37b63594a1db095406b"
+    "sha256": "6f43a67552b79b24b6db0b14f82df98b6465d5a48fc6d5fdf832778b73f0a2d3"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/nfp-consultation-report-easy-read---v0-3.6.docx/current.md": {
     "domain": "health",
-    "sha256": "aa3785496c73c7b9df94d7f20f33a1d776932b60e4210cde948d212b49a11ffc"
+    "sha256": "bbdd5c1d82f3ec4dfab0e686d59b9e0e7201523e197261b4da08f0448c3249b7"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/public-consultation-on-nfp---discussion-paper-1.pdf/current.md": {
     "domain": "health",
-    "sha256": "f04dd59a60de6fbebfab9752479cafac01ec877a50cefbe3b752f80d634784a1"
+    "sha256": "6750388a27773739a255493e6acc66dd953da5d4b7cedb187c23e8e3353913da"
   },
   "archive/gov/health/ndis/consultations/ndis/user_uploads/public-consultation-on-nfp---discussion-paper-5.docx/current.md": {
     "domain": "health",
-    "sha256": "2c413a1af01f1b5e70c5d6f3bab5a766301f61abd6e8a4811cf55e0ff922f06e"
+    "sha256": "7b4cb28a8a0d40a73264fc801c8db1896b2259a9eb81a9f30b21dde4470a6f24"
   },
   "archive/gov/health/ndis/manifest.json": {
     "domain": "health",
-    "sha256": "a6756617638a939b8bac8079a0adfedfa59e9793f421352e97087d48beb11c35"
+    "sha256": "589790022d10b5c4a06975bcbb58776ac0d85fc0f1fb3835fe7bde61ca26c077"
+  },
+  "archive/gov/health/ndis/our-work/ndis-legislation-changes/amendments/current.md": {
+    "domain": "health",
+    "sha256": "60897af9a2b8d14e7fc2b8b4dd7ab7cf3bc982e1b29117f21341b37f60d898fc"
   },
   "archive/gov/health/ndis/our-work/ndis-legislation-changes/amendments/funding-changes-for-ndis-supports/current.md": {
     "domain": "health",
@@ -653,7 +657,7 @@
   },
   "archive/gov/health/ndis/resources/publications/ndis-new-framework-planning-what-we-heard-summary-report/current.md": {
     "domain": "health",
-    "sha256": "0d283aede2ea03442a5ac9bc0835b98a4a37e69ac8468a316a0bb6ca4eec4d9c"
+    "sha256": "a8756f33528af5e943d63b85687a18cb1b63615a46dc48c45c1611a61700cb52"
   },
   "archive/gov/health/ndis/resources/publications/ndis-provider-and-worker-registration-taskforce-advice/current.md": {
     "domain": "health",
