@@ -1801,3 +1801,58 @@ Page bytes changed, but no visible-text change was detected.
  We are updating information on this website to reflect
  new NDIS legislation
 ```
+
+## 2026-12-11T08:14:36Z — changed
+
+- Previous SHA-256: `1da87855a9addc87a1d8d6b33a2fc2d7d0d852e7e84f10df243369d89256a57f`
+- New SHA-256: `126f9fb563dc13396bea4379679807754925734004f6ee0878674327c37d668c`
+- Visible text lines added: 12
+- Visible text lines removed: 12
+
+```diff
+--- before
++++ after
+@@ -2,7 +2,7 @@
+ Skip to main content
+ Skip to main navigation
+ Welcome to the new NDIS website
+-10/12/2026, 02:07
++11/12/2026, 04:54
+ Notice
+ We are updating information on this website to reflect
+ new NDIS legislation
+@@ -123,22 +123,22 @@
+ Learn more
+ Latest news
+ Category
++News
++Changes to NDIS pricing
++Date
++11 December 2026
++Category
++Media release
++Media release from the Minister
++NDIS price cap and plan pause
++Date
++11 December 2026
++Category
+ Media release
+ Media release from the Minister
+ Pricing changes to improve quality and accountability in the NDIS
+ Date
+ 4 December 2026
+-Category
+-Media release
+-Media release from the Minister
+-NDIS claiming rules tightened to protect participants from bad actors
+-Date
+-3 December 2026
+-Category
+-News
+-New pricing schedule – effective 1 December 2026
+-Date
+-1 December 2026
+ Read more news
+ Participant experiences
+ Proud gay man and NDIS participant Andy is breaking down barriers around access and inclusion in the queer community and is enjoying a life he chooses to live.
+```
