@@ -1,5 +1,5 @@
 {
-  "bytes": 4537,
+  "bytes": 4538,
   "content_type": "application/pdf",
   "directory": "resources/5d666e623ca276217a00bdae67a5cd4d269c773d0b07c6def916314f8b3d3821",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4061",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-10T07:40:26Z",
+  "last_changed": "2026-12-11T09:15:09Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Culturally and Linguistically Diverse.pdf\""
   },
-  "sha256": "d016dfe479f65258d1bf66784530567cc9b3232da2fb620700504256a88652f1",
+  "sha256": "c8cf43a1fc1c2c163873c8339b68fec1c75e955960ac648a3e613754b0888df3",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4061"
 }
