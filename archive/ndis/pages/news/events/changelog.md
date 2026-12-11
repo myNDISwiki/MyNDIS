@@ -2757,3 +2757,43 @@ The page bytes changed, but no visible main-content wording change was detected.
  Provider Engagement
  SDA Vacancy Payments Webinar
 ```
+
+## 2026-12-11T08:08:12Z — changed
+
+- Previous SHA-256: `588607e79c514c4bc3ea257e43b73f077a422c28e2bbbb21b65c176d86f3a31b`
+- New SHA-256: `ccaacb6ee99e08ead3444617793829aa075cdcada45f3c52317565c42b830ba0`
+- Visible text lines added: 1
+- Visible text lines removed: 9
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -15,8 +15,6 @@
+ (3)
+ Online Event
+ (1)
+-Provider Engagement
+-(1)
+ Event State or Territory
+ SA
+ (1)
+@@ -24,15 +22,9 @@
+ March 2027
+ (1)
+ December 2026
+-(3)
++(2)
+ Search
+ Search
+-Category
+-Provider Engagement
+-SDA Vacancy Payments Webinar
+-Are you a Specialist Disability Accommodation (SDA) provider? Join us for a webinar covering the key things you need to know about SDA Vacancy payments as an SDA provider.
+-Event Date
+-Thursday, 10 December 2026
+ Category
+ Community Engagement
+ Online Event
+```

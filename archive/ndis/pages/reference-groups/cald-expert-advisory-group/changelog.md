@@ -705,3 +705,26 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-11T08:08:12Z — changed
+
+- Previous SHA-256: `670693d9d3f786de60ee3b0044def368fce420faef0b1a742f8ae5abb958644e`
+- New SHA-256: `1437bc033f2dca97e5ca163050bc5a4362b405116aa885d80db8cc6a3ec175cb`
+- Visible text lines added: 1
+- Visible text lines removed: 1
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -37,7 +37,7 @@
+ Maryanne Cosic - National Ethnic Disability Alliance (NEDA)
+ Nikolaus Rittinghausen – Ethnic Communities' Council of Victoria (ECCV)
+ Sam Muglia – People with Disability Australia (PWDA)
+-Shirley Liu – Deaf Australia
++Debra Swann – Deaf Australia
+ Shukrullah Sirat – Action on Disability within Ethnic Communities (ADEC)
+ Sylvana Mahmic – Plumtree Children’s Services
+ Meeting summaries
+```

@@ -978,3 +978,76 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-11T08:08:12Z — changed
+
+- Previous SHA-256: `986b4e968acf50626ec003269f811fa862c875b252fda7ac528e9647d40c4e57`
+- New SHA-256: `1c9442f78c957838cbf0c409c016f6edd1e44c312b20e60985c8d85e967762c6`
+- Visible text lines added: 28
+- Visible text lines removed: 12
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -7,22 +7,38 @@
+ Print this page
+ Save page as PDF
+ On this page:
+-NDIS pricing schedules
++Draft pricing documents – changes from 1 January 2027
++NDIS pricing schedules – currently in effect
+ Other pricing and claiming guidance documents
+ How we make pricing recommendations
+ On this page:
+-1 - NDIS pricing schedules
+-2 - Other pricing and claiming guidance documents
+-3 - How we make pricing recommendations
+-Update: Upcoming changes to NDIS pricing schedules.
+-We’ll release a summary of the NDIS price changes from 1 January 2027 soon.
+-New pricing schedules will be published on 1 January 2027. These will have new price limits for some supports delivered by unregistered providers to plan-managed participants. Learn more about the
+-upcoming pricing changes
++1 - Draft pricing documents – changes from 1 January 2027
++2 - NDIS pricing schedules – currently in effect
++3 - Other pricing and claiming guidance documents
++4 - How we make pricing recommendations
++Update: Government announcement on NDIS pricing.
++The Government has announced it’ll pause increases to NDIS price caps and the indexation of NDIS participant plans for one year.
++Learn more
+ .
+-An updated pricing schedule was released on 1 December 2026. Learn more about this
+-new pricing schedule
++The Government has also announced that for some supports, price-caps will be lower for unregistered providers than for registered providers from 1 January 2027.
++Learn more
+ .
+-NDIS pricing schedules
++We’ve released a draft NDIS pricing schedule and summary of the NDIS price changes effective from 1 January 2027. The draft pricing schedule includes all NDIS supports subject to price limits, including the new price limits for supports impacted by the 1 January changes. Changes have been highlighted for easy reference.
++The final NDIS pricing schedule and updated support catalogue will be published on 1 January 2027.
++Draft pricing documents – changes from 1 January 2027
++Summary of price changes from 1 January 2027
++Download the summary of price changes from 1 January 2027:
++Summary of NDIS price changes from 1 January 2027
++(PDF 342KB)
++Summary of NDIS price changes from 1 January 2027
++(DOCX 225KB)
++Draft NDIS pricing schedule from 1 January 2027
++Download the draft NDIS pricing schedule for prices in effect 1 January 2027:
++NDIS pricing schedule – Draft version
++(PDF 1.35MB) – effective 1 January 2027
++NDIS pricing schedule – Draft version
++(DOC 551KB) – effective 1 January 2027
++NDIS pricing schedules – currently in effect
+ The Minister’s pricing determination sets price limits for NDIS supports.
+ The NDIS pricing schedules set out the price limits payable for NDIS supports, including
+ specialist disability accommodation (SDA).
+@@ -33,7 +49,7 @@
+ participants aren’t entitled to a payment if it is more than the maximum price.
+ The NDIS pricing schedules outline support item numbers and names, and the national, remote and very remote maximum prices.
+ The NDIS pricing schedule
+-Download the NDIS pricing schedules:
++Download the current NDIS pricing schedule:
+ NDIS pricing schedule
+ (PDF 1MB) – effective 1 December 2026
+ NDIS pricing schedule
+```

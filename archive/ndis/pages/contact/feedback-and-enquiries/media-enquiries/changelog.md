@@ -971,3 +971,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  For all other enquiries please phone
  1800 800 110
 ```
+
+## 2026-12-11T08:08:12Z — changed
+
+- Previous SHA-256: `dbb9cb8fd000410e14c3f0a9f31ab55aa1a0aa1cbf4de00e7b6c8442f421b228`
+- New SHA-256: `6da93186555a7cd0f76f2f87da07bd2d48216f92c62a014a192f3110eba1f91d`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

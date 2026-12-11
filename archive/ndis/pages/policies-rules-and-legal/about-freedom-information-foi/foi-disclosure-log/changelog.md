@@ -2988,3 +2988,129 @@ The page bytes changed, but no visible main-content wording change was detected.
 -8 December 2026
 +9 December 2026
 ```
+
+## 2026-12-11T08:08:12Z — changed
+
+- Previous SHA-256: `f8a4a3bb9454ff506ebec163461861702ae18d3bbe9f328840fd9156c9406c0a`
+- New SHA-256: `743f93f4c39acd2853fdef34d5cf3c15b9b45a6ee85babd5e17d775ef48eb8fd`
+- Visible text lines added: 93
+- Visible text lines removed: 1
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -27,6 +27,88 @@
+ FOI request
+ Information published in the disclosure log
+ Comment
++FOI 26/27-1248
++1/12/26
++Guides relevant to NDIA’s rules on calls in force between 1 July 2025 and 2 October 2026.
++FOI 26/27-1248 (PDF 4.64 MB)
++6 documents released in full, 1 document released in part, 2 documents refused in full, 2 documents not suitable for release on disclosure log:
++1. Knowledge Article - Log an activity or internal note V3.0 APPROVED 2024-04-29
++2. Guide - Conversation Style Guide v1.0 APPROVED
++3. Guide - Conversation style guide appendix B v2.0 APPROVED
++4. Guide - Conversation Style Guide Appendix B v1.0 APPROVED
++5. Knowledge Article - Call and Webchat Management Knowledge Article-v36
++6. Knowledge Article - Enquiry Cases, Log Activity and Tasks Knowledge Article-v13
++7. Knowledge Article - Privacy Phone Enquiry Knowledge Article-v41
++FOI 26/27-1312
++26/11/26
++Documents relating how access decisions are undertaken in relation to disability requirements and substantially reduced functional capacity.
++FOI 26/27-1312 (PDF 9.42 MB)
++The following 19 documents were located and released as follows:
++1. Practice Guide - Access and ER Decision Tree Practice Guide V4.0 – Released in full
++2. Training Material - OneNote Page s24(1)(c) attachment – Technical Training – National Access QDO & AA – Technical Meetings – section 24(1)(c) and section 24(1)(d) -Released in part
++3. Training Material - OneNote Page section 24(1)(c) - Access Assessor – Released in part
++4. Training Material - National Access QDO & AA – Technical Meetings Section 24(1)(c) and Section 24(1)(d) – Released in part
++5. Training Material - Access Assessor training module section 24(1)(c) – PowerPoint Presentation – Released in full
++6. Knowledge Article - Make an access decision v19.0 APPROVED – Released in full
++7. Knowledge Article - Evidence Guide - overview V2.0 APPROVED – Released in full
++8. Knowledge Article - Contact to request further information for an access decision V3.0 APPROVED – Released in full
++9. Knowledge Article - Contact to advise outcome of access decision V5.0 APPROVED – Released in full
++10. Knowledge Article - Request priority eligibility decision V9.0 APPROVED – Released in full
++11. Knowledge Article - Understand highly likely and commonly associated impairment categories V2.0 APPROVED – Released in full
++12. Knowledge Article - Check eligibility – DIS – significant functional impact v7.0 APPROVED – Released in full
++13. Knowledge Article - Applicant - record disability conditions and impairments V7.0 APPROVED – Released in full
++14. Knowledge Article - What evidence of disability is required V8.0 APPROVED – Released in full
++15. Knowledge Article - Understand disability requirements v5.0 APPROVED – Released in full
++16. Knowledge Article - Check eligibility - List A condition v5.0 APPROVED – Released in full
++17. Knowledge Article - Check eligibility - List B condition v5.0 APPROVED – Released in full
++18. Our Guidelines - Applying to the NDIS v12.0 APPROVED – Released in full
++FOI 26/27-1212
++18/11/26
++Documents relating to Developmental Language Disorder
++FOI 26/27-1212 (PDF 6 MB)
++The following 2 documents were located and released as follows:
++1. Knowledge Article - Impairment categories guide V5.0 – Released in full
++2. Research Paper - ASD and DLD diagnoses after 6 years old – Released in part
++FOI 26/27-0996
++5/11/26
++Documents relating to implementation, operational guidance, variation processes and reporting of Notices of Impairments.
++FOI 26/27-0996 (PDF 8MB)
++The following 35 documents were located and released as follows:
++1. Knowledge Article – Create a Vary Impairment Categories Case V1.0 – Released in full.
++2. Knowledge Article – Create a Vary Impairment Categories Case V2.0 – Released in full.
++3. Knowledge Article – Create a Vary Impairment Categories Case V3.0 – Released in full.
++4. Knowledge Article – Create a Vary Impairment Categories Case V5.0 – Released in full.
++5. Knowledge Article - Decide whether to change the participant’s impairment categories information V5.0 – Released in full.
++6. Knowledge Article - Decide whether to change the participant’s impairment categories information V6.0 – Released in full.
++7. Knowledge Article - Decide whether to change the participant’s impairment categories information V7.0 – Released in full.
++8. Knowledge Article - Decide whether to vary the participant’s Notice of Impairment V1.0 – Released in full.
++9. Knowledge Article - Decide whether to vary the participant’s Notice of Impairment V3.0 – Released in full.
++10. Knowledge Article - Decide whether to vary the participant’s Notice of Impairments V4.0 – Released in full.
++11. Knowledge Article – Review and update the participant’s disabilities in the vary impairment categories case V1.0 – Released in full.
++12. Knowledge Article – Review and update the participant’s disabilities in the vary impairment categories case V2.0 – Released in full.
++13. Knowledge Article – Review and update the participant’s disabilities in the vary impairment categories case V3.0 – Released in full.
++14. Knowledge Article - Review and update the participant's disabilities in the vary impairment categories case V4.0 – Released in full.
++15. Knowledge Article - Submit an application to change the participant’s impairment categories information V7.0 – Released in full.
++16. Knowledge Article - Submit an application to change the participant’s impairment categories information V8.0 – Released in full.
++17. Knowledge Article - Submit an application to change the participant’s impairment categories information V10.0 – Released in full.
++18. Knowledge Article - Submit an application to vary the participant’s Notice of impairments V1.0 – Released in full.
++19. Knowledge Article – Submit an application to vary the participant’s Notice of impairments V2.0 – Released in full.
++20. Knowledge Article – Submit an application to vary the participant’s Notice of impairments V3.0 – Released in full.
++21. Knowledge Article – Submit an application to vary the participant’s Notice of impairments V5.0 – Released in full.
++22. Knowledge Article – Submit an application to vary the participant’s Notice of impairments V4.0 – Released in full.
++23. Knowledge Article – Submit an application to vary the participant’s Notice of impairments V6.0 – Released in full.
++24. Knowledge Article – Understand highly likely and commonly associated impairment categories V1.0 – Released in full.
++25. Knowledge Article – Understand highly likely and commonly associated impairment categories V2.0 – Released in full.
++26. Knowledge Article – Understand support justifications v2.0 – Released in full.
++27. Knowledge Article – Understand support justifications v3.0 – Released in full.
++28. Knowledge Article – Understand support justifications v4.0 – Released in full.
++29. Knowledge Article – Understand support justifications v5.0 – Released in full.
++30. Knowledge Article – Understand support justifications v6.0 – Released in full.
++31. Our Guidelines – Applying to the NDIS v8.0 – Released in full.
++32. Knowledge Article - Applying to the NDIS v9.0 – Released in full.
++33. Knowledge Article - Applying to the NDIS v10.0 – Released in full.
++34. Knowledge Article - Applying to the NDIS v12.0 – Released in full.
++35. Access Technical Advice Guidance Document V1.0 – Released in part.
+ FOI 26/27-1340
+ 1/12/2026
+ Documents relating to mandatory referral criteria, therapy funding thresholds and approval requirements
+@@ -187,6 +269,16 @@
+ 13. Knowledge Article - Shared living arrangements – Understand social and community participation supports for a participant – Case examples v5
+ 14. Knowledge Article - Shared living arrangements – Understand social and community participation supports v6.0
+ 15. Plan conversation support tool v23.0
++FOI 26/27-1420
++17/11/2026
++Guides used by planners, delegates and staff of the NDIA regarding where Auslan interpreting is 'otherwise provided' by other social, community or language services outside of NDIS plan funding for Auslan interpreting.
++FOI 26/27-1420 (PDF 1.3MB)
++3 documents released in full.
++1 document released in part.
++1. Guide – Assisting communication – Disability-related interpreting and translation supports V3.0
++2. Guide - Hearing supports Appendix A v2.0
++3. Guide - Hearing supports V3.0
++4. Operational Guideline – Mainstream and community supports V5.0
+ FOI 26/27-0616
+ 16/11/2026
+ This request is about:
+@@ -9532,4 +9624,4 @@
+ .
+ 2 documents released in full.
+ This page current as of
+-9 December 2026
++11 December 2026
+```

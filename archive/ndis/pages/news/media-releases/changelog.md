@@ -1323,3 +1323,54 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-11T08:08:12Z — changed
+
+- Previous SHA-256: `fead5780c9289215a66753ad7fb907a8c402ff0f5bfc78fed17898b964a11ce4`
+- New SHA-256: `0919bfe5d4c22c8fa4feef24d7e1fcf1d23b0c1075b3f562e668ede70621f8c0`
+- Visible text lines added: 8
+- Visible text lines removed: 8
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -21,7 +21,7 @@
+ NT
+ (1)
+ December 2026
+-(2)
++(3)
+ November 2026
+ (3)
+ October 2026
+@@ -113,6 +113,13 @@
+ Category
+ Media release
+ Media release from the Minister
++NDIS price cap and plan pause
++The Australian Government is taking further action to secure the future of the National Disability Insurance Scheme (NDIS) by ensuring Budget projections remain on-track.
++Date
++11 December 2026
++Category
++Media release
++Media release from the Minister
+ Pricing changes to improve quality and accountability in the NDIS
+ The Australian Government is making important changes to NDIS pricing to encourage more providers to register to ensure stronger accountability and high-quality supports for NDIS participants.
+ Date
+@@ -144,13 +151,6 @@
+ The Australian Government’s Fraud Fusion Taskforce (FFT) has charged five people with fraud-related offences during a coordinated national operation targeting entities which allegedly took $235 million in fraudulent Australian Government Payments and Programs (AGPPs) claims.
+ Date
+ 4 November 2026
+-Category
+-Media release
+-News
+-Sydney man charged for alleged role in $1.8 million NDIS fraud
+-A Sydney man, 36, has been charged over his alleged role in a sophisticated $1.8 million fraud, following an investigation by the Australian Government Fraud Fusion Taskforce (FFT).
+-Date
+-9 October 2026
+ Pagination
+ 1
+ 2
+```

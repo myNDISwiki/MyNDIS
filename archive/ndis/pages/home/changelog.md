@@ -1604,3 +1604,51 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-11T08:08:12Z — changed
+
+- Previous SHA-256: `f570a3dc11b0cecf04279999e36cf205df086c21fea5babb9eee3c3b9c2f89ca`
+- New SHA-256: `e85b50275b10dd937da638bd291c15091a91f7d788a79db2fb73bdd583ca02d6`
+- Visible text lines added: 11
+- Visible text lines removed: 11
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -31,22 +31,22 @@
+ Learn more
+ Latest news
+ Category
++News
++Changes to NDIS pricing
++Date
++11 December 2026
++Category
++Media release
++Media release from the Minister
++NDIS price cap and plan pause
++Date
++11 December 2026
++Category
+ Media release
+ Media release from the Minister
+ Pricing changes to improve quality and accountability in the NDIS
+ Date
+ 4 December 2026
+-Category
+-Media release
+-Media release from the Minister
+-NDIS claiming rules tightened to protect participants from bad actors
+-Date
+-3 December 2026
+-Category
+-News
+-New pricing schedule – effective 1 December 2026
+-Date
+-1 December 2026
+ Read more news
+ Participant experiences
+ Proud gay man and NDIS participant Andy is breaking down barriers around access and inclusion in the queer community and is enjoying a life he chooses to live.
+```

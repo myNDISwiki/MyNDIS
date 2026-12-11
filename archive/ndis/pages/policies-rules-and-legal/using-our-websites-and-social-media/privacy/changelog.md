@@ -1758,3 +1758,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  In addition to the privacy policy, we may provide a privacy collection notice that contains important information about a specific collection of personal information, such as when you download the my NDIS app.
  You can download our privacy collection notices in the participant and
 ```
+
+## 2026-12-11T08:08:12Z — changed
+
+- Previous SHA-256: `b37af065a8a15e7dda2567ae73a03159337a9160fc242545924f0d1c1ff40bce`
+- New SHA-256: `1d2c63be5b337fe8b414b41f767a9978f1bc64517fad5f4d4ba72ec1d1c1f0fb`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

@@ -2776,3 +2776,48 @@ The page bytes changed, but no visible main-content wording change was detected.
 +Local Area Coordinator (LAC) partner, Broadmeadows, 3047
 +10 December 2026
 ```
+
+## 2026-12-11T08:08:12Z — changed
+
+- Previous SHA-256: `fd25e9454e7b0c4b6d92fa8da43d059bb788ec5dba87d30effa77f3f107cbf4d`
+- New SHA-256: `539bdc1689d0c55243ab90eea8ff6b744909aaddef26cb190881b430f31667b0`
+- Visible text lines added: 10
+- Visible text lines removed: 10
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -5,6 +5,16 @@
+ Save page as PDF
+ Page title
+ Updated
++What are the NDIS pricing arrangements
++11 December 2026
++Pricing arrangements
++11 December 2026
++FOI disclosure log
++11 December 2026
++Our guidelines
++11 December 2026
++NDIS price cap and plan pause
++11 December 2026
+ Privacy
+ 10 December 2026
+ Early Childhood partner, Niddrie, 3042
+@@ -15,13 +25,3 @@
+ 10 December 2026
+ Early Childhood partner, Greensborough, 3088
+ 10 December 2026
+-Local Area Coordinator (LAC) partner, Preston, 3072
+-10 December 2026
+-Early Childhood partner, Preston, 3072
+-10 December 2026
+-Local Area Coordinator (LAC) partner, South Morang, 3752
+-10 December 2026
+-Early Childhood partner, South Morang, 3752
+-10 December 2026
+-Local Area Coordinator (LAC) partner, Broadmeadows, 3047
+-10 December 2026
+```

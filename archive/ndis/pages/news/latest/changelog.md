@@ -2804,3 +2804,65 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-11T08:08:12Z — changed
+
+- Previous SHA-256: `2d4993474869ff69e500075465756ba5f031df0bfe045be410d13e71293e6175`
+- New SHA-256: `b9a8c8e608c7fba2dd758de9861eb32547e66e56f14e88ae454ec5e20b706a6c`
+- Visible text lines added: 10
+- Visible text lines removed: 9
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -48,9 +48,9 @@
+ Provider news
+ (4)
+ Media release
+-(69)
++(70)
+ Media release from the Minister
+-(97)
++(98)
+ News - housing
+ (2)
+ Media statements
+@@ -78,7 +78,7 @@
+ (29)
+ News date
+ December 2026
+-(4)
++(5)
+ November 2026
+ (14)
+ October 2026
+@@ -366,6 +366,13 @@
+ Category
+ Media release
+ Media release from the Minister
++NDIS price cap and plan pause
++The Australian Government is taking further action to secure the future of the National Disability Insurance Scheme (NDIS) by ensuring Budget projections remain on-track.
++Date
++11 December 2026
++Category
++Media release
++Media release from the Minister
+ Pricing changes to improve quality and accountability in the NDIS
+ The Australian Government is making important changes to NDIS pricing to encourage more providers to register to ensure stronger accountability and high-quality supports for NDIS participants.
+ Date
+@@ -395,12 +402,6 @@
+ There are three upcoming multi-system updates. Planned outages allow us to update and improve our systems.
+ Date
+ 27 November 2026
+-Category
+-News
+-Stronger NDIS claim checks stop millions in suspicious claims
+-The NDIA is strengthening its checks on claims to protect participants’ NDIS funding from fraud, misuse and incorrect payments.
+-Date
+-25 November 2026
+ Pagination
+ 1
+ 2
+```
