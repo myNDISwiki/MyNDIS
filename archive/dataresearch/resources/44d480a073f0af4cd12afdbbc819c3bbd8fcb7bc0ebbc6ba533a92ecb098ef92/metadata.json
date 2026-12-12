@@ -1,5 +1,5 @@
 {
-  "bytes": 29594,
+  "bytes": 29593,
   "content_type": "application/pdf",
   "directory": "resources/44d480a073f0af4cd12afdbbc819c3bbd8fcb7bc0ebbc6ba533a92ecb098ef92",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4025",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-11T09:15:09Z",
+  "last_changed": "2026-12-12T09:33:39Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Naturalistic developmental behavioural interventions.pdf\""
   },
-  "sha256": "bf8bad5cb57a5bd2e5212d8b00804b63d76cd48b64db98ab9f6ebaf4d0d392c2",
+  "sha256": "3ed78bc0a23759a5a24f8a9dea3ce599ec6715127f26b5616bad9d29451caeee",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4025"
 }

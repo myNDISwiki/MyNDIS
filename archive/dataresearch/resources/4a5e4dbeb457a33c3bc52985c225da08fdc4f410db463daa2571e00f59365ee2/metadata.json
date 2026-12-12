@@ -1,5 +1,5 @@
 {
-  "bytes": 38947,
+  "bytes": 38946,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/4a5e4dbeb457a33c3bc52985c225da08fdc4f410db463daa2571e00f59365ee2",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/datasets/provider-datasets",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-11T09:15:09Z",
+  "last_changed": "2026-12-12T09:33:39Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fdatasets%2Fprovider-datasets",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -121,7 +121,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 02:59:31 GMT"
   },
-  "sha256": "378069fd8945d45e65b48cc9b71d9fe623d7530cf0bae3fce7dccead0a1d2240",
+  "sha256": "228eddb374a493bf57f6bbb742cc9d5a8494dfcdacd69d957197595b00956ae1",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/datasets/provider-datasets"
 }

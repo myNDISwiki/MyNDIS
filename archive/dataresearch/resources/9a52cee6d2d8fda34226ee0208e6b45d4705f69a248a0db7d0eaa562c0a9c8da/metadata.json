@@ -1,5 +1,5 @@
 {
-  "bytes": 98932,
+  "bytes": 98930,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/9a52cee6d2d8fda34226ee0208e6b45d4705f69a248a0db7d0eaa562c0a9c8da",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses/market-monitoring/market-monitoring-wa",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-11T09:15:09Z",
+  "last_changed": "2026-12-12T09:33:39Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses%2Fmarket-monitoring%2Fmarket-monitoring-wa",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -277,7 +277,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 12:08:25 GMT"
   },
-  "sha256": "c051d04fa6ce4433260d5b97b26f7bdef0ee07d45d088a0e71b1a68c716907d8",
+  "sha256": "7e4eed4aaa85303973419d1b31c3899a5bf57af66728d8f5ecd0c175afba2677",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/market-monitoring/market-monitoring-wa"
 }
