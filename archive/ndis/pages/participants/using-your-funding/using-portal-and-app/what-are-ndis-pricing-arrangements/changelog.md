@@ -896,3 +896,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  NDIS pricing schedule
  (PDF 1MB) – effective 1 December 2026
 ```
+
+## 2026-12-12T08:16:08Z — changed
+
+- Previous SHA-256: `f74f89635a680dd3adb5e3ed747457b7bfdd3a9dd4d4b256d963a5080ac7cccc`
+- New SHA-256: `369da458d5f5827a69fb7cbc4267969713ef56415974637d4552a86c7317120f`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

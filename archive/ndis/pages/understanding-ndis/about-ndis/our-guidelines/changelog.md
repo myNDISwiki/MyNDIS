@@ -1069,3 +1069,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  (DOCX 144KB)
  Reviewing a decision
 ```
+
+## 2026-12-12T08:16:08Z — changed
+
+- Previous SHA-256: `e692a8a9b79a7a977a5554a3796382a63c133bd14311132d1a17a6e21f532d2e`
+- New SHA-256: `d88c7ae9cd7f8e64c97813c4110abf1d7a92aa5952a8a4aec448acbc98654c91`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.
