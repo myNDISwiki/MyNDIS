@@ -1396,3 +1396,12 @@ Page bytes changed, but no visible-text change was detected.
  We are updating information on this website to reflect
  new NDIS legislation
 ```
+
+## 2026-12-12T08:27:37Z — changed
+
+- Previous SHA-256: `5a3000e5191a545ca4711475663720c8e73d8595f649e17d9fb463e9c0c475d0`
+- New SHA-256: `d961085b9d18bea9a5b033429a244ed21427a30d68d474e07c436a57037d3166`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+Page bytes changed, but no visible-text change was detected.
