@@ -1,5 +1,5 @@
 {
-  "bytes": 9636,
+  "bytes": 9637,
   "content_type": "application/pdf",
   "directory": "resources/4653a08d599eba103f36ee46d399612579d61d76227d4d40e17d8f8b793bf973",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/3962",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-12T09:33:39Z",
+  "last_changed": "2026-12-13T07:36:50Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Outcomes and goals.pdf\""
   },
-  "sha256": "5b596b0c3a24bb38028acbd5f39c1d434eb49abf10c961f42d80cac9290002ad",
+  "sha256": "679f8d67cbeba53052583da13912e19b2d51e44131fc6a28fbd5be236c3d19eb",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/3962"
 }

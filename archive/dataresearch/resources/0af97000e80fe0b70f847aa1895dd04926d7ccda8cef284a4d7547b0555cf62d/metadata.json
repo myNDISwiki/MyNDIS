@@ -1,5 +1,5 @@
 {
-  "bytes": 5702,
+  "bytes": 5701,
   "content_type": "application/pdf",
   "directory": "resources/0af97000e80fe0b70f847aa1895dd04926d7ccda8cef284a4d7547b0555cf62d",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/3242",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-12T09:33:39Z",
+  "last_changed": "2026-12-13T07:36:50Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Insights forums.pdf\""
   },
-  "sha256": "2bda66362bc1bb0bc254ffbc332e26246c647863387f29548435364cb6325b7f",
+  "sha256": "2f5741fc7b46071e2b315b5aadb0457e1034b2d862789c1e6aacae7efc0011fd",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/3242"
 }

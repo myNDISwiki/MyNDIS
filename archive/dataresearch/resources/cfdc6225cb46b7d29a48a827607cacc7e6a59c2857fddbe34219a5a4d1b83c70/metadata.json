@@ -1,5 +1,5 @@
 {
-  "bytes": 65467,
+  "bytes": 65468,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/cfdc6225cb46b7d29a48a827607cacc7e6a59c2857fddbe34219a5a4d1b83c70",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses/outcomes-and-goals/previous-participant-outcomes-reports/participant-family-and-carer-outcomes-wa",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-12T09:33:39Z",
+  "last_changed": "2026-12-13T07:36:50Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses%2Foutcomes-and-goals%2Fprevious-participant-outcomes-reports%2Fparticipant-family-and-carer-outcomes-wa",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -185,7 +185,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 06:03:57 GMT"
   },
-  "sha256": "3331a58e5f35552830fe1d38bc64ecd8413606da6cdf325b477eecb46914b3c7",
+  "sha256": "fe78d61f755b38990ec01354decbd213998e43db8cf1d7cd0be388dec71e5aa9",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/outcomes-and-goals/previous-participant-outcomes-reports/participant-family-and-carer-outcomes-wa"
 }

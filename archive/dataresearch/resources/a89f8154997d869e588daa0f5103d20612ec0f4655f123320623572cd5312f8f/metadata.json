@@ -1,5 +1,5 @@
 {
-  "bytes": 8211,
+  "bytes": 8210,
   "content_type": "application/pdf",
   "directory": "resources/a89f8154997d869e588daa0f5103d20612ec0f4655f123320623572cd5312f8f",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/3920",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-12T09:33:39Z",
+  "last_changed": "2026-12-13T07:36:50Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Employment outcomes  participants their families and carers.pdf\""
   },
-  "sha256": "f34bbea60869c7852dd91fccc55af96489a82167bb70b75572bb8f4194e32a3e",
+  "sha256": "75233cc44805d46a1622393314cd9761ef7e313e56d4f30832e175df7eed3d39",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/3920"
 }
