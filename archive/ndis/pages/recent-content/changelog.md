@@ -2830,3 +2830,44 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-14T06:31:41Z — changed
+
+- Previous SHA-256: `9e4ec2697546f04a397d75321a2565ffcb89eee36ce1d9625aeb2a2d632e3ad3`
+- New SHA-256: `bcc5395a9458eca6b4d6eb96828d0f459a5a11e984fece12a425f8853bb6fa96`
+- Visible text lines added: 8
+- Visible text lines removed: 8
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -5,6 +5,14 @@
+ Save page as PDF
+ Page title
+ Updated
++Annual Financial Sustainability Reports
++14 December 2026
++Disaster and emergency information
++14 December 2026
++Changes to NDIS pricing
++11 December 2026
++CALD Expert Advisory Group
++11 December 2026
+ What are the NDIS pricing arrangements
+ 11 December 2026
+ Pricing arrangements
+@@ -17,11 +25,3 @@
+ 11 December 2026
+ Privacy
+ 10 December 2026
+-Early Childhood partner, Niddrie, 3042
+-10 December 2026
+-Local Area Coordinator (LAC) partner, Niddrie, 3042
+-10 December 2026
+-Local Area Coordinator (LAC) partner, Greensborough, 3088
+-10 December 2026
+-Early Childhood partner, Greensborough, 3088
+-10 December 2026
+```

@@ -754,3 +754,44 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-14T06:31:41Z — changed
+
+- Previous SHA-256: `12f2d112ccf9e8ed300d140011f4711aa8fb1d5d573569585be903ad1436398e`
+- New SHA-256: `e54dab45882de42fc5783d0f7963f607584ae449ba7a21fa736def06bdf88b11`
+- Visible text lines added: 12
+- Visible text lines removed: 7
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -7,14 +7,19 @@
+ The release of the Annual Financial Sustainability Report (AFSR) is part of the Agency’s ongoing commitment to NDIS participants, the disability sector and other stakeholders for greater transparency.
+ The AFSR provides an assessment of the financial sustainability of the NDIS and is required under the NDIS Act (Section 180B).
+ It is produced using data at 30 June each year and a summary of each year’s AFSR is included in the NDIA Annual Report.
+-Annual Financial Sustainability Report 2024-25 (PDF 7MB)
+-Annual Financial Sustainability Report 2024-25 - accessible (DOCX 12MB)
+-Annual Financial Sustainability Report 2024-25, Independent actuary peer review report (PDF 1MB)
+-Annual Financial Sustainability Report 2024-25, Independent actuary peer review report (DOCX 1MB)
+-Insurance Principles and Financial Sustainability Manual (PDF 820KB)
++Annual Financial Sustainability Report 2025-26
++(PDF 7MB)
++Annual Financial Sustainability Report 2025-26 - accessible
++(DOCX 12MB)
++Annual Financial Sustainability Report 2025-26, Independent actuary peer review report
++(PDF 1MB)
++Annual Financial Sustainability Report 2025-26, Independent actuary peer review report
++(DOCX 1MB)
+ Easy Read
+-Easy Read – Annual Financial Sustainability Report 2024-25 (PDF 9MB)
+-Easy Read – Annual Financial Sustainability Report 2024-25 (DOCX 2MB)
++Easy Read – Annual Financial Sustainability Report 2025-26
++(PDF 9MB)
++Easy Read – Annual Financial Sustainability Report 2025-26
++(DOCX 2MB)
+ If you are using assistive technology to access the PDF version of the report, we recommend using Adobe Acrobat to read the document rather than your web browser’s built-in PDF viewer.
+ Read previous
+ Annual Financial Sustainability Reports
+```

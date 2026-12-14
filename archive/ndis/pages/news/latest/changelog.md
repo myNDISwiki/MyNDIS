@@ -2875,3 +2875,61 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-14T06:31:41Z — changed
+
+- Previous SHA-256: `a344de2157809e9ed39c6801a6e7af165eba5ec2c7ee641224d8e2b723e760bd`
+- New SHA-256: `8a4b4e58dd05b6320c05cc19e5f8995edecf16ba6630617d44f2a5895b3fd909`
+- Visible text lines added: 8
+- Visible text lines removed: 8
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -56,7 +56,7 @@
+ Media statements
+ (5)
+ News
+-(348)
++(349)
+ Notification
+ (47)
+ News State or Territory
+@@ -78,7 +78,7 @@
+ (29)
+ News date
+ December 2026
+-(5)
++(6)
+ November 2026
+ (14)
+ October 2026
+@@ -364,6 +364,12 @@
+ Search
+ Search
+ Category
++News
++Changes to NDIS pricing
++The Australian Government has announced that it will pause increases to NDIS price caps and indexation of participant plans for one year.
++Date
++11 December 2026
++Category
+ Media release
+ Media release from the Minister
+ NDIS price cap and plan pause
+@@ -396,12 +402,6 @@
+ The updated pricing schedule includes price changes as part of the Fair Work Commission’s Gender-Based Undervaluation Priority Awards Review.
+ Date
+ 1 December 2026
+-Category
+-News
+-Planned system updates 28 November – 3 December 2026
+-There are three upcoming multi-system updates. Planned outages allow us to update and improve our systems.
+-Date
+-27 November 2026
+ Pagination
+ 1
+ 2
+```
