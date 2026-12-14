@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4030",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-13T07:36:50Z",
+  "last_changed": "2026-12-14T07:50:56Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Environmental scan of specialist disability accommodation.pdf\""
   },
-  "sha256": "f0cc041a2e41935b3558e565f5245a7137e5366760bda1bd03294673ddf45e04",
+  "sha256": "b253428ecea4250592d1545a5980d7a075703c22cb5f932f780546dae2f00fce",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4030"
 }

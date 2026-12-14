@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation/improving-outcomes-participants/self-management-research",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-13T07:36:50Z",
+  "last_changed": "2026-12-14T07:50:56Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation%2Fimproving-outcomes-participants%2Fself-management-research",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -153,7 +153,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 08:52:59 GMT"
   },
-  "sha256": "1ca2d9334f49221999e55bc2bcfe7c7ddfec0064156805745fd8fa550ddcf23f",
+  "sha256": "49de3ff5d8c4724ff50ba1ef046c36cf8a548ae956abe52e4236ea095fc88d72",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/research-and-evaluation/improving-outcomes-participants/self-management-research"
 }

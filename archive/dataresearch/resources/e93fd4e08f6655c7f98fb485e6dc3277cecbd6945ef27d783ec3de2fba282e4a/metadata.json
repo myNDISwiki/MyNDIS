@@ -1,5 +1,5 @@
 {
-  "bytes": 80966,
+  "bytes": 80967,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/e93fd4e08f6655c7f98fb485e6dc3277cecbd6945ef27d783ec3de2fba282e4a",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses/market-monitoring/market-monitoring-tas-act-and-other-territories",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-13T07:36:50Z",
+  "last_changed": "2026-12-14T07:50:56Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses%2Fmarket-monitoring%2Fmarket-monitoring-tas-act-and-other-territories",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -220,7 +220,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 10:21:15 GMT"
   },
-  "sha256": "5aeb4179bc02d8526955e588721d7373714a01ed05cace8f1919e09ac22fd0a4",
+  "sha256": "ba09478ac4a85831b7a192a0c2a70b3d8532a5a693b28cb3a1598be21cfa9e41",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/market-monitoring/market-monitoring-tas-act-and-other-territories"
 }

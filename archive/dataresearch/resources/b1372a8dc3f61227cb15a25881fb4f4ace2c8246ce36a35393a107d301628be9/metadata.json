@@ -1,5 +1,5 @@
 {
-  "bytes": 57779,
+  "bytes": 57778,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/b1372a8dc3f61227cb15a25881fb4f4ace2c8246ce36a35393a107d301628be9",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation/home-and-living-supports/environmental-scan-specialist-disability-accommodation",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-13T07:36:50Z",
+  "last_changed": "2026-12-14T07:50:56Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation%2Fhome-and-living-supports%2Fenvironmental-scan-specialist-disability-accommodation",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -147,7 +147,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 03:55:57 GMT"
   },
-  "sha256": "dd36781e2fc804cb65287e0385026fd753b93e00a0c4bb3ec1c0e1a1b1836164",
+  "sha256": "03e594873b62fe198e196a34c9b5d303fcbb7414111df27c28da1125e3878b2d",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/research-and-evaluation/home-and-living-supports/environmental-scan-specialist-disability-accommodation"
 }
