@@ -1856,3 +1856,24 @@ Page bytes changed, but no visible-text change was detected.
  Participant experiences
  Proud gay man and NDIS participant Andy is breaking down barriers around access and inclusion in the queer community and is enjoying a life he chooses to live.
 ```
+
+## 2026-12-14T06:46:33Z — changed
+
+- Previous SHA-256: `126f9fb563dc13396bea4379679807754925734004f6ee0878674327c37d668c`
+- New SHA-256: `85578c39a95c633d7f6e8674afd4b0fe2d73843a1a7e80498d75f49c0ab37efe`
+- Visible text lines added: 1
+- Visible text lines removed: 1
+
+```diff
+--- before
++++ after
+@@ -2,7 +2,7 @@
+ Skip to main content
+ Skip to main navigation
+ Welcome to the new NDIS website
+-11/12/2026, 04:54
++14/12/2026, 03:59
+ Notice
+ We are updating information on this website to reflect
+ new NDIS legislation
+```
