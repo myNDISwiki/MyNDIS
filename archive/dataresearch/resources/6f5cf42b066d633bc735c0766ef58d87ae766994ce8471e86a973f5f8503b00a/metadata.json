@@ -1,0 +1,20 @@
+{
+  "bytes": 285955,
+  "content_type": "text/javascript; charset=utf-8",
+  "directory": "resources/6f5cf42b066d633bc735c0766ef58d87ae766994ce8471e86a973f5f8503b00a",
+  "embeds": [],
+  "files": [
+    "content.bin"
+  ],
+  "final_url": "https://dataresearch.ndis.gov.au/ruxitagentjs_ICA7NQVfqrux_10351261123132658.js",
+  "first_seen": "2026-12-15T13:58:09Z",
+  "kind": "file",
+  "last_changed": "2026-12-15T13:58:09Z",
+  "links": [],
+  "response_headers": {
+    "Last-Modified": "Wed, 03 Mar 2010 07:01:40 GMT"
+  },
+  "sha256": "022c8a9ec0e2769e0ea3a5dd4beb1c2542a311a3ff6a6b95fd9358d80ec6ca84",
+  "status": "active",
+  "url": "https://dataresearch.ndis.gov.au/ruxitagentjs_ICA7NQVfqrux_10351261123132658.js"
+}

@@ -1,5 +1,5 @@
 {
-  "bytes": 33400,
+  "bytes": 33399,
   "content_type": "application/pdf",
   "directory": "resources/57e344bcf8f23deafdfd646e3c0942b86a2a033831320f0a2763af815e4b7926",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4022",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-14T07:50:56Z",
+  "last_changed": "2026-12-15T13:58:09Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Behavioural interventions.pdf\""
   },
-  "sha256": "b40ccb13f77775c78d42524bd91b8a9d3c9bedc4d80cc325f8bb600bc69b5ea4",
+  "sha256": "38ba6c1745e311790047284c852c8f1543bff9130b04a78343424c5db7616085",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4022"
 }

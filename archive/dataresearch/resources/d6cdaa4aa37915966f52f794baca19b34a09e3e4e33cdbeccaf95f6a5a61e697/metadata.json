@@ -1,5 +1,5 @@
 {
-  "bytes": 12556,
+  "bytes": 12557,
   "content_type": "application/pdf",
   "directory": "resources/d6cdaa4aa37915966f52f794baca19b34a09e3e4e33cdbeccaf95f6a5a61e697",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4005",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-14T07:50:56Z",
+  "last_changed": "2026-12-15T13:58:09Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Visual impairment.pdf\""
   },
-  "sha256": "4a8ee8b7d9a69d25a71b7fa768ea6a54f09346ec0ee1c45d681e6b80cf49902a",
+  "sha256": "ab3b35777e5fc6549588cfb2624d649718a4e32af5ae666d87c5009ee73cb0ed",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4005"
 }
