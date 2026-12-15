@@ -2871,3 +2871,41 @@ The page bytes changed, but no visible main-content wording change was detected.
 -Early Childhood partner, Greensborough, 3088
 -10 December 2026
 ```
+
+## 2026-12-15T12:42:17Z — changed
+
+- Previous SHA-256: `bcc5395a9458eca6b4d6eb96828d0f459a5a11e984fece12a425f8853bb6fa96`
+- New SHA-256: `10f5cfc52cc10be3928d1f498ef915ebbfc343617daaee58bccd720760561582`
+- Visible text lines added: 6
+- Visible text lines removed: 6
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -5,9 +5,13 @@
+ Save page as PDF
+ Page title
+ Updated
++Find specialist disability accommodation (SDA)
++15 December 2026
++Quarterly Reports
++15 December 2026
++Disaster and emergency information
++15 December 2026
+ Annual Financial Sustainability Reports
+-14 December 2026
+-Disaster and emergency information
+ 14 December 2026
+ Changes to NDIS pricing
+ 11 December 2026
+@@ -21,7 +25,3 @@
+ 11 December 2026
+ Our guidelines
+ 11 December 2026
+-NDIS price cap and plan pause
+-11 December 2026
+-Privacy
+-10 December 2026
+```

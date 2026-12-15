@@ -795,3 +795,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  Read previous
  Annual Financial Sustainability Reports
 ```
+
+## 2026-12-15T12:42:17Z — changed
+
+- Previous SHA-256: `e54dab45882de42fc5783d0f7963f607584ae449ba7a21fa736def06bdf88b11`
+- New SHA-256: `c81a1f45971efeee7aeefd8437731fa332e31bec8e5637f4971aae5f97305e96`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

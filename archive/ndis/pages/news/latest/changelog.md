@@ -2933,3 +2933,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  1
  2
 ```
+
+## 2026-12-15T12:42:17Z — changed
+
+- Previous SHA-256: `8a4b4e58dd05b6320c05cc19e5f8995edecf16ba6630617d44f2a5895b3fd909`
+- New SHA-256: `90cf67fe4c1ee63d1f68ae69f3c757e347ecb30ac6cb24fd78202325057039e7`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

@@ -813,3 +813,28 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-15T12:42:17Z — changed
+
+- Previous SHA-256: `4fcfb546498ac3d711f00c446eac64c05212714b4fd41e71785bf6a284ec38e7`
+- New SHA-256: `1c204b7078b486f15bb2b678093fe0fab46951a610aec7370a8c2a1a2d14c451`
+- Visible text lines added: 4
+- Visible text lines removed: 0
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -26,6 +26,10 @@
+ Quarterly report to disability ministers Q1 2026-27 Easy Read
+ (DOCX 74KB)
+ Supplement to Quarterly Report Appendices 2026-27
++The NDIS in focus
++Data in focus for December 2026:
++Summary of Statistics
++(PDF 485KB)
+ Main navigation sidebar
+ Publications
+ Annual Report
+```
