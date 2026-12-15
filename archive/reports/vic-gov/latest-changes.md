@@ -1,15 +1,13 @@
-# Victorian Government latest changes
-
-Checked: 2026-12-14T15:49:47Z
+# vic-gov latest archive changes
 
 ## MODIFIED
 
-- https://www.vic.gov.au/best-start-best-life-transforming-early-childhood-education-together/why-play-based-learning
-- https://www.vic.gov.au/early-childhood-education-information-professionals
-- https://www.vic.gov.au/early-childhood-educator
-- https://www.vic.gov.au/early-childhood-school-additional-needs
-- https://www.vic.gov.au/early-childhood-school-closures
-- https://www.vic.gov.au/early-childhood-update-28-october-2026/updated-kindergarten-funding-guide
-- https://www.vic.gov.au/early-childhood-update-december-2024/school-saving-bonus-now-available-children-transitioning-school
-- https://www.vic.gov.au/early-childhood-update-december-2025/free-public-transport
+- `archive/gov/vic-gov/pages/best-start-best-life-transforming-early-childhood-education-together/why-play-based-learning/current.html`
+- `archive/gov/vic-gov/pages/early-childhood-education-information-professionals/current.html`
+- `archive/gov/vic-gov/pages/early-childhood-educator/current.html`
+- `archive/gov/vic-gov/pages/early-childhood-school-additional-needs/current.html`
+- `archive/gov/vic-gov/pages/early-childhood-school-closures/current.html`
+- `archive/gov/vic-gov/pages/early-childhood-update-28-october-2026/updated-kindergarten-funding-guide/current.html`
+- `archive/gov/vic-gov/pages/early-childhood-update-december-2024/school-saving-bonus-now-available-children-transitioning-school/current.html`
+- `archive/gov/vic-gov/pages/early-childhood-update-december-2025/free-public-transport/current.html`
 
