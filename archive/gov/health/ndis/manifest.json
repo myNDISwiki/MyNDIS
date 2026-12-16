@@ -7,7 +7,7 @@
     "https://consultations.health.gov.au/disability-and-carers-group/nfp-ndis-supports/",
     "https://www.health.gov.au/resources/publications/thriving-kids-advisory-group-final-report"
   ],
-  "checked_at": "2026-12-13T06:51:04Z",
+  "checked_at": "2026-12-16T08:01:48Z",
   "status": "partial",
   "fetch_failures": [
     "https://www.health.gov.au/our-work/ndis-legislation-changes: curl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422",
@@ -16,15 +16,13 @@
     "https://www.health.gov.au/committees-and-groups/technical-advisory-group-for-ndis-functional-capacity: curl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422",
     "https://www.health.gov.au/resources/publications/ndis-amendment-securing-the-ndis-for-future-generations-bill-2026-fact-sheet?language=en: curl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422",
     "https://www.health.gov.au/resources/collections/consultation-on-ndis-supports-rules-2025: curl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422",
-    "https://www.health.gov.au/our-work/ndis-legislation-changes/amendments: curl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422",
-    "https://www.health.gov.au/our-work/ndis-legislation-changes/rules/framework?language=en: curl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422",
     "https://www.health.gov.au/resources/publications/ndis-new-framework-planning-what-we-heard-summary-report?language=en: curl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422",
     "https://www.health.gov.au/our-work/ndis-legislation-changes/rules/framework: curl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422",
     "https://www.health.gov.au/resources/publications/ndis-rules-public-consultation-new-framework-planning-how-feedback-was-actioned?language=en: curl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422"
   ],
   "items": {
     "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/consultation-paper---ndis-supports_final.docx": {
-      "sha256": "44fe9421070279d40872ad33d20fa682601927fafd7685623620bcc0c80676a1",
+      "sha256": "c9fd9342f4f5a9ac080f8bfdf54517feec3ac988aa195b68e7d2d06374a8a308",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/consultation-paper---ndis-supports_final.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/consultation-paper---ndis-supports_final.docx",
@@ -32,15 +30,31 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/consultation-paper---ndis-supports_final.pdf": {
-      "sha256": "f5b2d0d5087c21a450077a89a94e2ac1656c50facb7dbe580e27799d11e8a248",
+      "sha256": "1bb235a31dde21f412836d43895e90b4b554e8b3b42e9bd2ec8a4927ac0f9a62",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/consultation-paper---ndis-supports_final.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/consultation-paper---ndis-supports_final.pdf",
       "retrieval_method": "jina-reader-fallback",
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
+    "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-access---what-we-heard---summary-report.pdf": {
+      "sha256": "34c9a9afbefcedba526cb6c8bfef6da020cf5ff3cbedb84c7ae76858ac934eb8",
+      "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-access---what-we-heard---summary-report.pdf/current.md",
+      "content_type": "text/markdown; charset=utf-8",
+      "canonical_url": "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-access---what-we-heard---summary-report.pdf",
+      "retrieval_method": "jina-reader-fallback",
+      "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
+    },
+    "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-access---what-we-heard-report-1.pdf": {
+      "sha256": "05e08b6a46edbb0d2ec9bd4b8fb9bf4fbc9e1cd13c4e96c3ea61cc0cb7c230bb",
+      "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-access---what-we-heard-report-1.pdf/current.md",
+      "content_type": "text/markdown; charset=utf-8",
+      "canonical_url": "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-access---what-we-heard-report-1.pdf",
+      "retrieval_method": "jina-reader-fallback",
+      "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
+    },
     "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---ndis-supports---fact-sheet_final-1.docx": {
-      "sha256": "551cd4f4fd95c2f786f62a2401943f4c15955cacbb85c89bac660659d36ed05c",
+      "sha256": "549d9f88856e755a5942df32cb5354233b68d81bbd38cfe6034ba47b2bfb25e8",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-new-framework-planning---ndis-supports---fact-sheet_final-1.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---ndis-supports---fact-sheet_final-1.docx",
@@ -48,7 +62,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---ndis-supports---fact-sheet_final-2.pdf": {
-      "sha256": "968e74ea78d9d0716f40a875603d25a64e9ba9675b73728c3c048e35c0800f3c",
+      "sha256": "03889511456c594e563046edd5859e79a01ab9ea4810c95b553f275443cc1241",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-new-framework-planning---ndis-supports---fact-sheet_final-2.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---ndis-supports---fact-sheet_final-2.pdf",
@@ -56,7 +70,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---plan-variations-and-reassessments---fact-sheet_final-1.docx": {
-      "sha256": "f5fcd3729ccdeeb05c53c6431b816efe9cc532d6ce8d521f37f8c53ee58d6b5a",
+      "sha256": "8b59c910f87b7bc8b80a52a75ed95667f6c2df24c166640fe96d3913efe73f4b",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-new-framework-planning---plan-variations-and-reassessments---fact-sheet_final-1.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---plan-variations-and-reassessments---fact-sheet_final-1.docx",
@@ -64,7 +78,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---plan-variations-and-reassessments---fact-sheet_final-1.pdf": {
-      "sha256": "03a2913c32197a9d7d77ce4d95119ed4dcb0cb721e29c2c09d917ca8ce542a3f",
+      "sha256": "9b108eaa62817ef10f49ef926e00eddebb270c2cafd6270ed1c19b0cc8acc6cd",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-new-framework-planning---plan-variations-and-reassessments---fact-sheet_final-1.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---plan-variations-and-reassessments---fact-sheet_final-1.pdf",
@@ -72,7 +86,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---support-needs-assessment---fact-sheet_updated-20261006-1.docx": {
-      "sha256": "2b869bf7d983dfd928a3969b9fcc38ec05afaffb42787f0050b490ed76da901e",
+      "sha256": "ad571efc2b6a3477d4847f747ad58ab2cae294959925f849ef5141d25de36743",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-new-framework-planning---support-needs-assessment---fact-sheet_updated-20261006-1.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---support-needs-assessment---fact-sheet_updated-20261006-1.docx",
@@ -80,7 +94,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---support-needs-assessment---fact-sheet_updated-20261006-2.pdf": {
-      "sha256": "b3c28a419c33796efd27c6d004c6698f73d58aad9caa67042b3c88c1e3c51a9e",
+      "sha256": "2d3a9c2b3266e665fa4ae94c222a82c8a1d28e7c61d6d7f689c257d5897ac426",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-new-framework-planning---support-needs-assessment---fact-sheet_updated-20261006-2.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---support-needs-assessment---fact-sheet_updated-20261006-2.pdf",
@@ -88,7 +102,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---working-out-a-budget---fact-sheet_final-1.docx": {
-      "sha256": "eaf5aac1044da10a445a4d3120b7c885eea45af34b993e2db38a7c8c8e17dcf6",
+      "sha256": "820ded39907bab479461658b4e2e0805a4df8c152823136c7f5ac407270ff878",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-new-framework-planning---working-out-a-budget---fact-sheet_final-1.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---working-out-a-budget---fact-sheet_final-1.docx",
@@ -96,7 +110,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---working-out-a-budget---fact-sheet_final-1.pdf": {
-      "sha256": "254df52565cd785108bb0cfeb75d519f6eea337049cee4f76ebde3d8825b6ad4",
+      "sha256": "c78e44ad8fca9dc837b19a4c8fcb63bb6cac7d0c99fc2290aa0c35391345fb81",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-new-framework-planning---working-out-a-budget---fact-sheet_final-1.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---working-out-a-budget---fact-sheet_final-1.pdf",
@@ -104,7 +118,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes---easy-read---word-version.docx": {
-      "sha256": "a0f736f4472f9dee65093b9c4aa8fd105dd76732f88271019e7dc820add13893",
+      "sha256": "ca76b2e53660d667fa8c3b57d6bb64aeea9dd0597a1de5ec41615c1b5daa4b1d",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes---easy-read---word-version.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes---easy-read---word-version.docx",
@@ -112,7 +126,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes---pdf-2.pdf": {
-      "sha256": "d83c60a24053cdb48748c16233f17a6b4ba9efdfaea99c70320eda7f07fd2891",
+      "sha256": "e8dff3977556aa6b457a01a61b54c2b853612c8bb0361ac6ec4c5d55a9731a33",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes---pdf-2.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes---pdf-2.pdf",
@@ -120,7 +134,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes---word-1.docx": {
-      "sha256": "bd4b46d7237a906f1b59ebdcd6559f9b245ace8fc419f9b919433cca4f520a99",
+      "sha256": "91c716739ea4e491661af1b4327f495cebbc7105fabd281229cf24e978aedff8",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes---word-1.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes---word-1.docx",
@@ -128,7 +142,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes-easy-read---pdf.pdf": {
-      "sha256": "041e55d5df598458f3c69c63731624ae0d6a52fa9f1deed27e689c8bb8844435",
+      "sha256": "11c814bc3bc85a9725230558df132dcfc620567cece5511d2a07c760a77407b0",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes-easy-read---pdf.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes-easy-read---pdf.pdf",
@@ -136,7 +150,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-summary---consultation-on-ndis-access-changes-1.pdf": {
-      "sha256": "7ee543e8e2f73027049fb91bb487c2d814dab62ddef1eb6a3c8a2f8132ffbe55",
+      "sha256": "d9e3c3ae24bd2c31f755e2d79a50d6c34c1866c8d578ad766c0929b29abcbd00",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/public-consultation-summary---consultation-on-ndis-access-changes-1.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-summary---consultation-on-ndis-access-changes-1.pdf",
@@ -144,7 +158,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/summary-paper---ndis-supports---easy-read---words-only_final.docx": {
-      "sha256": "0c7621bd6c25f6fd2e36607d921a5476cb4e6f1200013570407602f737c7c9da",
+      "sha256": "ca942f4c2bf587d5fe58ef32e16bf670f739cd1d09827ddf61191f24744337e2",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/summary-paper---ndis-supports---easy-read---words-only_final.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/summary-paper---ndis-supports---easy-read---words-only_final.docx",
@@ -152,7 +166,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/summary-paper---ndis-supports---easy-read_final.pdf": {
-      "sha256": "032981ad66cbf7206a14b75d9fd3e9dc5d6bd2dcf1abb82f3e2e522f641da619",
+      "sha256": "e18aee24685f5f0b50e5fb81f1530371f5ddc99872c75cc43c11e84d8d5bfee5",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/summary-paper---ndis-supports---easy-read_final.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/summary-paper---ndis-supports---easy-read_final.pdf",
@@ -160,7 +174,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/summary-paper---ndis-supports_final.docx": {
-      "sha256": "fc12361ef89d18543b9df9e8602ebc8fc189d5af623e61ff04aca2f8037587a7",
+      "sha256": "6cc81f8582766aedbc2a1ba6e8334dbe7b89156abb427a5ef4357225b244a660",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/summary-paper---ndis-supports_final.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/summary-paper---ndis-supports_final.docx",
@@ -168,15 +182,31 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/summary-paper---ndis-supports_final.pdf": {
-      "sha256": "deccee50093bfc80bab8cabf04b607885e6b5027a7a14b88fa17f35a2461ad72",
+      "sha256": "c36309b9554c11bb076ea076d153ae7d30b63a61ce51aadb24f524668c4e643f",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/summary-paper---ndis-supports_final.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/summary-paper---ndis-supports_final.pdf",
       "retrieval_method": "jina-reader-fallback",
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
+    "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/what-we-heard-summary---ndis-access---easy-read---word-version.docx": {
+      "sha256": "47c768cd675b812544d25a04a4bf9525cffd9c98bdf9c08c260cf19b6aafccf5",
+      "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/what-we-heard-summary---ndis-access---easy-read---word-version.docx/current.md",
+      "content_type": "text/markdown; charset=utf-8",
+      "canonical_url": "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/what-we-heard-summary---ndis-access---easy-read---word-version.docx",
+      "retrieval_method": "jina-reader-fallback",
+      "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
+    },
+    "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/what-we-heard-summary---ndis-access---easy-read.pdf": {
+      "sha256": "eb09117e054e38d92a37baa71747fb1fbbfb727c65e0589b72c48a9e7f14ead0",
+      "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/what-we-heard-summary---ndis-access---easy-read.pdf/current.md",
+      "content_type": "text/markdown; charset=utf-8",
+      "canonical_url": "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/what-we-heard-summary---ndis-access---easy-read.pdf",
+      "retrieval_method": "jina-reader-fallback",
+      "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
+    },
     "http://consultations.health.gov.au/ndis/user_uploads/discussion-paper-on-new-framework-planning--easy-read---pdf-.pdf": {
-      "sha256": "86a07317f3bc0de4cc47d1599fcb3b7b9e4bb99dc6f4f07c91629df67bbf377f",
+      "sha256": "ff2b43991a7d42cfcd00a158d2980b71e76be982fdf04534fd4c94da8a1a5bce",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/discussion-paper-on-new-framework-planning--easy-read---pdf-.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/discussion-paper-on-new-framework-planning--easy-read---pdf-.pdf",
@@ -184,7 +214,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/discussion-paper-on-new-framework-planning--text-only-easy-read---word-.docx": {
-      "sha256": "78e8ed24bada619a0fef044b2782dcc4048f3d218070aa78b6c90be03adab741",
+      "sha256": "3eaa953b70782573e5b5e7a87c3ad492e58714a2893f060597f87e27d96995b2",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/discussion-paper-on-new-framework-planning--text-only-easy-read---word-.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/discussion-paper-on-new-framework-planning--text-only-easy-read---word-.docx",
@@ -192,7 +222,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/explanatory-document---new-framework-plan-spending-rules-1.docx": {
-      "sha256": "6fecd5430e11d4d72fe246f218d137c2fad5fa7f2f64522644005554d842b589",
+      "sha256": "001db2adb79f215091c589217b3bbfe0836be557d4bba50b88ae302d5634a32c",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/explanatory-document---new-framework-plan-spending-rules-1.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/explanatory-document---new-framework-plan-spending-rules-1.docx",
@@ -200,7 +230,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/explanatory-document---new-framework-plan-spending-rules-1.pdf": {
-      "sha256": "4360276e9df5588777d62bf1df13b5d15562db9e0722837b8913e1aa92977848",
+      "sha256": "51dd368e0796d702fb080705290b9b829b8ae4dd86816a8c4e0fd1bd9aef2143",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/explanatory-document---new-framework-plan-spending-rules-1.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/explanatory-document---new-framework-plan-spending-rules-1.pdf",
@@ -208,7 +238,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/explanatory-document---notice-of-impairments.docx": {
-      "sha256": "23b580ba02893d4f75e46fa18984d1172c3d5dd4166312cf718cd652f02f6c6c",
+      "sha256": "b89849e9f507eef51ad115c84b5baf85e6dc22afa8628ee7e3deea511c42765e",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/explanatory-document---notice-of-impairments.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/explanatory-document---notice-of-impairments.docx",
@@ -216,7 +246,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/explanatory-document---notice-of-impairments.pdf": {
-      "sha256": "59d9b3c679721cc20b95fee5a30f9b41048e470579c4f169304f13aa48203405",
+      "sha256": "6cc659d760825c45b2181ed38441628c4a4a21fa8ac6fa438bd21eaac9e4d9e0",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/explanatory-document---notice-of-impairments.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/explanatory-document---notice-of-impairments.pdf",
@@ -224,7 +254,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/explanatory-document---stated-supports-1.docx": {
-      "sha256": "e8f946229f5f57f631793c1b0b7bc1beae4342ccce5935689c564cd55b2cf068",
+      "sha256": "e13c89a0ca56f2df2e0de15d1ad03dd177400f62ec247a8b1de1ecac2dbd634a",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/explanatory-document---stated-supports-1.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/explanatory-document---stated-supports-1.docx",
@@ -232,7 +262,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/explanatory-document---stated-supports-1.pdf": {
-      "sha256": "2cd4cf89e82a9c0ef030d11fc1f39f2929e5b60f9e826faec09a8d23a44cf5f1",
+      "sha256": "432e0207c68eba2effd5a92833f27079d8e6b509d58fca35a568ceb76abb8d1e",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/explanatory-document---stated-supports-1.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/explanatory-document---stated-supports-1.pdf",
@@ -240,7 +270,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/explanatory-document---transition-to-new-framework-plan-2.docx": {
-      "sha256": "d23e07893d9a81edf59449821d62ab6ec30e284d38185c736e6aedb1e0a66346",
+      "sha256": "f73d102e459b6400eb8890fd99b933f0d32522aab06e3006341afd397da7db76",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/explanatory-document---transition-to-new-framework-plan-2.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/explanatory-document---transition-to-new-framework-plan-2.docx",
@@ -248,7 +278,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/explanatory-document---transition-to-new-framework-plan-2.pdf": {
-      "sha256": "bf2866ea02ceb62f3c8c78c2ad31ff4c1486e5b2b7bd8b86220b6319d7ff19df",
+      "sha256": "497ee83cbb0064b327bc282aee22728053c5af33f7c1edf2121088c8a697229e",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/explanatory-document---transition-to-new-framework-plan-2.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/explanatory-document---transition-to-new-framework-plan-2.pdf",
@@ -256,7 +286,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/fact-sheet---reviews-and-appeals-under-the-new-way-of-planning--1.pdf": {
-      "sha256": "17156402404b9cf84376a4104467b2ae33999363f6a1d80c42425221509e4aba",
+      "sha256": "395cc67827e9f5cff4e50156a52d6b3a8866ed2f37b6e793d191add5418bbb47",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---reviews-and-appeals-under-the-new-way-of-planning--1.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/fact-sheet---reviews-and-appeals-under-the-new-way-of-planning--1.pdf",
@@ -264,7 +294,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/fact-sheet---reviews-and-appeals-under-the-new-way-of-planning-.docx": {
-      "sha256": "98bfae6af055fe983cfcbaf184802d278ce2b6bce3db9e1041ff8b521ec5cf42",
+      "sha256": "e2d656c0a75b21eb08e6b8827d2c6bce10e6dbd2286a906741db91e9d4879070",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---reviews-and-appeals-under-the-new-way-of-planning-.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/fact-sheet---reviews-and-appeals-under-the-new-way-of-planning-.docx",
@@ -272,7 +302,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-1.-preparing-for-a-support-needs-assessment.docx": {
-      "sha256": "2a795cb4fdd52f84d5d3136a15e94328a1767ed1b5d29dcb00c7afaefdfed68d",
+      "sha256": "61a43bc9f47ca3c5b7a4491a2e4b5e5361c282a112d09a59c2503d35d065aa64",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---step-1.-preparing-for-a-support-needs-assessment.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-1.-preparing-for-a-support-needs-assessment.docx",
@@ -280,7 +310,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-1.-preparing-for-a-support-needs-assessment.pdf": {
-      "sha256": "415e68a238de220ce1b73a00d83ec5aec151ace2dcb6728adc406d307c4b1d4d",
+      "sha256": "29e17fba353a1f2195f7f5d7570778e6d8bdfa4957bd5c90491d4a41d8fa6121",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---step-1.-preparing-for-a-support-needs-assessment.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-1.-preparing-for-a-support-needs-assessment.pdf",
@@ -288,7 +318,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-2-1.-the-support-needs-assessment.pdf": {
-      "sha256": "202b7c5950041e758850f12cf705202fec95e4a27d884ce7683095d0fa9bcb9b",
+      "sha256": "951f2d342b514c3eafc66a73da861cfb8faf4ea673ece29ac14b2ef2048b20d0",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---step-2-1.-the-support-needs-assessment.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-2-1.-the-support-needs-assessment.pdf",
@@ -296,7 +326,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-2-2.-the-support-needs-assessment.docx": {
-      "sha256": "2e2d9088e28963b3d0597b48e727fd88834d6366da7d1145c32c0e2ab85b7040",
+      "sha256": "1b8741f599f7e19d1a8303261abbf9e88ae0b077ebd7ee1e19924db98c9d5723",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---step-2-2.-the-support-needs-assessment.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-2-2.-the-support-needs-assessment.docx",
@@ -304,7 +334,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-3.-building-a-plan.docx": {
-      "sha256": "3d12a0a6478d7e9e5e6d04deccbb25c46d874d22a0da31cdff1910eb7a3b49d4",
+      "sha256": "f0bcbc821758e413b5606cfeb9e8dea2628216b5d280f2553af1f02df7ac2942",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---step-3.-building-a-plan.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-3.-building-a-plan.docx",
@@ -312,7 +342,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-3.-building-a-plan.pdf": {
-      "sha256": "c56d3ce13681920403d44f57ce79483015e0561dce1173a976c551fea69befbf",
+      "sha256": "96c241520c1da8a1c94918b6e01446ec8d4bbd5dc89c473f9edf681a1ad3471c",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---step-3.-building-a-plan.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-3.-building-a-plan.pdf",
@@ -320,7 +350,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-4.-using-a-plan.docx": {
-      "sha256": "506f55b080835e52e6cb31bd341e94d014b071ec50da02d31494fd80655bea06",
+      "sha256": "0fd5f6311a5f6479d5c7dc6ebcf20f1ef3d35c9745fa7cf5dbcafc99d1b59d0f",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---step-4.-using-a-plan.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-4.-using-a-plan.docx",
@@ -328,7 +358,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-4.-using-a-plan.pdf": {
-      "sha256": "276217503f8b5535a9fe3e849f4c57193a8cc520d5ccf51d282296050d470f07",
+      "sha256": "510118364af9d5f9d5eac3db44229659f845576c2b99740501ddc2fe4d2df152",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---step-4.-using-a-plan.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-4.-using-a-plan.pdf",
@@ -336,7 +366,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/ndis-new-framework-planning-what-we-heard-summary-report.docx": {
-      "sha256": "a0716301d8639aec414fb10153fde03e80ee7995c4f70b424a9b7dc789c87dcb",
+      "sha256": "f99a358171600e0fb8340d8754e2bb999f938142eb0c02f325218cf77ff47368",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/ndis-new-framework-planning-what-we-heard-summary-report.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/ndis-new-framework-planning-what-we-heard-summary-report.docx",
@@ -344,7 +374,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/ndis-new-framework-planning-what-we-heard-summary-report.pdf": {
-      "sha256": "3f1c3fe1ef63b59ed324d5386f672058a0ea3a911af011f71ce0beee283aa362",
+      "sha256": "0ac4b49a2f02d61370f8867660eb65d077f3eabdecd7b47207bf209eba1c4370",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/ndis-new-framework-planning-what-we-heard-summary-report.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/ndis-new-framework-planning-what-we-heard-summary-report.pdf",
@@ -352,7 +382,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---full-report---final.docx": {
-      "sha256": "7f808cb224d8a76c14a6c823ff4bba3f21dc6827bbfb713eb829221bb447875d",
+      "sha256": "edfaecc94d57d359e7f9b70a5ae4357330c3495c10e0c14b1f118bbad56d39fb",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---full-report---final.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---full-report---final.docx",
@@ -360,7 +390,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---full-report---final.pdf": {
-      "sha256": "5be4819aaf7d2fb204ef1dd7572d1ddb12653365937e0419d726bbd30b1190fe",
+      "sha256": "153d81c0e0b95c216cfc11c145e99b1ab3ccb821c868078d2d3ac470b154e36e",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---full-report---final.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---full-report---final.pdf",
@@ -368,7 +398,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---summary---final.docx": {
-      "sha256": "fe940d18f7d9df9bcf1a46ca4b02c36131503870667de76519ef30c767efa722",
+      "sha256": "c9c822ba2eaf3983179917fa4001c56da17c89e40cd79cfd55594b47b120810f",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---summary---final.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---summary---final.docx",
@@ -376,7 +406,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---summary---final.pdf": {
-      "sha256": "44c19fc68c48c978d05cd41f46c6853f7d7e48958dd3b52617fb865d0f92e844",
+      "sha256": "a7b5b2b84cc6f906f1bb662f7d73cd2c9a8dfa20889cde84d3a4e994af71a929",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---summary---final.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---summary---final.pdf",
@@ -384,7 +414,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/nfp-consultation-report-easy-read---v0-3.6.docx": {
-      "sha256": "9e222e03e6c90a9cf558657d00e08c5ba765b41ac8be6bee88aa88ff79165adb",
+      "sha256": "d8bfeffdd8848b0d3948291caa754191da905c131e80c8aa9fe2e0ed694f0423",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/nfp-consultation-report-easy-read---v0-3.6.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/nfp-consultation-report-easy-read---v0-3.6.docx",
@@ -392,7 +422,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/public-consultation-on-nfp---discussion-paper-1.pdf": {
-      "sha256": "c2688cee0f15f9351c39a3bb24bc14c1152ece7be775df318e74338635989923",
+      "sha256": "c6d01fc6a0b82eca136c68e366e74d1a89305712be73ad794aac2c8f69fc91fd",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/public-consultation-on-nfp---discussion-paper-1.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/public-consultation-on-nfp---discussion-paper-1.pdf",
@@ -400,7 +430,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "http://consultations.health.gov.au/ndis/user_uploads/public-consultation-on-nfp---discussion-paper-5.docx": {
-      "sha256": "80967efde958292704591c5d6fc0b8cdd82d3c08f087bcd26b97b515e08cf687",
+      "sha256": "1b0abb995c1938b45a97e4f3e5cf3ca607d7b8a5097210d007a4bf46ebd51a8c",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/public-consultation-on-nfp---discussion-paper-5.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://consultations.health.gov.au/ndis/user_uploads/public-consultation-on-nfp---discussion-paper-5.docx",
@@ -420,6 +450,14 @@
       "path": "archive/gov/health/ndis/our-work/ndis-legislation-changes/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://www.health.gov.au/our-work/ndis-legislation-changes",
+      "retrieval_method": "jina-reader-fallback",
+      "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
+    },
+    "http://www.health.gov.au/our-work/ndis-legislation-changes/amendments": {
+      "sha256": "b0994640e055457e02b7baa512ce30e80203c5140f7566409edeee31d733c5b2",
+      "path": "archive/gov/health/ndis/our-work/ndis-legislation-changes/amendments/current.md",
+      "content_type": "text/markdown; charset=utf-8",
+      "canonical_url": "http://www.health.gov.au/our-work/ndis-legislation-changes/amendments",
       "retrieval_method": "jina-reader-fallback",
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
@@ -444,6 +482,14 @@
       "path": "archive/gov/health/ndis/our-work/ndis-legislation-changes/engagement-consultation/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "http://www.health.gov.au/our-work/ndis-legislation-changes/engagement-consultation",
+      "retrieval_method": "jina-reader-fallback",
+      "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
+    },
+    "http://www.health.gov.au/our-work/ndis-legislation-changes/rules/framework?language=en": {
+      "sha256": "011ca0855c13c7c652e4e51714dd563c05bcdedbee8a6ae4554d824ae450f82e",
+      "path": "archive/gov/health/ndis/our-work/ndis-legislation-changes/rules/framework/current.md",
+      "content_type": "text/markdown; charset=utf-8",
+      "canonical_url": "http://www.health.gov.au/our-work/ndis-legislation-changes/rules/framework?language=en",
       "retrieval_method": "jina-reader-fallback",
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
@@ -528,7 +574,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/ndis-access-changes-consultation": {
-      "sha256": "6b7eef1a33f67dd09aff073967e264ca535dc8072b19567010ce12ae27d83c78",
+      "sha256": "6f891898f28bc2ce551a62c47412d37be1bd4b43da3e7577f2636e3eb1ba7731",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/ndis-access-changes-consultation/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/ndis-access-changes-consultation",
@@ -536,7 +582,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/ndis-access-changes-consultation/consult_view": {
-      "sha256": "6b7eef1a33f67dd09aff073967e264ca535dc8072b19567010ce12ae27d83c78",
+      "sha256": "6f891898f28bc2ce551a62c47412d37be1bd4b43da3e7577f2636e3eb1ba7731",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/ndis-access-changes-consultation/consult_view/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/ndis-access-changes-consultation/consult_view",
@@ -556,6 +602,54 @@
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/ndis-access-changes-consultation/consultation/intro/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/ndis-access-changes-consultation/consultation/intro",
+      "retrieval_method": "direct",
+      "retrieval_note": "Direct capture from health.gov.au"
+    },
+    "https://consultations.health.gov.au/disability-and-carers-group/ndis-access-changes-consultation/results/ndisaccess-whatweheard-summaryreport.pdf": {
+      "sha256": "bbd68455cbb53a937587abc2262cbdaf9e14d6400d105bb7f4647161358dc6e1",
+      "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/ndis-access-changes-consultation/results/ndisaccess-whatweheard-summaryreport.pdf",
+      "content_type": "application/pdf",
+      "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/ndis-access-changes-consultation/results/ndisaccess-whatweheard-summaryreport.pdf",
+      "retrieval_method": "direct",
+      "retrieval_note": "Direct capture from health.gov.au"
+    },
+    "https://consultations.health.gov.au/disability-and-carers-group/ndis-access-changes-consultation/results/ndisaccess-whatweheardreport.pdf": {
+      "sha256": "c9b1df299bf25bcbf8073c11947009b22901563685a6d1b862834f630eb73c86",
+      "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/ndis-access-changes-consultation/results/ndisaccess-whatweheardreport.pdf",
+      "content_type": "application/pdf",
+      "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/ndis-access-changes-consultation/results/ndisaccess-whatweheardreport.pdf",
+      "retrieval_method": "direct",
+      "retrieval_note": "Direct capture from health.gov.au"
+    },
+    "https://consultations.health.gov.au/disability-and-carers-group/ndis-access-changes-consultation/results/whatweheardsummary-ndisaccess-easyread-wordversion.docx": {
+      "sha256": "8904513dba310c739481042b88ae571f05d343bc4a33e18eedc8577a8743d050",
+      "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/ndis-access-changes-consultation/results/whatweheardsummary-ndisaccess-easyread-wordversion.docx",
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/ndis-access-changes-consultation/results/whatweheardsummary-ndisaccess-easyread-wordversion.docx",
+      "retrieval_method": "direct",
+      "retrieval_note": "Direct capture from health.gov.au"
+    },
+    "https://consultations.health.gov.au/disability-and-carers-group/ndis-access-changes-consultation/results/whatweheardsummary-ndisaccess-easyread.pdf": {
+      "sha256": "f0bd1feaff4cb4e99ba23affcc8b9f6b2274a9b36e5109138669c1c3d10f6db3",
+      "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/ndis-access-changes-consultation/results/whatweheardsummary-ndisaccess-easyread.pdf",
+      "content_type": "application/pdf",
+      "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/ndis-access-changes-consultation/results/whatweheardsummary-ndisaccess-easyread.pdf",
+      "retrieval_method": "direct",
+      "retrieval_note": "Direct capture from health.gov.au"
+    },
+    "https://consultations.health.gov.au/disability-and-carers-group/ndis-access-changes-consultation/user_uploads/ndis-access---what-we-heard---summary-report.pdf": {
+      "sha256": "bbd68455cbb53a937587abc2262cbdaf9e14d6400d105bb7f4647161358dc6e1",
+      "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/ndis-access-changes-consultation/user_uploads/ndis-access---what-we-heard---summary-report.pdf",
+      "content_type": "application/pdf",
+      "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/ndis-access-changes-consultation/user_uploads/ndis-access---what-we-heard---summary-report.pdf",
+      "retrieval_method": "direct",
+      "retrieval_note": "Direct capture from health.gov.au"
+    },
+    "https://consultations.health.gov.au/disability-and-carers-group/ndis-access-changes-consultation/user_uploads/ndis-access---what-we-heard-report-1.pdf": {
+      "sha256": "c9b1df299bf25bcbf8073c11947009b22901563685a6d1b862834f630eb73c86",
+      "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/ndis-access-changes-consultation/user_uploads/ndis-access---what-we-heard-report-1.pdf",
+      "content_type": "application/pdf",
+      "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/ndis-access-changes-consultation/user_uploads/ndis-access---what-we-heard-report-1.pdf",
       "retrieval_method": "direct",
       "retrieval_note": "Direct capture from health.gov.au"
     },
@@ -607,6 +701,22 @@
       "retrieval_method": "direct",
       "retrieval_note": "Direct capture from health.gov.au"
     },
+    "https://consultations.health.gov.au/disability-and-carers-group/ndis-access-changes-consultation/user_uploads/what-we-heard-summary---ndis-access---easy-read---word-version.docx": {
+      "sha256": "8904513dba310c739481042b88ae571f05d343bc4a33e18eedc8577a8743d050",
+      "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/ndis-access-changes-consultation/user_uploads/what-we-heard-summary---ndis-access---easy-read---word-version.docx",
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+      "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/ndis-access-changes-consultation/user_uploads/what-we-heard-summary---ndis-access---easy-read---word-version.docx",
+      "retrieval_method": "direct",
+      "retrieval_note": "Direct capture from health.gov.au"
+    },
+    "https://consultations.health.gov.au/disability-and-carers-group/ndis-access-changes-consultation/user_uploads/what-we-heard-summary---ndis-access---easy-read.pdf": {
+      "sha256": "f0bd1feaff4cb4e99ba23affcc8b9f6b2274a9b36e5109138669c1c3d10f6db3",
+      "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/ndis-access-changes-consultation/user_uploads/what-we-heard-summary---ndis-access---easy-read.pdf",
+      "content_type": "application/pdf",
+      "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/ndis-access-changes-consultation/user_uploads/what-we-heard-summary---ndis-access---easy-read.pdf",
+      "retrieval_method": "direct",
+      "retrieval_note": "Direct capture from health.gov.au"
+    },
     "https://consultations.health.gov.au/disability-and-carers-group/ndis-reforms": {
       "sha256": "3c3dc8cec46bab29bf881a485be363a43359074c91998e5e9fd410a1af16373b",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/ndis-reforms/current.html",
@@ -624,7 +734,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/nfp-ndis-supports": {
-      "sha256": "a1c0e77700cdd2311fec134db9e0226f62c35511d5b97cb77e126f9f321b0b79",
+      "sha256": "a5537af9a092740cfac8887b0a3e87745d61869a13bed119b0f59895483c1c39",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/nfp-ndis-supports/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/nfp-ndis-supports",
@@ -632,7 +742,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/nfp-ndis-supports/consult_view": {
-      "sha256": "f7e3e103fff6a4a325662765583e805aaf9bdf3c4d78657eba0151f4e4f06429",
+      "sha256": "ffcea925a9c82284d1ca00a2d66103e4d5b004b5d5775f880d2aa44b6e5a4f83",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/nfp-ndis-supports/consult_view/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/nfp-ndis-supports/consult_view",
@@ -976,7 +1086,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/consultation-paper---ndis-supports_final.docx": {
-      "sha256": "ee5d3bbeb28c45d0e57266b3c93c75b093320620b8243cf6047f9daf61034fb9",
+      "sha256": "474f86913b38b5f1d0416317ad9a4d4a7c7226d60a457b61a701690b80662228",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/consultation-paper---ndis-supports_final.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/consultation-paper---ndis-supports_final.docx",
@@ -984,15 +1094,31 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/consultation-paper---ndis-supports_final.pdf": {
-      "sha256": "f87d45b9571bf0116955c1b1692f03b92fd2cc4ec6050e5334561fb0e1cc84f1",
+      "sha256": "95b5e693f31b77141f62cc50e1b72193bc2799458409eacf9807ef4da9d17500",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/consultation-paper---ndis-supports_final.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/consultation-paper---ndis-supports_final.pdf",
       "retrieval_method": "jina-reader-fallback",
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-access---what-we-heard---summary-report.pdf": {
+      "sha256": "c969b49f558deeebc5f2592ff9a09147f2b26b6b7da6b7e526ce502d7d02f810",
+      "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-access---what-we-heard---summary-report.pdf/current.md",
+      "content_type": "text/markdown; charset=utf-8",
+      "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-access---what-we-heard---summary-report.pdf",
+      "retrieval_method": "jina-reader-fallback",
+      "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
+    },
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-access---what-we-heard-report-1.pdf": {
+      "sha256": "58a1f73d7969ed48e74c958fb44e3a95ad18a0e5d520afd076ed9f568423608a",
+      "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-access---what-we-heard-report-1.pdf/current.md",
+      "content_type": "text/markdown; charset=utf-8",
+      "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-access---what-we-heard-report-1.pdf",
+      "retrieval_method": "jina-reader-fallback",
+      "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
+    },
     "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---ndis-supports---fact-sheet_final-1.docx": {
-      "sha256": "b39d57a575dbf12048c6b3faf1d4c869a3e576a7ba0255a29273d8368d3bcead",
+      "sha256": "daaddbad388a91e54c6677dd6593259277d522fc6d63c8a6427eb79579a83038",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-new-framework-planning---ndis-supports---fact-sheet_final-1.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---ndis-supports---fact-sheet_final-1.docx",
@@ -1000,7 +1126,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---ndis-supports---fact-sheet_final-2.pdf": {
-      "sha256": "0198543e09702459ee7ff4563ea78abecf2f0fea2bd875782d1b7247d313e89f",
+      "sha256": "0279b059aef7cddb09a2f1e95911aa9e167ba20c33f6e744ef5ddc761e964745",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-new-framework-planning---ndis-supports---fact-sheet_final-2.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---ndis-supports---fact-sheet_final-2.pdf",
@@ -1008,7 +1134,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---plan-variations-and-reassessments---fact-sheet_final-1.docx": {
-      "sha256": "45db04d123611201c39ad1e47df71efdd19b05cd3b121b5069b244f44ca0fa91",
+      "sha256": "443b3cb045b8d984e2b5c15a71c218fedaf89cba88380c37ac579ba3a870061e",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-new-framework-planning---plan-variations-and-reassessments---fact-sheet_final-1.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---plan-variations-and-reassessments---fact-sheet_final-1.docx",
@@ -1016,7 +1142,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---plan-variations-and-reassessments---fact-sheet_final-1.pdf": {
-      "sha256": "39f9e994007dc61e0722a2790f762751f2c87c0d881dea76f8203e7a5babb533",
+      "sha256": "5b18b8422ffb91dbdd8ab1f4ba0c1ecadbd1e0cb911dd21aae7327eaa02b9912",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-new-framework-planning---plan-variations-and-reassessments---fact-sheet_final-1.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---plan-variations-and-reassessments---fact-sheet_final-1.pdf",
@@ -1024,7 +1150,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---support-needs-assessment---fact-sheet_updated-20261006-1.docx": {
-      "sha256": "467d3499c50ed80cdaacf37529454a75dbca446091219664e6e7767085d5aed3",
+      "sha256": "a57b4542f31f4d55361164708c0a15f41e731fdfcc265c2de18c2daf10fe69f5",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-new-framework-planning---support-needs-assessment---fact-sheet_updated-20261006-1.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---support-needs-assessment---fact-sheet_updated-20261006-1.docx",
@@ -1032,7 +1158,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---support-needs-assessment---fact-sheet_updated-20261006-2.pdf": {
-      "sha256": "606d13ae0c32e3844346baed860c9f7c772a2d45e14f37a475c149349f2ea78a",
+      "sha256": "fc86bb020b5ee9dbb2e166c881783eabfceec83e743911c2aa3f249174b64a80",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-new-framework-planning---support-needs-assessment---fact-sheet_updated-20261006-2.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---support-needs-assessment---fact-sheet_updated-20261006-2.pdf",
@@ -1040,7 +1166,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---working-out-a-budget---fact-sheet_final-1.docx": {
-      "sha256": "6b73af1b717d4906e8160d95fecc9204084724f52679eaf486bfe1f90cb2854d",
+      "sha256": "e0bc874c1e85de1a8ddc9d6941353312ad4b2238c5b61a91d9c8d52cb14c237d",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-new-framework-planning---working-out-a-budget---fact-sheet_final-1.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---working-out-a-budget---fact-sheet_final-1.docx",
@@ -1048,7 +1174,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---working-out-a-budget---fact-sheet_final-1.pdf": {
-      "sha256": "91ec2b635f63aa5a825fd8f2d7bd9d388aed80a6daa553793831ca71d1a3358b",
+      "sha256": "cd5e411a448f2b89373f96c3310619e6f1a278058940e70ef3ed7710703e034a",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/ndis-new-framework-planning---working-out-a-budget---fact-sheet_final-1.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---working-out-a-budget---fact-sheet_final-1.pdf",
@@ -1056,7 +1182,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes---easy-read---word-version.docx": {
-      "sha256": "a0f736f4472f9dee65093b9c4aa8fd105dd76732f88271019e7dc820add13893",
+      "sha256": "91be6c42cf807e09eb2cab4ff7d2da19b268b3e25830bf9ed9b7b81a33641c29",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes---easy-read---word-version.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes---easy-read---word-version.docx",
@@ -1064,7 +1190,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes---pdf-2.pdf": {
-      "sha256": "d83c60a24053cdb48748c16233f17a6b4ba9efdfaea99c70320eda7f07fd2891",
+      "sha256": "639d045265673a345cf904f03b79990fb079d29ade5e21dc765b61535efa0b7a",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes---pdf-2.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes---pdf-2.pdf",
@@ -1072,7 +1198,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes---word-1.docx": {
-      "sha256": "bd4b46d7237a906f1b59ebdcd6559f9b245ace8fc419f9b919433cca4f520a99",
+      "sha256": "7c9d3095e8557fd6d26a1177a486949d9aa51cdf526c863e26ce0682ad8c4a32",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes---word-1.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes---word-1.docx",
@@ -1080,7 +1206,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes-easy-read---pdf.pdf": {
-      "sha256": "041e55d5df598458f3c69c63731624ae0d6a52fa9f1deed27e689c8bb8844435",
+      "sha256": "d279c214fdfa78bc3c00165f8c60cd0ace1e74be0621e25c9cd3bb0651179dde",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes-easy-read---pdf.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes-easy-read---pdf.pdf",
@@ -1088,7 +1214,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-summary---consultation-on-ndis-access-changes-1.pdf": {
-      "sha256": "7ee543e8e2f73027049fb91bb487c2d814dab62ddef1eb6a3c8a2f8132ffbe55",
+      "sha256": "1253d23a5a510881e6cd5c246f58cb2ac65ea49bd2e00063741e5018fc5930fe",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/public-consultation-summary---consultation-on-ndis-access-changes-1.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-summary---consultation-on-ndis-access-changes-1.pdf",
@@ -1096,7 +1222,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/summary-paper---ndis-supports---easy-read---words-only_final.docx": {
-      "sha256": "084495e61d26aeb8c7a147896cb38312a0bfcf148ce2359962b3d41fafaae7b0",
+      "sha256": "d403d470f6d1559108ee3a5d19a4065d59e56622ce14b5e8877be59543f8e13c",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/summary-paper---ndis-supports---easy-read---words-only_final.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/summary-paper---ndis-supports---easy-read---words-only_final.docx",
@@ -1104,7 +1230,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/summary-paper---ndis-supports---easy-read_final.pdf": {
-      "sha256": "45567f870cb632e8e8f22c0fe2a68e2312da631c6d8dbbaa6fe6a18715491e74",
+      "sha256": "6d211ee76db049f74704f9a0dc8cf416144b930ebee2775c14d8a9953007172d",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/summary-paper---ndis-supports---easy-read_final.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/summary-paper---ndis-supports---easy-read_final.pdf",
@@ -1112,7 +1238,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/summary-paper---ndis-supports_final.docx": {
-      "sha256": "a0916e8e6da41d2381edd8b974cd4ab85692e44a991d38d26d026b8e6033a7b0",
+      "sha256": "a4ab36669788effc2b452f41f513cd542365f2b660dab819e0043201ebf11698",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/summary-paper---ndis-supports_final.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/summary-paper---ndis-supports_final.docx",
@@ -1120,15 +1246,31 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/summary-paper---ndis-supports_final.pdf": {
-      "sha256": "338725414c7a5c5f703b8b963b9472816ae4ee50b62ef6cd1f4bde04dcb51c91",
+      "sha256": "aa2434cd8788386ad8b09bc9df35df76f73a172e9131ddb599316090887c948c",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/summary-paper---ndis-supports_final.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/summary-paper---ndis-supports_final.pdf",
       "retrieval_method": "jina-reader-fallback",
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/what-we-heard-summary---ndis-access---easy-read---word-version.docx": {
+      "sha256": "3c2cce3a754c49fed4b47e869e093f5ee89072cbe7a0d11d9691101f0867abe5",
+      "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/what-we-heard-summary---ndis-access---easy-read---word-version.docx/current.md",
+      "content_type": "text/markdown; charset=utf-8",
+      "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/what-we-heard-summary---ndis-access---easy-read---word-version.docx",
+      "retrieval_method": "jina-reader-fallback",
+      "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
+    },
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/what-we-heard-summary---ndis-access---easy-read.pdf": {
+      "sha256": "80044b2e26142272e68b00da1320a285fa59febd1dd4478df75bb5c4b15bc5cb",
+      "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/user_uploads/what-we-heard-summary---ndis-access---easy-read.pdf/current.md",
+      "content_type": "text/markdown; charset=utf-8",
+      "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/what-we-heard-summary---ndis-access---easy-read.pdf",
+      "retrieval_method": "jina-reader-fallback",
+      "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
+    },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation": {
-      "sha256": "aa021a60945befba97193c9ba324fe379fb2a87e124f4e86a45f15932c120052",
+      "sha256": "c34d6c5aa431e108f958edab14b9a46fb47b11b36718c056f4a401e79dce7d6d",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation",
@@ -1136,7 +1278,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consult_view": {
-      "sha256": "e94146fdff973926a85e81830d8c361c83f5452a1641d9a655ff74f06c50e99c",
+      "sha256": "e71807f5423b021859d0c4b0dae675d407598abb807b979101fb76f6a4562fda",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consult_view/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consult_view",
@@ -4328,7 +4470,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/discussion-paper-on-new-framework-planning--easy-read---pdf-.pdf": {
-      "sha256": "60d42a582a1d7544d4f9655b393b552a73ef6a7e0ca59aa5a7c6f81ce25fe56a",
+      "sha256": "75733fb9e9c34112c09c03bd5058125c95eaee8e598cb3f4015dd14da9faa93d",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/discussion-paper-on-new-framework-planning--easy-read---pdf-.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/discussion-paper-on-new-framework-planning--easy-read---pdf-.pdf",
@@ -4336,7 +4478,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/discussion-paper-on-new-framework-planning--text-only-easy-read---word-.docx": {
-      "sha256": "c0910ee3978ed433ce91ae69708fd34749fc533e02c648b384973b7c7ce45a0d",
+      "sha256": "1762bb3609b8ab89a760017b02af6de158662c6cfadedfa67b8472b4ee06bd81",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/discussion-paper-on-new-framework-planning--text-only-easy-read---word-.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/discussion-paper-on-new-framework-planning--text-only-easy-read---word-.docx",
@@ -4344,7 +4486,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/explanatory-document---new-framework-plan-spending-rules-1.docx": {
-      "sha256": "a487aeb2b095b4df0f96278682abdcde8ca16d19dbe7d4748342273c2ebff8d8",
+      "sha256": "6eba52fc214c403b1be09f4bf15150179a97b76b95b76025aa34ad27db76eee9",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/explanatory-document---new-framework-plan-spending-rules-1.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/explanatory-document---new-framework-plan-spending-rules-1.docx",
@@ -4352,7 +4494,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/explanatory-document---new-framework-plan-spending-rules-1.pdf": {
-      "sha256": "bf8c91ad4084346077a0db4355fc153d4d54ffaa0c7ba1368e2a6a68b0faf71a",
+      "sha256": "2bb8192878256bb2b65880c793d386da42e66398ea2120e238570959fb003823",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/explanatory-document---new-framework-plan-spending-rules-1.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/explanatory-document---new-framework-plan-spending-rules-1.pdf",
@@ -4360,7 +4502,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/explanatory-document---notice-of-impairments.docx": {
-      "sha256": "1b913ccd673732f49ce0067cb50ab1903febd5879bf24cb8d0e4176d5ba461c6",
+      "sha256": "50f437583cc6f190c958cd0c62f0b4f138d1b6a6e37dec97438b032c6fc980b5",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/explanatory-document---notice-of-impairments.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/explanatory-document---notice-of-impairments.docx",
@@ -4368,7 +4510,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/explanatory-document---notice-of-impairments.pdf": {
-      "sha256": "b6362bde1f414c4216997178a4de3c36a9086a9287427cf4f20840dfecc3fc56",
+      "sha256": "1972884045239ce172e06b68becf92a8a75c9fcd7d626a2dfaa9fddceb1ab486",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/explanatory-document---notice-of-impairments.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/explanatory-document---notice-of-impairments.pdf",
@@ -4376,7 +4518,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/explanatory-document---stated-supports-1.docx": {
-      "sha256": "993920a347ce563d857290a3a0c7c8bc4be0fe0f9eeb57b34a92f63389e8a46d",
+      "sha256": "b984e6fca7ad68d38202485bd43d0e0da3c8c2044efda6bbcac93f4294bdf333",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/explanatory-document---stated-supports-1.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/explanatory-document---stated-supports-1.docx",
@@ -4384,7 +4526,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/explanatory-document---stated-supports-1.pdf": {
-      "sha256": "92c967f1fc12fb635e74cc69abb9fc3bc902f4757c1214e6e834432b2911822f",
+      "sha256": "959036cd8798573b65bea104fc3bf1a01ab1694506f9e1adb143ce176cdb2292",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/explanatory-document---stated-supports-1.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/explanatory-document---stated-supports-1.pdf",
@@ -4392,7 +4534,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/explanatory-document---transition-to-new-framework-plan-2.docx": {
-      "sha256": "2a9c9bb06ae437df3d154648a08e9446e67d53480a2a4fb37fedc048bbac1b6b",
+      "sha256": "535a6d41bd3e57ad7dd120669989e7c9994eecd9b7aa91717b236db5d37be3be",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/explanatory-document---transition-to-new-framework-plan-2.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/explanatory-document---transition-to-new-framework-plan-2.docx",
@@ -4400,7 +4542,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/explanatory-document---transition-to-new-framework-plan-2.pdf": {
-      "sha256": "4872945ea66d58be62779daa53b32aad2fd1624ca5f2481feba17f2cd9dad9c4",
+      "sha256": "e121ee0f2ad14f6cb7e2abb3a17fac95dc2cb2a69d4d922662520ddabf12c56f",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/explanatory-document---transition-to-new-framework-plan-2.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/explanatory-document---transition-to-new-framework-plan-2.pdf",
@@ -4408,7 +4550,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---reviews-and-appeals-under-the-new-way-of-planning--1.pdf": {
-      "sha256": "0d0e8361c8db3d6c530267cb318114df37f3d046cbc9e199febb13422656b76f",
+      "sha256": "9a00720bee72baa3b3326ea3d6fd621a6f4845244fb7ba5cd25770131ad424a2",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---reviews-and-appeals-under-the-new-way-of-planning--1.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---reviews-and-appeals-under-the-new-way-of-planning--1.pdf",
@@ -4416,7 +4558,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---reviews-and-appeals-under-the-new-way-of-planning-.docx": {
-      "sha256": "1fac6626a9c289b0778351e2239baac25ca30e5a7049cc7c654ff48693405f7b",
+      "sha256": "cfcc8bd145495ec3f752a1af99884c4788dd81b5c0de4a7e16e52f358a3fd3ca",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---reviews-and-appeals-under-the-new-way-of-planning-.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---reviews-and-appeals-under-the-new-way-of-planning-.docx",
@@ -4424,7 +4566,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-1.-preparing-for-a-support-needs-assessment.docx": {
-      "sha256": "7b0ea4e4967ab4ed917955b1e172087cd9fabd9de4b3e1c16d3a530f8f487c03",
+      "sha256": "1acc2b742e597caafd65d3239f54ad1390a84cd4b8e0b0ebe814093abd44a1e0",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---step-1.-preparing-for-a-support-needs-assessment.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-1.-preparing-for-a-support-needs-assessment.docx",
@@ -4432,7 +4574,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-1.-preparing-for-a-support-needs-assessment.pdf": {
-      "sha256": "5801220ee096a89b61b12b6e523b7dfe2230b8b4e727e39df6ab3205d4dd3cab",
+      "sha256": "3d3948e3639d0ab736ed83ef70276556278a57bbaaf6747960b63f26ffaf9561",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---step-1.-preparing-for-a-support-needs-assessment.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-1.-preparing-for-a-support-needs-assessment.pdf",
@@ -4440,7 +4582,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-2-1.-the-support-needs-assessment.pdf": {
-      "sha256": "75e9f9ba17513c1f352c70067916f27dd25714d5763d8b2686c92942d7b62e0d",
+      "sha256": "2e5a4fca985b40788eaf22e1fd4a7613cb550a3af57a6c3408cb5952efd9aea0",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---step-2-1.-the-support-needs-assessment.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-2-1.-the-support-needs-assessment.pdf",
@@ -4448,7 +4590,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-2-2.-the-support-needs-assessment.docx": {
-      "sha256": "4a16135f2d676291427252d8f7540bf86c229f1822093468cb370594805591f4",
+      "sha256": "512b851fdd5b82af1a777c42ab71aaae8fef54136c1275b9ce5e791c9ab33e81",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---step-2-2.-the-support-needs-assessment.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-2-2.-the-support-needs-assessment.docx",
@@ -4456,7 +4598,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-3.-building-a-plan.docx": {
-      "sha256": "8181391f9e0b454ad842eabfcec91f8d00c34326dcfc2a29d494e08855091efe",
+      "sha256": "cd7ef6d342efe1f93cb28885102238fe828af18de09a72e3b8a5839460386aae",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---step-3.-building-a-plan.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-3.-building-a-plan.docx",
@@ -4464,7 +4606,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-3.-building-a-plan.pdf": {
-      "sha256": "950affcf9c768fec4c033f17200d6304303bf1ef6324bc25650e319cfcebb9f0",
+      "sha256": "6a294658965878aeefa8056d357965fcb0becc6f28c1690d6d22f4c09c7eed6a",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---step-3.-building-a-plan.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-3.-building-a-plan.pdf",
@@ -4472,7 +4614,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-4.-using-a-plan.docx": {
-      "sha256": "a531d471c3f2aea559e1b9a983279e3070d49398706947ebeacaac6451453392",
+      "sha256": "dff191aac34e079980d53d1eb4e0158e4db3a34bedcb50123f6f6a92677c501d",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---step-4.-using-a-plan.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-4.-using-a-plan.docx",
@@ -4480,7 +4622,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-4.-using-a-plan.pdf": {
-      "sha256": "fee77de8a23ee1cbd05d81e780b00f143b07d9501ba699a563d5511908c02545",
+      "sha256": "c622dd39bb263445323f19dd0fa679ba8d4d20f8bdba9e7c2307ee9e4d547978",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/fact-sheet---step-4.-using-a-plan.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-4.-using-a-plan.pdf",
@@ -4488,7 +4630,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/ndis-new-framework-planning-what-we-heard-summary-report.docx": {
-      "sha256": "ae6b58a63a4e881b8d8005bbf16009e110dfdbd6abdfcc8c6fa6c692cbfe902b",
+      "sha256": "6036080d4e5879abacb2504356afc040dc1601a97b6dd6e5fc86e85a588e0621",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/ndis-new-framework-planning-what-we-heard-summary-report.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/ndis-new-framework-planning-what-we-heard-summary-report.docx",
@@ -4496,7 +4638,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/ndis-new-framework-planning-what-we-heard-summary-report.pdf": {
-      "sha256": "e11f6fa08cd4b47b016bbf1c60275c563a30d5c04028b896d4b56cfff1cfc623",
+      "sha256": "d6012e16fb853d415c8e02067ff8bdbd4135024da3edafc6dfb87e60253a6583",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/ndis-new-framework-planning-what-we-heard-summary-report.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/ndis-new-framework-planning-what-we-heard-summary-report.pdf",
@@ -4504,7 +4646,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---full-report---final.docx": {
-      "sha256": "8a1a77ebfd38cd3ac16deddb31b58132d04d2a4da95e2444cdaff8d5277116f5",
+      "sha256": "0f94826cabda65130c2e9e671a66a82727a1b297e01e3b050c18a119dfdeab5e",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---full-report---final.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---full-report---final.docx",
@@ -4512,7 +4654,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---full-report---final.pdf": {
-      "sha256": "e7d33c9aafcab46614ba0950f12374d8186e6ce76f1af6cfd865eaf383a5745a",
+      "sha256": "42049ebf4657a1683120f9b0140312f709e11d4a0ea289807245d78c87b46287",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---full-report---final.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---full-report---final.pdf",
@@ -4520,7 +4662,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---summary---final.docx": {
-      "sha256": "fc17c0d650557cdb3ff5c68cdc775a3961181e049801532c5c0ce657b6a9e55f",
+      "sha256": "a659c19f4bf01b1eb22514ebbad0f3cbfa21fb18cf7f48e669cf64b0db68bbe5",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---summary---final.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---summary---final.docx",
@@ -4528,7 +4670,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---summary---final.pdf": {
-      "sha256": "f866ecb19ffb7af462147d161a121c16799e734a936e9036ac922f7fe0bc3777",
+      "sha256": "1daa1b0a5142265ea903ea5f4c24a8a093b28a8c05c8ebb538152610b481e514",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---summary---final.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---summary---final.pdf",
@@ -4536,7 +4678,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/nfp-consultation-report-easy-read---v0-3.6.docx": {
-      "sha256": "9869e0a8b1f7d058da55b8f8a9b34b78de7a10a647d59e18fe4be3e245e4ece6",
+      "sha256": "4956533c64bd81cb083f195d463caa1da1e0f1fa5f1db357ad8f13a478bef691",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/nfp-consultation-report-easy-read---v0-3.6.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/nfp-consultation-report-easy-read---v0-3.6.docx",
@@ -4544,7 +4686,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/public-consultation-on-nfp---discussion-paper-1.pdf": {
-      "sha256": "002ef7793018ddd94289c43f2e01dc9712f220dcb9668c284422e07ee8cbd86d",
+      "sha256": "4b0f656ba70314ef1475bedb185f6be4494329512eb177523380e6bf00d7dceb",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/public-consultation-on-nfp---discussion-paper-1.pdf/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/public-consultation-on-nfp---discussion-paper-1.pdf",
@@ -4552,7 +4694,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/user_uploads/public-consultation-on-nfp---discussion-paper-5.docx": {
-      "sha256": "28a32ebf165c91252d013c8097d32577c9e59f6cf297250574a4e8e4a67e54f2",
+      "sha256": "74f0cb7622592d9d27be186c10021391af3cf1cf2a651b2178370b365bf210ca",
       "path": "archive/gov/health/ndis/consultations/ndis/user_uploads/public-consultation-on-nfp---discussion-paper-5.docx/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/user_uploads/public-consultation-on-nfp---discussion-paper-5.docx",
@@ -4576,7 +4718,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://www.health.gov.au/our-work/ndis-legislation-changes/amendments": {
-      "sha256": "60897af9a2b8d14e7fc2b8b4dd7ab7cf3bc982e1b29117f21341b37f60d898fc",
+      "sha256": "f875c5fa899db4fb374d532decc2e7f7ba7f1eb84902132e4951f8280236b7f3",
       "path": "archive/gov/health/ndis/our-work/ndis-legislation-changes/amendments/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://www.health.gov.au/our-work/ndis-legislation-changes/amendments",
@@ -4604,6 +4746,14 @@
       "path": "archive/gov/health/ndis/our-work/ndis-legislation-changes/engagement-consultation/current.md",
       "content_type": "text/markdown; charset=utf-8",
       "canonical_url": "https://www.health.gov.au/our-work/ndis-legislation-changes/engagement-consultation",
+      "retrieval_method": "jina-reader-fallback",
+      "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
+    },
+    "https://www.health.gov.au/our-work/ndis-legislation-changes/rules/framework?language=en": {
+      "sha256": "cfa14b954d609a78b3a2b6e24da47f16cfe5f65d3cc00d10312c969d11417b13",
+      "path": "archive/gov/health/ndis/our-work/ndis-legislation-changes/rules/framework/current.md",
+      "content_type": "text/markdown; charset=utf-8",
+      "canonical_url": "https://www.health.gov.au/our-work/ndis-legislation-changes/rules/framework?language=en",
       "retrieval_method": "jina-reader-fallback",
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
