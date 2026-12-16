@@ -774,3 +774,85 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-16T07:46:48Z — changed
+
+- Previous SHA-256: `7a1c4eca8c6df405e5dc3d6d5b434c7e5277aac9116a7ee9819c0a580771cab3`
+- New SHA-256: `d5062bef4f1b4cf381d8ae23625624bab32db3fc401169f638cc2d5364dbc50e`
+- Visible text lines added: 27
+- Visible text lines removed: 24
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -16,40 +16,43 @@
+ 3 - Our promise to participants
+ 4 - Life at the NDIA
+ Living our values
+-We have 4 values at the NDIA that reflect our core beliefs. We live these values every day to help us make better decisions and deliver on the purpose of the NDIS.
++Our values are the foundation our culture.
+ These values are:
+-We value people.
++We value people and keep each other safe.
+ We grow together.
+ We aim higher.
+-We take care.
+-We value people
+-We put participants at the heart of everything we do.
++We act with integrity.
++We exemplify the Australian Public Service values.
++We value people and keep each other safe
+ We:
+-work to understand and address our stakeholder’s needs
+-deliver on our promises
++put participants at the heart of everything we do.
+ empower and invest in our people
+-are proud of our workplace and the work we do.
++look out for one another - the safety of our people and participants is our highest priority.
++When we show these behaviours, our culture is characterised by commitment to people with disability. Our people show compassion and excel in our meaningful, empowering, and engaged environment. But safety remains our highest priority.
+ We grow together
+-We work together to deliver quality outcomes.
+ We:
+-collaborate to work as one for better outcomes
+-build inclusive and respectful relationships
+-communicate honestly, clearly, proactively and consistently
+-acknowledge and celebrate our successes.
++work as one for better outcomes
++communicate candidly, clearly, proactively and consistently
++are empathetic and patient, assume others have good intent, and promote understanding of other perspectives.
++When we show these behaviours, we draw on diverse knowledge, skills and experience, work across boundaries, and turn shared intent into action.
+ We aim higher
+-We are resilient and always have the courage to do better.
+ We:
+-look for solutions and are determined to improve
+-commit to setting and achieving measurable goals
+-proactively look for, reflect and act on feedback
+-speak up when corrective action is needed.
+-We take care
+-We own what we do and we do the right thing.
++set high expectations of ourselves, clearly define standards, and monitor delivery of outcomes
++are curious and innovative, and lead the change needed to improve
++build our resilience including individual and collective capacity to learn, adapt and contribute sustainably.
++When we show these behaviours, we perform well, adapt through change and share knowledge so our work has lasting impact.
++We act with integrity
+ We:
+-take responsibility for what we do and how we behave
+-look after the safety, health and well-being of ourselves and others
+-anticipate and raise risks and take appropriate action
+-deliver our work to a high standard.
++act with courage and take responsibility for what we do and how we behave
++uphold the highest ethical standards
++are trustworthy, honest and transparent in our dealings with one another and with our stakeholders.
++When we show these behaviours, we build trust by taking responsibility, doing the right thing and meeting our obligations.
++We exemplify Australian Public Service values
++We:
++are impartial and act without political or personal bias
++provide advice to colleagues, leaders and government that is frank, timely and based on the best available evidence
++are committed to a sustainable NDIS.
++When we show these behaviours, we act as trusted representatives of the public service. We uphold good public administration and support a sustainable NDIS.
+ Better together
+ We’re making a real difference in the lives of Australians.
+ We help people with disability have greater choice and control over how they want to live their life. We put the participant at the centre of everything we do.
+```

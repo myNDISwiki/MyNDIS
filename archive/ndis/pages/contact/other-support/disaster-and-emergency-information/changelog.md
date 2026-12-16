@@ -63,3 +63,12 @@ Initial capture. The full initial wording is preserved in `index.html`; it is no
  Contact
  Find us
 ```
+
+## 2026-12-16T07:46:48Z — changed
+
+- Previous SHA-256: `541f35ca29808d6f8d3a07fd7c7adc2cb1c4edc34628c38bdabfbdb1e48ec488`
+- New SHA-256: `fe6355f28c3b0763620c91eb285b435a5ef44696dc562e898e225d03e74b0506`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

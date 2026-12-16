@@ -2909,3 +2909,43 @@ The page bytes changed, but no visible main-content wording change was detected.
 -Privacy
 -10 December 2026
 ```
+
+## 2026-12-16T07:46:48Z — changed
+
+- Previous SHA-256: `10f5cfc52cc10be3928d1f498ef915ebbfc343617daaee58bccd720760561582`
+- New SHA-256: `f3637631b4e619900537619c39d04b5f996fb303077473e2e181e9b37a1868c3`
+- Visible text lines added: 6
+- Visible text lines removed: 6
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -5,11 +5,15 @@
+ Save page as PDF
+ Page title
+ Updated
++Legal matters
++15 December 2026
++Disaster and emergency information
++15 December 2026
++Local Area Coordinator (LAC) partner, Cessnock, 2325
++15 December 2026
+ Find specialist disability accommodation (SDA)
+ 15 December 2026
+ Quarterly Reports
+-15 December 2026
+-Disaster and emergency information
+ 15 December 2026
+ Annual Financial Sustainability Reports
+ 14 December 2026
+@@ -21,7 +25,3 @@
+ 11 December 2026
+ Pricing arrangements
+ 11 December 2026
+-FOI disclosure log
+-11 December 2026
+-Our guidelines
+-11 December 2026
+```
