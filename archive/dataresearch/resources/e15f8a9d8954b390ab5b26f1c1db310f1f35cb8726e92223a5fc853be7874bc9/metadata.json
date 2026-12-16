@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation/early-interventions-and-high-volume-cohorts/cognitive-remediation-evidence-snapshot",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-15T13:58:09Z",
+  "last_changed": "2026-12-16T08:36:03Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation%2Fearly-interventions-and-high-volume-cohorts%2Fcognitive-remediation-evidence-snapshot",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -147,7 +147,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 04:26:14 GMT"
   },
-  "sha256": "019bbef0d714a350f99f516ff5d552f3da4c927fb4075d84d24b8ebb874ebeb8",
+  "sha256": "fb7683008e04dc4d3984f0417b720f65fbe0678b887db3f9604ce40fe02ce1cc",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/research-and-evaluation/early-interventions-and-high-volume-cohorts/cognitive-remediation-evidence-snapshot"
 }

@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-15T13:58:09Z",
+  "last_changed": "2026-12-16T08:36:03Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -154,7 +154,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 03:12:31 GMT"
   },
-  "sha256": "fef3dca1de04cb83c92e953ecb9d6d800760a47e625cb3cd447373a7a236a919",
+  "sha256": "90c48bd93175629c7be2c5e0d0c688a27654ab5157819db50158e9c8377dbb13",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/research-and-evaluation"
 }

@@ -1,5 +1,5 @@
 {
-  "bytes": 63713,
+  "bytes": 63712,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/e6172905fb1201e6fdf56a4c05a28452d1705fb65ef126a0320c9e746e9a9c92",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses/participant-dashboards/stroke",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-15T13:58:09Z",
+  "last_changed": "2026-12-16T08:36:03Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses%2Fparticipant-dashboards%2Fstroke",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -178,7 +178,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 07:53:02 GMT"
   },
-  "sha256": "626df033f04b990613b15beb01487a482d09cb908048b3e6c3289459f533dcec",
+  "sha256": "e9b6b8184e47e44334b4fd9403f4d2771a4926e9fbf8942f99f534b6b860dfc2",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/participant-dashboards/stroke"
 }

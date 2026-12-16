@@ -1,5 +1,5 @@
 {
-  "bytes": 60333,
+  "bytes": 60334,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/2db363f54c54e535b7110f6e486611ad498b40a77c81dc0b2a66767825ae1218",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation/improving-outcomes-participants/self-management-research",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-15T13:58:09Z",
+  "last_changed": "2026-12-16T08:36:03Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation%2Fimproving-outcomes-participants%2Fself-management-research",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -153,7 +153,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 08:52:59 GMT"
   },
-  "sha256": "3fe465fc0e02e504d57859c2cc4416ca33a831fdf3a414a69811a0316d750953",
+  "sha256": "f4921365e7881626af103e63723e795a36f4525991eaaf3ab256e090b8bb3259",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/research-and-evaluation/improving-outcomes-participants/self-management-research"
 }
