@@ -856,3 +856,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  We’re making a real difference in the lives of Australians.
  We help people with disability have greater choice and control over how they want to live their life. We put the participant at the centre of everything we do.
 ```
+
+## 2026-12-16T23:06:31Z — changed
+
+- Previous SHA-256: `d5062bef4f1b4cf381d8ae23625624bab32db3fc401169f638cc2d5364dbc50e`
+- New SHA-256: `be6a2e89b92d374d657edbf7e02ec61271ee4df71160b56eda4cdab25af067af`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.
