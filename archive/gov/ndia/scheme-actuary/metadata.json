@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-15T13:02:32Z",
+  "checked_at": "2026-12-16T07:48:32Z",
   "id": "ndia-scheme-actuary",
-  "sha256": "47903851f96103775e8dc0789d912fa83792bdba8ff64d80fc76df6d116a7cdf",
+  "sha256": "e82c564a992d8aceae0b1478ded45a8555664272933156e0e58f3b794786c45a",
   "snapshot_note": "SHA-256 is calculated before credential redaction.",
   "snapshot_redactions": [],
   "title": "National Disability Insurance Scheme Actuary",

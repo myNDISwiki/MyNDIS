@@ -1898,3 +1898,24 @@ Page bytes changed, but no visible-text change was detected.
  We are updating information on this website to reflect
  new NDIS legislation
 ```
+
+## 2026-12-16T07:48:32Z — changed
+
+- Previous SHA-256: `47903851f96103775e8dc0789d912fa83792bdba8ff64d80fc76df6d116a7cdf`
+- New SHA-256: `e82c564a992d8aceae0b1478ded45a8555664272933156e0e58f3b794786c45a`
+- Visible text lines added: 1
+- Visible text lines removed: 1
+
+```diff
+--- before
++++ after
+@@ -2,7 +2,7 @@
+ Skip to main content
+ Skip to main navigation
+ Welcome to the new NDIS website
+-15/12/2026, 03:40
++16/12/2026, 09:46
+ Notice
+ We are updating information on this website to reflect
+ new NDIS legislation
+```
