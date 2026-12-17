@@ -1697,3 +1697,50 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-17T20:36:53Z — changed
+
+- Previous SHA-256: `7fdcbb76117de23088e02fd99db8c6991785cf7190344692098afb8c8bab5783`
+- New SHA-256: `f9efc981773a35a49d9852d5babb3ba7e2275502a4cf475fb3847c69876e0436`
+- Visible text lines added: 10
+- Visible text lines removed: 12
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -31,22 +31,20 @@
+ Learn more
+ Latest news
+ Category
++Media release from the Minister
++Phoenixing crackdown and payment controls keep crooks from the NDIS
++Date
++17 December 2026
++Category
++Media release
++NDIS safeguards protect participants as offender jailed
++Date
++16 December 2026
++Category
+ News
+ Changes to NDIS pricing
+ Date
+ 11 December 2026
+-Category
+-Media release
+-Media release from the Minister
+-NDIS price cap and plan pause
+-Date
+-11 December 2026
+-Category
+-Media release
+-Media release from the Minister
+-Pricing changes to improve quality and accountability in the NDIS
+-Date
+-4 December 2026
+ Read more news
+ Participant experiences
+ Proud gay man and NDIS participant Andy is breaking down barriers around access and inclusion in the queer community and is enjoying a life he chooses to live.
+```

@@ -1114,3 +1114,35 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-17T20:36:53Z — changed
+
+- Previous SHA-256: `7a3770f5925a1babadea3247960a70e71c7814fe2b78fc3d9aaaddf302a6668d`
+- New SHA-256: `15c0629c8f35a323aa436dc4140336ce6bfe943ec9d80852a4eda07093958d43`
+- Visible text lines added: 1
+- Visible text lines removed: 3
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -114,7 +114,7 @@
+ Creating your plan
+ (PDF 664KB)
+ Creating your plan
+-(DOCX 444KB)
++(DOC 153KB)
+ Your plan
+ Your plan
+ (PDF 743KB)
+@@ -178,8 +178,6 @@
+ Social and recreational supports
+ Social and recreation supports
+ (PDF 190KB)
+-Social and recreation supports
+-(DOCX 65KB)
+ Work and study supports
+ Work and study supports
+ (PDF 273KB)
+```

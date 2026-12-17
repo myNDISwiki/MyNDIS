@@ -869,3 +869,29 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-17T20:36:53Z — changed
+
+- Previous SHA-256: `9a14e93a178fc83fad0e29426be81857795bd1b6fd53a7d9616274c340755a66`
+- New SHA-256: `50b459bf4a70064ac307acaeef04f33ea8b9ac38d670f558985ae27cf338ddf5`
+- Visible text lines added: 5
+- Visible text lines removed: 0
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -80,6 +80,11 @@
+ Mr Keys previously served on the ACT Disability Reference Group and the ACT NDIS Expert Panel, advising on disability policy and the implementation of the NDIS in the ACT. He also chaired Special Olympics ACT and Region.
+ He is the co-founder and Executive Chair of Aspen Medical, an Australian healthcare services company operating internationally. He has experience in corporate governance, financial oversight and large-scale healthcare service delivery.
+ Mr Keys was appointed an Officer of the Order of Australia in 2017 for distinguished service to the ACT community through disability support programs and to business and commerce through his advocacy for corporate social responsibility. He was the 2015 ACT Australian of the Year.
++Dr Kim Isaacs
++Dr Kim Isaacs is a Yawuru, Karajarri and Noongar woman with extensive experience as a General Practitioner in Aboriginal primary health care and rural and remote medicine. She has worked across remote Kimberley communities and held senior leadership roles within Aboriginal Community Controlled Health Services. Throughout her career, she has led multidisciplinary clinical services and medical workforces, secured government and philanthropic funding, and driven system-level reforms to improve health and wellbeing outcomes for Aboriginal children, young people, families and communities.
++Dr Isaacs served for six years as an inaugural ministerially appointed Board Member of the WA Country Health Service, Australia's largest country health system. She continues to work within the Aboriginal Community Controlled Health sector, a field she is deeply passionate about, with a particular interest in Aboriginal child development and strengthening models of care for vulnerable children, young people and their families.
++Alongside her clinical and leadership roles, Dr Isaacs is committed to medical education and workforce development. As an Aboriginal and Torres Strait Islander Health Medical Educator with the Royal Australian College of General Practitioners (RACGP) and Joint Colleges Training Services (JCTS), she teaches and mentors medical students, GP Registrars and  GP Supervisors. She is passionate about supporting the next generation of medical students and doctors through education, mentorship and Fellowship training, while helping to build a culturally safe and responsive health workforce.
++Dr Isaacs' contributions to health care, leadership and medical education have been recognised through several awards, including the 2020 Rural Health West Award for Clinical Leadership and the 2026 RACGP Aunty Val Dahlstrom Award for Aboriginal Health Excellence.
+ Main navigation sidebar
+ About
+ About the NDIA
+```

@@ -2842,3 +2842,50 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-17T20:36:53Z — changed
+
+- Previous SHA-256: `d15e5d77693266c866557976a685c655fb7c35ea4e698f567c50ad5aa13c0d84`
+- New SHA-256: `e99b065e73bc6bec32d0e9dd1eff027b2f05da0ed6393a8591dd36a363bfa00f`
+- Visible text lines added: 0
+- Visible text lines removed: 17
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -12,8 +12,6 @@
+ To filter, select an option and press the Apply button. Page will reload automatically.
+ Event Category
+ Community Engagement
+-(3)
+-Online Event
+ (1)
+ Event State or Territory
+ SA
+@@ -21,23 +19,8 @@
+ Event date
+ March 2027
+ (1)
+-December 2026
+-(2)
+ Search
+ Search
+-Category
+-Community Engagement
+-Online Event
+-Understanding the NDIS Webinar Series: NDIS Early childhood approach
+-Join us to learn more about the NDIS early childhood approach and how early connections can help children and families find the right support.
+-Event Date
+-Tuesday, 15 December 2026
+-Category
+-Community Engagement
+-An overview of changes to the NDIS laws
+-The NDIA is hosting a series of webinars to provide detailed information about changes introduced through the National Disability Insurance Scheme Amendment (Securing the NDIS for Future Generations) Bill 2026.
+-Event Date
+-Wednesday, 16 December 2026
+ Category
+ Community Engagement
+ NDIS Community Forum in Mt Gambier
+```

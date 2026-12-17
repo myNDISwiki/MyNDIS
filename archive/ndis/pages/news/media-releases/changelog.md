@@ -1460,3 +1460,53 @@ The page bytes changed, but no visible main-content wording change was detected.
  1
  2
 ```
+
+## 2026-12-17T20:36:53Z — changed
+
+- Previous SHA-256: `2b482b92d1641d0eba491c1cc43adb04218df396e088418a86a04761f0048141`
+- New SHA-256: `8c8268b823b40b6c0da513ab1588e94eedde8a74de3ca391bcfe32fa3589c584`
+- Visible text lines added: 7
+- Visible text lines removed: 8
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -21,7 +21,7 @@
+ NT
+ (1)
+ December 2026
+-(4)
++(5)
+ November 2026
+ (3)
+ October 2026
+@@ -111,6 +111,12 @@
+ Search
+ Search
+ Category
++Media release from the Minister
++Phoenixing crackdown and payment controls keep crooks from the NDIS
++The Australian Government is running a fine-tooth comb over the sale of registered NDIS businesses and dormant companies, to keep criminals locked out of the Scheme.
++Date
++17 December 2026
++Category
+ Media release
+ NDIS safeguards protect participants as offender jailed
+ A Victorian man was jailed today for exploiting the NDIS provider payment system, with stronger safeguards now preventing this type of fraud.
+@@ -143,13 +149,6 @@
+ Stronger controls are making it harder to defraud the NDIS, with a Sydney man jailed last week.
+ Date
+ 23 November 2026
+-Category
+-Media release
+-Media release from the Minister
+-Work starts on commissioning NDIS plan management services
+-The Australian Government is charging ahead with strengthening the integrity of the National Disability Insurance Scheme (NDIS), with work beginning to commission plan management services by establishing a new Plan Management Panel.
+-Date
+-19 November 2026
+ Pagination
+ 1
+ 2
+```

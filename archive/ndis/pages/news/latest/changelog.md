@@ -2960,3 +2960,82 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-17T20:36:53Z — changed
+
+- Previous SHA-256: `a6a2a8d4a4374721baae01a407f85461d479cb9f7ba7cdb348167d195146b20f`
+- New SHA-256: `786a8d3f3efb3d566e249eb01dd8d0fbecbf2c4067eecfd59e3b514a97983870`
+- Visible text lines added: 16
+- Visible text lines removed: 17
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -48,9 +48,9 @@
+ Provider news
+ (4)
+ Media release
+-(70)
++(71)
+ Media release from the Minister
+-(98)
++(99)
+ News - housing
+ (2)
+ Media statements
+@@ -78,11 +78,11 @@
+ (29)
+ News date
+ December 2026
+-(6)
++(8)
+ November 2026
+ (14)
+ October 2026
+-(15)
++(16)
+ September 2026
+ (14)
+ August 2026
+@@ -364,6 +364,18 @@
+ Search
+ Search
+ Category
++Media release from the Minister
++Phoenixing crackdown and payment controls keep crooks from the NDIS
++The Australian Government is running a fine-tooth comb over the sale of registered NDIS businesses and dormant companies, to keep criminals locked out of the Scheme.
++Date
++17 December 2026
++Category
++Media release
++NDIS safeguards protect participants as offender jailed
++A Victorian man was jailed today for exploiting the NDIS provider payment system, with stronger safeguards now preventing this type of fraud.
++Date
++16 December 2026
++Category
+ News
+ Changes to NDIS pricing
+ The Australian Government has announced that it will pause increases to NDIS price caps and indexation of participant plans for one year.
+@@ -389,19 +401,6 @@
+ There are upcoming multi-system updates. Planned outages allow us to update and improve our systems.
+ Date
+ 3 December 2026
+-Category
+-Media release
+-Media release from the Minister
+-NDIS claiming rules tightened to protect participants from bad actors
+-The Australian Government is slashing the timeframe for making an NDIS claim, cracking down on fraudulent attempts to drain NDIS participant plans.
+-Date
+-3 December 2026
+-Category
+-News
+-New pricing schedule – effective 1 December 2026
+-The updated pricing schedule includes price changes as part of the Fair Work Commission’s Gender-Based Undervaluation Priority Awards Review.
+-Date
+-1 December 2026
+ Pagination
+ 1
+ 2
+```

@@ -824,3 +824,25 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-17T20:36:53Z — changed
+
+- Previous SHA-256: `42f54988a10487f25f5921f87ae34d322cbdb4ca19136bd04bafd2e1281b2fbf`
+- New SHA-256: `988444ff1621a704c1acfd130967223e127bdee59a66650fe837aad600bdc70e`
+- Visible text lines added: 1
+- Visible text lines removed: 0
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -55,6 +55,7 @@
+ Dr Richard Fejo
+ Dr Rhonda Galbally AC
+ Dr Graeme Innes AM
++Dr Kim Isaacs
+ Mr Glenn Keys AO
+ Ms Estelle Pearson
+ Ms Leah van Poppel
+```

@@ -1690,3 +1690,72 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-17T20:36:53Z — changed
+
+- Previous SHA-256: `997a8f11008eb826d9c77f3cc1acbc5e542b51dd0e3e4f83034624f6957d6cce`
+- New SHA-256: `bc266c3d6fbc8a4e7bbb191ff1b45e4d436414e77f31238c5f2bcf8c60e1892e`
+- Visible text lines added: 34
+- Visible text lines removed: 0
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -636,6 +636,15 @@
+ [email protected]
+ Web:
+ www.purpleapple.au
++Ji Jeong Woo
++SDA00190
++Vista Access Architects
++Mobile:
++0477 290 971
++Email:
++[email protected]
++Web:
++https://www.accessarchitects.com.au
+ Northern Territory (NT)
+ Christopher Lovewell
+ SDA00075
+@@ -866,6 +875,13 @@
+ Web
+ :
+ https://
++[email protected]
++David Watson
++SDA00072
++Claddagh
++Mobile:
++0432 715 224
++Email:
+ [email protected]
+ John Moore
+ SDA00076
+@@ -1639,6 +1655,24 @@
+ Web
+ :
+ www.bsabs.com.au
++Sally Kais Jacob
++SDA00188
++Sally Kais Jacob
++Mobile:
++0448 470 420
++Email:
++[email protected]
++Samuel Dikstein
++SDA00189
++Philip Chun Accessibility
++Mobile:
++0401 582 836
++Phone:
++03 9662 2200
++Email:
++[email protected]
++Web:
++https://philipchun.com/
+ Western Australia
+ Lauren Hart
+ SDA00010
+```

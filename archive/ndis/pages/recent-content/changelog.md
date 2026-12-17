@@ -2958,3 +2958,61 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-17T20:36:53Z — changed
+
+- Previous SHA-256: `2bf10c0515eb0811dfdcb0537e341c8d71256fcb2b178d2d20634e934308839b`
+- New SHA-256: `e21ed1c7a8025e4b3209b864432ec1fbce84d33ca2d05b073f86ffad279d1a3f`
+- Visible text lines added: 20
+- Visible text lines removed: 20
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -5,23 +5,23 @@
+ Save page as PDF
+ Page title
+ Updated
+-Legal matters
+-15 December 2026
+-Disaster and emergency information
+-15 December 2026
+-Local Area Coordinator (LAC) partner, Cessnock, 2325
+-15 December 2026
+-Find specialist disability accommodation (SDA)
+-15 December 2026
+-Quarterly Reports
+-15 December 2026
+-Annual Financial Sustainability Reports
+-14 December 2026
+-Changes to NDIS pricing
+-11 December 2026
+-CALD Expert Advisory Group
+-11 December 2026
+-What are the NDIS pricing arrangements
+-11 December 2026
+-Pricing arrangements
+-11 December 2026
++Our guidelines
++17 December 2026
++Local Area Coordinator (LAC) partner, Leura, 2780
++17 December 2026
++Local Area Coordinator (LAC) partner, Windsor, 2756
++17 December 2026
++Local Area Coordinator (LAC) partner, Lithgow, 2790
++17 December 2026
++National Disability Insurance Scheme (NDIS), Katherine, 0850
++17 December 2026
++National Disability Insurance Scheme (NDIS), Alice Springs, 0870
++17 December 2026
++Phoenixing crackdown and payment controls keep crooks from the NDIS
++17 December 2026
++Local Area Coordinator (LAC) partner, Wollongong, 2500
++17 December 2026
++Board of the National Disability Insurance Agency
++17 December 2026
++Board profiles
++17 December 2026
+```
