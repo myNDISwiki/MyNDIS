@@ -1,5 +1,5 @@
 {
-  "bytes": 4051,
+  "bytes": 4050,
   "content_type": "application/pdf",
   "directory": "resources/6c981009e28500035ee4a6dbb0003ec8571af8cd51e548f3ac189843d2e699a5",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4052",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-16T08:36:03Z",
+  "last_changed": "2026-12-17T00:05:59Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Evidence snapshot on the effects of psychological interventions for mood in people living with multiple sclerosis.pdf\""
   },
-  "sha256": "34f8090ff2cdff318909e50df95c79043e7c28f56c0ae3ba5045dae2b8b1440a",
+  "sha256": "09151fb33e67baca43fa62806d01c640b11bf584398f7f8024a8651eaad56077",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4052"
 }

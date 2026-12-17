@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses/market-monitoring/market-monitoring-wa",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-16T08:36:03Z",
+  "last_changed": "2026-12-17T00:05:59Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses%2Fmarket-monitoring%2Fmarket-monitoring-wa",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -277,7 +277,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 12:08:25 GMT"
   },
-  "sha256": "9766f58295b8fdb65bf9ed6de81b58bdfb75b7ff7948891c12aea4dd56fd8d7d",
+  "sha256": "bc6cdc32dc43bafffb61d7d05d701af58110220c9f4700b52ea927f09a49e1f7",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/market-monitoring/market-monitoring-wa"
 }

@@ -1,5 +1,5 @@
 {
-  "bytes": 3113,
+  "bytes": 3114,
   "content_type": "application/pdf",
   "directory": "resources/90911eda650e9a4e47032986b144f77c63b3dd537fe06de71bf48593e979de88",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4043",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-16T08:36:03Z",
+  "last_changed": "2026-12-17T00:05:59Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Support coordination and LAC models to best implement plans.pdf\""
   },
-  "sha256": "86664d687c662293e52b8cdc2dc4b7740b4ca4c6c838594a4a28f71a64e8314c",
+  "sha256": "68517e2ad454e7f0b23e8759884517e1dd3366ba8d969ae833b4054900f090ce",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4043"
 }

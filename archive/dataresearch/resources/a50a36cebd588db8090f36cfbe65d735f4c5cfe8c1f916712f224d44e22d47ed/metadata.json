@@ -1,5 +1,5 @@
 {
-  "bytes": 5247,
+  "bytes": 5246,
   "content_type": "application/pdf",
   "directory": "resources/a50a36cebd588db8090f36cfbe65d735f4c5cfe8c1f916712f224d44e22d47ed",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4048",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-16T08:36:03Z",
+  "last_changed": "2026-12-17T00:05:59Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Measure of wellbeing for people with disability.pdf\""
   },
-  "sha256": "756cb1bca48df11ee9ad935dadedc62a1fe5e984b2d132a83134cb96a2057df9",
+  "sha256": "ca5aafed8531055c4846a1ff4715c1227e366ba427603873261e492d32770c80",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4048"
 }

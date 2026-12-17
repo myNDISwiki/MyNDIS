@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/3932",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-16T08:36:03Z",
+  "last_changed": "2026-12-17T00:05:59Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Market monitoring  WA.pdf\""
   },
-  "sha256": "f08c1357d7ec69d9c8d9ae76e6a610ef9fbc207eb35e80ddb40b5873a38ccf55",
+  "sha256": "90b6a72d91f6b7b16df7a0731e37fac1dd4c10b95558e84ec43e4bf596b1e42c",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/3932"
 }
