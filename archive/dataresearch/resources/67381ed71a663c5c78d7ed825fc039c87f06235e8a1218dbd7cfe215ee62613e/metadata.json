@@ -1,5 +1,5 @@
 {
-  "bytes": 71059,
+  "bytes": 71060,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/67381ed71a663c5c78d7ed825fc039c87f06235e8a1218dbd7cfe215ee62613e",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation/early-interventions-and-high-volume-cohorts/evidence-review-early-interventions-children-autism/teacch-interventions",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-17T00:05:59Z",
+  "last_changed": "2026-12-17T22:06:27Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation%2Fearly-interventions-and-high-volume-cohorts%2Fevidence-review-early-interventions-children-autism%2Fteacch-interventions",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -158,7 +158,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 03:01:38 GMT"
   },
-  "sha256": "e95cd61952921861a77048ce5974bfc225f751aeb8961f03160d32d078d3a8e6",
+  "sha256": "417ea1bf70b5638990401ff869026488988df27bb5aa14c31aba65fbc64c99a7",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/research-and-evaluation/early-interventions-and-high-volume-cohorts/evidence-review-early-interventions-children-autism/teacch-interventions"
 }
