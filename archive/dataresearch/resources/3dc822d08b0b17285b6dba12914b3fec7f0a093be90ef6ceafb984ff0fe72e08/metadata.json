@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses/market-monitoring/market-monitoring-nsw",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-17T22:06:27Z",
+  "last_changed": "2026-12-18T22:01:13Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses%2Fmarket-monitoring%2Fmarket-monitoring-nsw",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -326,7 +326,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 06:22:14 GMT"
   },
-  "sha256": "c79503c715d4c4830ce8a1bfb23173cbad2ea1718bedc69064e13613292d894c",
+  "sha256": "8378904432a0fe2b5238b8250d01fd60bd0fcf749af836eae6f87573e40d354c",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/market-monitoring/market-monitoring-nsw"
 }

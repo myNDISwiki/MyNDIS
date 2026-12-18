@@ -1,5 +1,5 @@
 {
-  "bytes": 59914,
+  "bytes": 59913,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/9490c9d7ba5f6e35a5d8d697e6820548dc5bdd6276467f6bacfda60836c9d1a4",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation/evidence-helps-us-improve-ndis/justice-advisory-panel-advice",
   "first_seen": "2026-10-28T22:37:08Z",
   "kind": "page",
-  "last_changed": "2026-12-17T22:06:27Z",
+  "last_changed": "2026-12-18T22:01:13Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation%2Fevidence-helps-us-improve-ndis%2Fjustice-advisory-panel-advice",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -152,7 +152,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 05:18:30 GMT"
   },
-  "sha256": "e3b6529ea6297a99608ad42c58b64fb3351962d0effba51249dce6bc67cfd560",
+  "sha256": "c51875bed5c1a6cf3a0d7a1cd9ed5c24ef37c316fc33aeff986b73b351c76e8e",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/research-and-evaluation/evidence-helps-us-improve-ndis/justice-advisory-panel-advice"
 }

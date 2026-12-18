@@ -1,5 +1,5 @@
 {
-  "bytes": 70163,
+  "bytes": 70162,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/e2177832197364aacbf40cad070b04d1e8d86f199f96bbf9fb2ab2718e509b9d",
   "embeds": [
@@ -17,7 +17,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation/improving-outcomes-participants/social-inclusion-and-community-access-research",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-17T22:06:27Z",
+  "last_changed": "2026-12-18T22:01:13Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation%2Fimproving-outcomes-participants%2Fsocial-inclusion-and-community-access-research",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -175,7 +175,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 04:10:52 GMT"
   },
-  "sha256": "e5beffd346a8ad0ed68665fcf564ab5cc0b5cc3252045b1563043c68262c1319",
+  "sha256": "438beaecfeb8e5937ec28d19eb7065a7772aae27c71c03a0c96ca67172b42cb6",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/research-and-evaluation/improving-outcomes-participants/social-inclusion-and-community-access-research"
 }

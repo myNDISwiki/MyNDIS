@@ -1,5 +1,5 @@
 {
-  "bytes": 60070,
+  "bytes": 60071,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/04c5ab1716a4565854699af35274f646dea1d57f8e73ad59db3cefe5c915f505",
   "embeds": [
@@ -13,7 +13,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation/market-stewardship-and-employment/employment-research",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-17T22:06:27Z",
+  "last_changed": "2026-12-18T22:01:13Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation%2Fmarket-stewardship-and-employment%2Femployment-research",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -155,7 +155,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 06:16:33 GMT"
   },
-  "sha256": "6d144888edcb0868164a6cae11e7533278a98fba5fc19c2643c0fa25f25c2a13",
+  "sha256": "e8e04daf165bce510ef644c6a8d174fe65601bca01da37604385cdf8d1fc8721",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/research-and-evaluation/market-stewardship-and-employment/employment-research"
 }

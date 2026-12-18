@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T20:51:59Z",
+  "generated_at": "2026-12-18T22:48:51Z",
   "domains": [
     {
       "id": "dataresearch",
       "name": "NDIS data and research",
       "status": "partial",
-      "last_checked": "2026-12-17T22:06:27Z",
+      "last_checked": "2026-12-18T22:01:13Z",
       "tracked_pages": 131,
       "registry": "../dataresearch/manifest.json",
       "latest": "../dataresearch/latest-run.json",

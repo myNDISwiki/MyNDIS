@@ -1,5 +1,5 @@
 {
-  "bytes": 6097,
+  "bytes": 6096,
   "content_type": "application/pdf",
   "directory": "resources/664f3dcfbcc56da61f821d371654fa870431c4d5297cdcc64af384e194d6a52f",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4014",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-17T22:06:27Z",
+  "last_changed": "2026-12-18T22:01:13Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Research webinars.pdf\""
   },
-  "sha256": "f3e9c61c301989b6ad91f3eb980bf2466e9c21a96d7f42867ef53cb6bbd547e9",
+  "sha256": "6f9e4eed7b408702f2b18f2e12852973d835c0bb4923dcb38e4f548da397222b",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4014"
 }
