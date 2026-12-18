@@ -894,3 +894,29 @@ The page bytes changed, but no visible main-content wording change was detected.
 - Visible text lines removed: 0
 
 The page bytes changed, but no visible main-content wording change was detected.
+
+## 2026-12-18T20:34:20Z — changed
+
+- Previous SHA-256: `ed5f3b489804d2be7239f9d8346ebdcc5f446f8bd37e4f6aa04b028927d0ca93`
+- New SHA-256: `26bb2ed1e2a3fe9e40cb0fdc6b8758e78efd95061d34145a14dcccf7e90b523c`
+- Visible text lines added: 5
+- Visible text lines removed: 0
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -34,6 +34,11 @@
+ (DOCX 43KB)
+ Easy Read -LGBTIQA+ Strategy-2026-2030
+ (PDF 8.9MB)
++Video
++Learn more about the LGBTIQA+ Strategy in our Auslan video:
++Transcript for '
++LGBTIQA+ Strategy 2026-30
++'
+ Main navigation sidebar
+ Strategies
+ Artificial intelligence (AI)
+```

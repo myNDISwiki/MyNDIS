@@ -1146,3 +1146,26 @@ The page bytes changed, but no visible main-content wording change was detected.
  Work and study supports
  (PDF 273KB)
 ```
+
+## 2026-12-18T20:34:20Z — changed
+
+- Previous SHA-256: `15c0629c8f35a323aa436dc4140336ce6bfe943ec9d80852a4eda07093958d43`
+- New SHA-256: `71f320e6b8e5e14fa92aea8ad027e0e12b1bb5709d7ab38273677cd31905e06c`
+- Visible text lines added: 2
+- Visible text lines removed: 0
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -178,6 +178,8 @@
+ Social and recreational supports
+ Social and recreation supports
+ (PDF 190KB)
++Social and recreation supports
++(PDF 190KB)
+ Work and study supports
+ Work and study supports
+ (PDF 273KB)
+```

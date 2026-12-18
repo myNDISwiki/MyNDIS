@@ -2889,3 +2889,12 @@ The page bytes changed, but no visible main-content wording change was detected.
  Community Engagement
  NDIS Community Forum in Mt Gambier
 ```
+
+## 2026-12-18T20:34:20Z — changed
+
+- Previous SHA-256: `e99b065e73bc6bec32d0e9dd1eff027b2f05da0ed6393a8591dd36a363bfa00f`
+- New SHA-256: `143fe3f5591498fd963d1fe30582e315c1d7f80f4e571a09651e49f5fb38140c`
+- Visible text lines added: 0
+- Visible text lines removed: 0
+
+The page bytes changed, but no visible main-content wording change was detected.

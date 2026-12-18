@@ -3016,3 +3016,40 @@ The page bytes changed, but no visible main-content wording change was detected.
 +Board profiles
 +17 December 2026
 ```
+
+## 2026-12-18T20:34:20Z — changed
+
+- Previous SHA-256: `e21ed1c7a8025e4b3209b864432ec1fbce84d33ca2d05b073f86ffad279d1a3f`
+- New SHA-256: `5c3832d0c004a9d298c9fa1db65379a454a981e4f259a570a750f91a3cf939f5`
+- Visible text lines added: 6
+- Visible text lines removed: 6
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -5,6 +5,12 @@
+ Save page as PDF
+ Page title
+ Updated
++Board of the National Disability Insurance Agency
++18 December 2026
++Board profiles
++18 December 2026
++LGBTIQA+ Strategy
++18 December 2026
+ Our guidelines
+ 17 December 2026
+ Local Area Coordinator (LAC) partner, Leura, 2780
+@@ -19,9 +25,3 @@
+ 17 December 2026
+ Phoenixing crackdown and payment controls keep crooks from the NDIS
+ 17 December 2026
+-Local Area Coordinator (LAC) partner, Wollongong, 2500
+-17 December 2026
+-Board of the National Disability Insurance Agency
+-17 December 2026
+-Board profiles
+-17 December 2026
+```

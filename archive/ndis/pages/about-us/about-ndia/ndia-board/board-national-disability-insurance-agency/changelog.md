@@ -846,3 +846,29 @@ The page bytes changed, but no visible main-content wording change was detected.
  Ms Estelle Pearson
  Ms Leah van Poppel
 ```
+
+## 2026-12-18T20:34:20Z — changed
+
+- Previous SHA-256: `988444ff1621a704c1acfd130967223e127bdee59a66650fe837aad600bdc70e`
+- New SHA-256: `d66368a43be54130d3fdbf6b103ae6be9d07c78b75af47d097137f485de6b800`
+- Visible text lines added: 1
+- Visible text lines removed: 2
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -51,10 +51,9 @@
+ The Agency maintains a list of the Board’s statutory obligations and provides this to the Board to support annual compliance attestations.
+ Board members of the NDIA
+ Current members of the NDIA Board are:
+-Mr Kurt Fearnley AO (Chair)
++Dr Graeme Innes AM (Chair)
+ Dr Richard Fejo
+ Dr Rhonda Galbally AC
+-Dr Graeme Innes AM
+ Dr Kim Isaacs
+ Mr Glenn Keys AO
+ Ms Estelle Pearson
+```

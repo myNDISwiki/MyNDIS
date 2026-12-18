@@ -895,3 +895,82 @@ The page bytes changed, but no visible main-content wording change was detected.
  About
  About the NDIA
 ```
+
+## 2026-12-18T20:34:20Z — changed
+
+- Previous SHA-256: `50b459bf4a70064ac307acaeef04f33ea8b9ac38d670f558985ae27cf338ddf5`
+- New SHA-256: `30f036593db7eef7c4286d35fa060e4dcf2339cc1cf440877e40f7438c3b3714`
+- Visible text lines added: 10
+- Visible text lines removed: 19
+
+### Language change
+
+```diff
+--- before
++++ after
+@@ -6,22 +6,11 @@
+ Listen
+ Print this page
+ Save page as PDF
+-Mr Kurt Fearnley AO
+-Mr Kurt Fearnley AO is an experienced government and non-government director and five-time Australian Paralympian.
+-He is a current Board Commissioner of the Australian Sports Commission and Board Director of the Brisbane 2032 Olympic and Paralympic Organising Committee.
+-He is a former member of the boards of several organisations including Paralympics Australia, Life Without Barriers, Australian Volunteers International and the Newcastle Permanent Charitable Foundation.
+-He was a member of the inaugural NDIS Independent Advisory Council, Vice Chairperson of the International Paralympic Committee Athletes’ Council, carried out a number of roles for the Gold Coast 2018 Commonwealth Games Organising Committee, and was Co-Captain of the Australian Paralympic Team at the Rio 2016 Paralympics.
+-Mr Fearnley was awarded an Officer of the Order of Australia (AO) in the General Division in 2018 for his distinguished service to people with a disability, as a supporter of, and fundraiser for, indigenous athletics and charitable organisations, and as a Paralympic Athlete.
+-He was the 2019 NSW Australian of the Year and was awarded an Honorary Doctorate from Griffith University for his contribution to sport and disability advocacy.
+-He is a high-school teacher, television presenter, podcaster and broadcaster, and former professional wheelchair athlete.
+-Qualifications: Bachelor of Education and Bachelor of Human Movement, Charles Sturt University.
+-Member: Sustainability Committee and People and Outcomes Committee.
+ Dr Graeme Innes AM
+ Dr Graeme Innes AM is a lawyer, author, and company director who was Australia's Disability Discrimination Commissioner for 9 years.
+ Dr Innes has been a human rights practitioner for more than 30 years and has been responsible for issues relating to disability, race and human rights.
+ Dr Innes was made a Member of the Order of Australia (AM) for his work on the development of the Disability Discrimination Act, was a finalist for Australian of the Year. On the international stage, he was a member of the Australian delegation that participated in negotiating the UN Convention on the Rights of People with Disabilities.
+ Dr Innes led the merger of 4 blindness agencies to form Vision Australia and chaired the board of that agency. He is Chancellor of Central Queensland University and a Director of the State Insurance Regulatory Authority, regulating workers’ compensation and motor vehicle accident insurance in NSW. His autobiography ‘Finding A Way’ achieved popular acclaim in 2016.
+-Chair: Audit and Risk Committee.
+ Ms Estelle Pearson
+ Ms Estelle Pearson has extensive experience in the insurance and injury compensation sector having worked as an actuary and consultant in this sector since 1989. She is currently a Director of Finity Consulting Pty Limited, and was previously on the Council of the Actuaries Institute, including a term as President in 2015.
+ Qualifications: BA (Hons) Mathematics, University of Oxford and FIAA.
+@@ -40,12 +29,12 @@
+ In 2022, Richie was awarded an honorary doctorate by Flinders University in recognition of his contribution to education and Indigenous health. Richie is the Senior Elder of Flinders University for South Australia and the three Northern Territory campuses and the Elder in Residence at Brown’s Mart theatre in Darwin.
+ Member: Sustainability Committee and People and Outcomes Committee.
+ Dr Ian Watt AC
+-Dr Ian J Watt AC has had a long career as one of Australia’s most distinguished public servants, with nearly 20 years at the highest levels of the public service.  His most recent and most senior appointment was as Secretary of the Department of the Prime Minister and Cabinet and head of the Australian Public Service, a position he held from late 2011 until the end of 2014.  Prior to that, he was Secretary of the Departments of Defence; Finance; and Communications, Information Technology, and the Arts between 2001 and 2011.  Before that, he was Deputy Secretary of the Department of the Prime Minister and Cabinet.
+-Dr Watt is currently Chair of the International Centre for Democratic Partnerships and Chair of the ADC Advisory Council.  He is also the former Chair of BAE Systems Australia, former Chair of the Australian Governance and Ethical Index Fund Advisory Board, and former Chair of the Smart Infrastructure Facility at the University of Wollongong.  He currently serves on the Boards of the National Disability Insurance Agency, Smartgroup Corporation Ltd and O’Connell Street Associates Pty Ltd.  Dr Watt is also a Member of the Melbourne School of Government Advisory Board at the University of Melbourne, a Fellow of ANZSOG and IPAA, and Senior Adviser to Flagstaff Partners.
+-Dr Watt is a former Director of Citibank Pty Ltd and the Committee for Economic Development of Australia.  He recently retired from the Board of the Grattan Institute and as Chair of the Grattan Public Policy Committee after a decade of service.
+-Dr Watt completed an Independent Review of the Tasmanian State Service in July 2021, the first in several decades.  He recently completed reviews of the Western Australian University System, Services Australia and the NDIA’s Procurement Practices and Policies, and the Department of Home Affairs Capability.
+-Dr Watt was appointed as a Companion of the Order of Australia in 2016.  Dr Watt also holds Honorary Doctorates of Letters from the University of Technology Sydney and from the University of Wollongong.
+-Member: Audit and Risk Committee.
++Dr Ian J Watt AC has had a long career as one of Australia’s most distinguished public servants, with nearly 20 years at the highest levels of the public service. His most recent and most senior appointment was as Secretary of the Department of the Prime Minister and Cabinet and head of the Australian Public Service, a position he held from late 2011 until the end of 2014. Prior to that, he was Secretary of the Departments of Defence; Finance; and Communications, Information Technology, and the Arts between 2001 and 2011. Before that, he was Deputy Secretary of the Department of the Prime Minister and Cabinet.
++Dr Watt is currently Chair of the International Centre for Democratic Partnerships and Chair of the ADC Advisory Council. He is also the former Chair of BAE Systems Australia, former Chair of the Australian Governance and Ethical Index Fund Advisory Board, and former Chair of the Smart Infrastructure Facility at the University of Wollongong. He currently serves on the Boards of the National Disability Insurance Agency, Smartgroup Corporation Ltd and O’Connell Street Associates Pty Ltd. Dr Watt is also a Member of the Melbourne School of Government Advisory Board at the University of Melbourne, a Fellow of ANZSOG and IPAA, and Senior Adviser to Flagstaff Partners.
++Dr Watt is a former Director of Citibank Pty Ltd and the Committee for Economic Development of Australia. He recently retired from the Board of the Grattan Institute and as Chair of the Grattan Public Policy Committee after a decade of service.
++Dr Watt completed an Independent Review of the Tasmanian State Service in July 2021, the first in several decades. He recently completed reviews of the Western Australian University System, Services Australia and the NDIA’s Procurement Practices and Policies, and the Department of Home Affairs Capability.
++Dr Watt was appointed as a Companion of the Order of Australia in 2016. Dr Watt also holds Honorary Doctorates of Letters from the University of Technology Sydney and from the University of Wollongong.
++Chair: Audit and Risk Committee.
+ Mr Nigel Ray PSM
+ Nigel Ray has over 40 years’ experience in public policy and economic analysis. As well as serving as a director of the National Disability Insurance Agency, he is a director of Housing Australia and undertakes advisory work.
+ After a period at the Office of National Assessments, Nigel joined the Australian Treasury in 1988. Since the mid-1990s, he held several senior executive positions, including Deputy Secretary (Fiscal) from 2008 – 2015 and Deputy Secretary (Macroeconomic) from 2015 – 2018, when he was also Australia’s G20 Finance Deputy and a member of the Australian Statistics Advisory Council. Subsequently, Nigel served as an Executive Director of the International Monetary Fund and on the boards of the World Bank Group, representing Australia and 14 other countries.
+@@ -64,7 +53,8 @@
+ Previous non-executive roles include Royal Rehab, University of Sydney Senate, Western Sydney Local Health District, Paraplegic Benefit Fund, Combat Sports Authority and Wheelchair Sports Australia.
+ Previous executive roles include Assistant Commissioner NSW Public Service Commission, Deputy CEO of Jobs for NSW and Acting CEO, NSW Institute of Sport.
+ Jane has degrees in Economics (Honours), Law and a Masters in Public Administration; is a Fellow of the Australian Institute of Company Directors; Fellow of the Governance Institute; an Honorary Fellow of the Institute of Public Administration; and an Honorary Fellow of the University of Sydney.
+-Member: Audit and Risk Committee and People and Outcomes Committee
++Chair: People and Outcomes Committee
++Member: Audit and Risk Committee
+ Dr Rhonda Galbally AC
+ Dr Rhonda Galbally AC has been a CEO, chair and board member for over 30 years across business, the not-for-profit sector, the public sector and philanthropy.
+ As a woman with a lifelong disability, Dr Galbally first began focusing on disability rights and policy in the early 1980s while working at the Victorian Council for Social Services.
+@@ -80,10 +70,11 @@
+ Mr Keys previously served on the ACT Disability Reference Group and the ACT NDIS Expert Panel, advising on disability policy and the implementation of the NDIS in the ACT. He also chaired Special Olympics ACT and Region.
+ He is the co-founder and Executive Chair of Aspen Medical, an Australian healthcare services company operating internationally. He has experience in corporate governance, financial oversight and large-scale healthcare service delivery.
+ Mr Keys was appointed an Officer of the Order of Australia in 2017 for distinguished service to the ACT community through disability support programs and to business and commerce through his advocacy for corporate social responsibility. He was the 2015 ACT Australian of the Year.
++Member: Sustainability Committee
+ Dr Kim Isaacs
+ Dr Kim Isaacs is a Yawuru, Karajarri and Noongar woman with extensive experience as a General Practitioner in Aboriginal primary health care and rural and remote medicine. She has worked across remote Kimberley communities and held senior leadership roles within Aboriginal Community Controlled Health Services. Throughout her career, she has led multidisciplinary clinical services and medical workforces, secured government and philanthropic funding, and driven system-level reforms to improve health and wellbeing outcomes for Aboriginal children, young people, families and communities.
+ Dr Isaacs served for six years as an inaugural ministerially appointed Board Member of the WA Country Health Service, Australia's largest country health system. She continues to work within the Aboriginal Community Controlled Health sector, a field she is deeply passionate about, with a particular interest in Aboriginal child development and strengthening models of care for vulnerable children, young people and their families.
+-Alongside her clinical and leadership roles, Dr Isaacs is committed to medical education and workforce development. As an Aboriginal and Torres Strait Islander Health Medical Educator with the Royal Australian College of General Practitioners (RACGP) and Joint Colleges Training Services (JCTS), she teaches and mentors medical students, GP Registrars and  GP Supervisors. She is passionate about supporting the next generation of medical students and doctors through education, mentorship and Fellowship training, while helping to build a culturally safe and responsive health workforce.
++Alongside her clinical and leadership roles, Dr Isaacs is committed to medical education and workforce development. As an Aboriginal and Torres Strait Islander Health Medical Educator with the Royal Australian College of General Practitioners (RACGP) and Joint Colleges Training Services (JCTS), she teaches and mentors medical students, GP Registrars and GP Supervisors. She is passionate about supporting the next generation of medical students and doctors through education, mentorship and Fellowship training, while helping to build a culturally safe and responsive health workforce.
+ Dr Isaacs' contributions to health care, leadership and medical education have been recognised through several awards, including the 2020 Rural Health West Award for Clinical Leadership and the 2026 RACGP Aunty Val Dahlstrom Award for Aboriginal Health Excellence.
+ Main navigation sidebar
+ About
+```
