@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:34:56Z",
+  "generated_at": "2026-12-18T20:51:59Z",
   "domains": [
     {
       "id": "dataresearch",
@@ -89,13 +89,13 @@
       "id": "reports/engage-ndis",
       "name": "Reports / Engage Ndis",
       "status": "recorded changes",
-      "last_checked": "2026-12-17T20:51:02Z",
+      "last_checked": "2026-12-18T20:51:57Z",
       "tracked_pages": 0,
       "registry": "engage-ndis/change-ledger.csv",
       "latest": "engage-ndis/changes.html",
       "changes": {
         "NEW": 10,
-        "MODIFIED": 904,
+        "MODIFIED": 914,
         "REMOVED": 0
       }
     },
@@ -117,13 +117,13 @@
       "id": "reports/ndia",
       "name": "Reports / Ndia",
       "status": "recorded changes",
-      "last_checked": "2026-12-17T20:51:02Z",
+      "last_checked": "2026-12-18T20:51:57Z",
       "tracked_pages": 0,
       "registry": "ndia/change-ledger.csv",
       "latest": "ndia/changes.html",
       "changes": {
         "NEW": 16,
-        "MODIFIED": 1020,
+        "MODIFIED": 1032,
         "REMOVED": 0
       }
     },
@@ -131,13 +131,13 @@
       "id": "reports/ndis-commission",
       "name": "Reports / Ndis Commission",
       "status": "recorded changes",
-      "last_checked": "2026-12-17T20:51:02Z",
+      "last_checked": "2026-12-18T20:51:57Z",
       "tracked_pages": 0,
       "registry": "ndis-commission/change-ledger.csv",
       "latest": "ndis-commission/changes.html",
       "changes": {
         "NEW": 1,
-        "MODIFIED": 90,
+        "MODIFIED": 91,
         "REMOVED": 0
       }
     },
@@ -145,13 +145,13 @@
       "id": "reports/ndis-review",
       "name": "Reports / Ndis Review",
       "status": "recorded changes",
-      "last_checked": "2026-12-17T20:51:02Z",
+      "last_checked": "2026-12-18T20:51:57Z",
       "tracked_pages": 0,
       "registry": "ndis-review/change-ledger.csv",
       "latest": "ndis-review/changes.html",
       "changes": {
         "NEW": 116,
-        "MODIFIED": 2622,
+        "MODIFIED": 2651,
         "REMOVED": 0
       }
     },
@@ -159,7 +159,7 @@
       "id": "reports/vic-gov",
       "name": "Reports / Vic Gov",
       "status": "recorded changes",
-      "last_checked": "2026-12-18T14:03:12Z",
+      "last_checked": "2026-12-18T20:51:57Z",
       "tracked_pages": 0,
       "registry": "vic-gov/change-ledger.csv",
       "latest": "vic-gov/changes.html",
