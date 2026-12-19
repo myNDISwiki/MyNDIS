@@ -7,20 +7,72 @@
     "https://consultations.health.gov.au/disability-and-carers-group/nfp-ndis-supports/",
     "https://www.health.gov.au/resources/publications/thriving-kids-advisory-group-final-report"
   ],
-  "checked_at": "2026-12-17T21:11:40Z",
+  "checked_at": "2026-12-19T20:15:33Z",
   "status": "partial",
   "fetch_failures": [
-    "https://www.health.gov.au/our-work/ndis-legislation-changes: curl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422",
-    "https://www.health.gov.au/our-work/ndis-legislation-changes/amendments/ndis-amendment-securing-the-ndis-for-future-generations-bill-2026/about-the-changes-to-the-ndis: curl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422",
-    "https://www.health.gov.au/our-work/ndis-legislation-changes/amendments/ndis-amendment-securing-the-ndis-for-future-generations-bill-2026/about-the-changes-to-the-ndis?language=en: curl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422",
-    "https://www.health.gov.au/committees-and-groups/technical-advisory-group-for-ndis-functional-capacity: curl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422",
-    "https://www.health.gov.au/resources/publications/ndis-amendment-securing-the-ndis-for-future-generations-bill-2026-fact-sheet?language=en: curl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422",
-    "https://www.health.gov.au/resources/collections/consultation-on-ndis-supports-rules-2025: curl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422",
-    "https://www.health.gov.au/our-work/ndis-legislation-changes/amendments: curl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422",
-    "https://www.health.gov.au/our-work/ndis-legislation-changes/rules/framework?language=en: curl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422",
-    "https://www.health.gov.au/resources/publications/ndis-new-framework-planning-what-we-heard-summary-report?language=en: curl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422",
-    "https://www.health.gov.au/our-work/ndis-legislation-changes/rules/framework: curl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422",
-    "https://www.health.gov.au/resources/publications/ndis-rules-public-consultation-new-framework-planning-how-feedback-was-actioned?language=en: curl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422\ncurl: (22) The requested URL returned error: 422"
+    "https://www.health.gov.au/our-work/ndis-legislation-changes: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://www.health.gov.au/our-work/ndis-legislation-changes/amendments/ndis-amendment-securing-the-ndis-for-future-generations-bill-2026/about-the-changes-to-the-ndis: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://www.health.gov.au/our-work/ndis-legislation-changes/amendments/ndis-amendment-securing-the-ndis-for-future-generations-bill-2026/about-the-changes-to-the-ndis?language=en: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-access---what-we-heard-report-1.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-access---what-we-heard---summary-report.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/what-we-heard-summary---ndis-access---easy-read.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/what-we-heard-summary---ndis-access---easy-read---word-version.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes---pdf-2.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes---word-1.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-summary---consultation-on-ndis-access-changes-1.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes-easy-read---pdf.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/public-consultation-paper---ndis-access-changes---easy-read---word-version.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/consultation-paper---ndis-supports_final.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/consultation-paper---ndis-supports_final.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/summary-paper---ndis-supports_final.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/summary-paper---ndis-supports_final.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---support-needs-assessment---fact-sheet_updated-20261006-2.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---support-needs-assessment---fact-sheet_updated-20261006-1.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---working-out-a-budget---fact-sheet_final-1.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---working-out-a-budget---fact-sheet_final-1.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---plan-variations-and-reassessments---fact-sheet_final-1.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---plan-variations-and-reassessments---fact-sheet_final-1.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---ndis-supports---fact-sheet_final-2.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/ndis-new-framework-planning---ndis-supports---fact-sheet_final-1.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/summary-paper---ndis-supports---easy-read_final.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/disability-and-carers-group/user_uploads/summary-paper---ndis-supports---easy-read---words-only_final.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://www.health.gov.au/committees-and-groups/technical-advisory-group-for-ndis-functional-capacity: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://www.health.gov.au/resources/publications/ndis-amendment-securing-the-ndis-for-future-generations-bill-2026-fact-sheet?language=en: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://www.health.gov.au/resources/collections/consultation-on-ndis-supports-rules-2025: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://www.health.gov.au/our-work/ndis-legislation-changes/amendments: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://www.health.gov.au/our-work/ndis-legislation-changes/rules/framework?language=en: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://www.health.gov.au/resources/publications/ndis-new-framework-planning-what-we-heard-summary-report?language=en: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://www.health.gov.au/our-work/ndis-legislation-changes/rules/framework: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://www.health.gov.au/resources/publications/ndis-rules-public-consultation-new-framework-planning-how-feedback-was-actioned?language=en: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---full-report---final.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---full-report---final.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---summary---final.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/ndis-rules---public-consultation-on-new-framework-planning---what-we-heard---summary---final.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/nfp-consultation-report-easy-read---v0-3.6.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-1.-preparing-for-a-support-needs-assessment.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-1.-preparing-for-a-support-needs-assessment.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-2-2.-the-support-needs-assessment.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-2-1.-the-support-needs-assessment.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-3.-building-a-plan.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-3.-building-a-plan.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-4.-using-a-plan.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---step-4.-using-a-plan.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---reviews-and-appeals-under-the-new-way-of-planning-.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/fact-sheet---reviews-and-appeals-under-the-new-way-of-planning--1.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/public-consultation-on-nfp---discussion-paper-5.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/public-consultation-on-nfp---discussion-paper-1.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/discussion-paper-on-new-framework-planning--easy-read---pdf-.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/discussion-paper-on-new-framework-planning--text-only-easy-read---word-.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/explanatory-document---notice-of-impairments.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/explanatory-document---notice-of-impairments.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/explanatory-document---transition-to-new-framework-plan-2.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/explanatory-document---transition-to-new-framework-plan-2.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/explanatory-document---new-framework-plan-spending-rules-1.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/explanatory-document---new-framework-plan-spending-rules-1.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/explanatory-document---stated-supports-1.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/explanatory-document---stated-supports-1.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/ndis-new-framework-planning-what-we-heard-summary-report.docx: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401",
+    "https://consultations.health.gov.au/ndis/user_uploads/ndis-new-framework-planning-what-we-heard-summary-report.pdf: curl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401\ncurl: (22) The requested URL returned error: 401"
   ],
   "items": {
     "http://consultations.health.gov.au/disability-and-carers-group/user_uploads/consultation-paper---ndis-supports_final.docx": {
@@ -736,7 +788,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/nfp-ndis-supports": {
-      "sha256": "d42c8aaddedfdd1186e0bae9460a001e87a62f3a078bb14e36a23451523a6866",
+      "sha256": "32b429ab4dbecd0564f831113fe2953573766b9cdc20d36cca29bf04ef9572b8",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/nfp-ndis-supports/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/nfp-ndis-supports",
@@ -744,7 +796,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/disability-and-carers-group/nfp-ndis-supports/consult_view": {
-      "sha256": "013172135c06a033060aba5f4b9deabe927f168c6b6ec777a4e34259e964b303",
+      "sha256": "c042a44b213c6b0875820cbb7929a3f888a2c8069258d7563fa14df0c780753b",
       "path": "archive/gov/health/ndis/consultations/disability-and-carers-group/nfp-ndis-supports/consult_view/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/disability-and-carers-group/nfp-ndis-supports/consult_view",
@@ -1272,7 +1324,7 @@
       "retrieval_note": "Fallback text rendering via Jina Reader because health.gov.au timed out from GitHub-hosted runner"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation": {
-      "sha256": "fac823fb82e48981fbf72c7c94791902b395103c0124740ade363121efb91a6e",
+      "sha256": "4f3d78b47f157575fb9c8c470c686416c8bb25ce053241e8307a588cb869fe9d",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation",
@@ -1280,7 +1332,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consult_view": {
-      "sha256": "5ab8fc6f5d5720be63c041e426cf6eeda22f54125664df769064ddba0f6ffb82",
+      "sha256": "4aa51fd12b7f0dff2e335f12f849366310e34e21e0a2c762eec51a2019465f26",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consult_view/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consult_view",
@@ -2856,7 +2908,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=1002460770": {
-      "sha256": "91461d06e2e77eddb66a8b0667be113aa4891dd7e5f051ab1a13368d5e931bfe",
+      "sha256": "246219fea6501a656e108a16faa07bcb5a568e9328ec64e79a6d17497b15eb9a",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=1002460770",
@@ -2888,7 +2940,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=120262473": {
-      "sha256": "0deb22d02833adbc63da6ec395ba74d44b1bf8c350aaf048d190eb514e4c9289",
+      "sha256": "4c82cc3c013b2e0c12cdb14a258a3b4f5de2a84e8833c7b7fad88287a1d37175",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=120262473",
@@ -2896,7 +2948,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=121561288": {
-      "sha256": "f5f4ad8c380790d8383af39828aab13b2ca02e2ebe907fbec5edc33e34aac22a",
+      "sha256": "9cb0c67d2376bd9b2df70561257d8fc10d1f7916a0261e302924531b712201c3",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=121561288",
@@ -2904,7 +2956,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=121974793": {
-      "sha256": "f36953776936986e924baa7ab20b18575e0d458fcf179abb3794fec5f11245a1",
+      "sha256": "53864fc4de317d497897040a73e66f33eaf60a0f0b692de76b4f3dd63462a81d",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=121974793",
@@ -2920,7 +2972,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=180656407": {
-      "sha256": "5f1627ee2fa6bbc160060862ac20607243c4c0e1761652b96435a78b23c580d4",
+      "sha256": "3963984b3d3103b81bb6313bf1d3eba4d39a4daace6fa0ec926e308981acf52f",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=180656407",
@@ -2936,7 +2988,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=202286082": {
-      "sha256": "85e87b1d3221a007e7d9d649c43c3dc7f9900445f10e8ed987a68ce2fe0cdd61",
+      "sha256": "784a2fae7efc82bf55ecafdad5d948f8c589f4edf6aaeadbcffd777ecd12f074",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=202286082",
@@ -2944,7 +2996,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=273939455": {
-      "sha256": "1bfaf2124868410b46259bcc6b198b03c06c6edb7ee0b0ab661e29d264befa77",
+      "sha256": "5449d71867a8c62ffc1cc73590f99f9db863d31e60895bb2dbde15541c92a6b3",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=273939455",
@@ -2952,7 +3004,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=276203781": {
-      "sha256": "3b70904896b97b44e65bbd7a3ff17dbf60a1369248c53d9b4aa9eaea8a55ca0f",
+      "sha256": "081e15c4c505356a1e288497551d356154fbecf4aef8d1f1a525384606734e48",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=276203781",
@@ -2976,7 +3028,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=390001944": {
-      "sha256": "d114985fdce1c4c74c28c83e1eeb6ad25758b93bb2f23647b00d6e9bf962a0da",
+      "sha256": "8efc6eff19809670b2b115845dc456d036a6c799682b0209d01d07229b1c5a53",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=390001944",
@@ -2984,7 +3036,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=406480922": {
-      "sha256": "fced6f3ae7620950a6809fdb5c89a83b84d00a4df1c13532f3b513857fbe311e",
+      "sha256": "1388a9c50e02bdeb7bc7ca125cafa4fc99092942d5744d1e22749ac10d83b629",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=406480922",
@@ -3000,7 +3052,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=421608345": {
-      "sha256": "292befc4911750554869c0add360e604fcfc8877787eb1250d17e77b7a6f46fd",
+      "sha256": "299d5587673b7335389a6572a404463497f9289d63f797ba89e1a34891621092",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=421608345",
@@ -3008,7 +3060,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=47155055": {
-      "sha256": "6e8e4cbb98a2e3d0334ea41a45bdb7b915db19df800db46e67003f5f2abd32ee",
+      "sha256": "a9373817bc6c2cec76098019a5c0a2677fd0ed1bc95d5e89a883e4cc2b9a5e1f",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=47155055",
@@ -3016,7 +3068,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=475996774": {
-      "sha256": "551622dd95a26f022705e53c8aa98b60be927d22fda493da045ba5cf730700bb",
+      "sha256": "ae097f0c1478f7a799807d56e0f5bcce5eff91395e109699bda315835c650efa",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=475996774",
@@ -3032,7 +3084,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=492313413": {
-      "sha256": "c2c87341e35500509e6a47d003bf8758b33c43d8c8be61a99c9d693f415d9005",
+      "sha256": "8a0e050651cf8e6d75ed9a3becab3a89d266f65f869fdf736937c1e694f00d09",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=492313413",
@@ -3040,7 +3092,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=493205538": {
-      "sha256": "0b2cfd51b5053d998e166ae12249127ad266eac8f909b81c6b99886cc2a61f4f",
+      "sha256": "4ceb1e2b378ae0c17027eb1ebcdb062c31d8d4c43dcbec90792e040b43158834",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=493205538",
@@ -3048,7 +3100,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=497928009": {
-      "sha256": "1cb8a1f763a2e9ca68d14dd36d00dc1fd1dd7af8bb68226ebf773d8bd813ce4e",
+      "sha256": "f6007d8c731a457df0890381fc1c3d4ab840c4ee81dd1b3901483541a49c5c9a",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=497928009",
@@ -3056,7 +3108,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=504592336": {
-      "sha256": "16a9ee8a329892c8deece95602a8d422738eac40a2117c9224a52ddc038d1164",
+      "sha256": "69a9c77022792ff1883ce3d7fb553b68c9ba249a9a6f576b44e55d57db229b57",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=504592336",
@@ -3064,7 +3116,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=507728264": {
-      "sha256": "0262df41b8686d0af7c603d78d50d746d3951eb741f3066cc6c31619a93b171a",
+      "sha256": "066d4814567165ae23a94ddaa1e2b7d106bf8b4cba2fb01c3885773fea47e154",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=507728264",
@@ -3072,7 +3124,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=571467774": {
-      "sha256": "49a77c5be8f38ce117734b410414b559a2118dfbb2d12b7178d552db20eadbcd",
+      "sha256": "db6c8cd74dbe81ab03d69acb9dd8735c414b6cc5e05400004c2b1162eed99c00",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=571467774",
@@ -3080,7 +3132,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=600899463": {
-      "sha256": "a1c34d9b2d6ef43cc8385f57185295c150352801fec8d4b460afe5e1fc06a408",
+      "sha256": "1dd5eff161d3dd9c39af1904eb03d3df1f0ebdf491db65e33d42f01e650d9efc",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=600899463",
@@ -3088,7 +3140,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=609294770": {
-      "sha256": "5be1b37f39becaa96d9d2a38f63d1b9168df95b5b35aef311dd30c6c57319e49",
+      "sha256": "ca9db29c9688bf96a328c606b0ea51cb08e943d62613c0bed66d72a25b38dd06",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=609294770",
@@ -3096,7 +3148,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=636564664": {
-      "sha256": "d540a67d689da34f44e704bd012843b188c22bb09866067701aa8877f3a7cd16",
+      "sha256": "76758faf809e684d1b7cf5ac984f23280a6b46d92ca4c63f5ea15e9643886f95",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=636564664",
@@ -3104,7 +3156,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=6694818": {
-      "sha256": "e76cf037470c2aff58b4e73c166b8bbd96915ef6cfaf564b5011d26241f64977",
+      "sha256": "52ab4f948d682e348d6d99da4696dd1dd9b3859e5786f425dd000565f52e5ccd",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=6694818",
@@ -3112,7 +3164,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=680556336": {
-      "sha256": "7b990853472511d9ca0fb23c4d7bc6cd167bacc68aec85e6a575af234a560d88",
+      "sha256": "e593df22b290cc09e39209336c88ba13c5fa92214991b22495f86b72a995336b",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=680556336",
@@ -3128,7 +3180,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=767315185": {
-      "sha256": "2d57a54d3bae2e8edd364369515ae446b41742fffd93615880d4a157e45597b6",
+      "sha256": "07422695033ed1e2ff7f5a9ddbf0e275be054883d38e72f83592aa5fd45cdb57",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=767315185",
@@ -3136,7 +3188,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=769285259": {
-      "sha256": "6f17c32c9f72c3991ed43a5ff7b4b0033210536e6ab5d94cefa001e1c50274a7",
+      "sha256": "3f985337cb084a3d6f67cb4e10b5052ef79c4da2e451adbdefb1cb32c564cb7a",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=769285259",
@@ -3144,7 +3196,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=8013177": {
-      "sha256": "3a5a8dc8b9496e25cef523175d92716672dd85cde80b826789456f25324c9ab7",
+      "sha256": "ef189ef001cc5b85381cc9e22b2c51186ea7771fdf6240367f8a68da08f15bd3",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=8013177",
@@ -3168,7 +3220,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=831605689": {
-      "sha256": "a9585aefdaba717320890e8bb3d007e4657d438540b97f7b1df4a5872254c29e",
+      "sha256": "88f6fd43ee6fb1f00929afef55e1991a3dd596c41fab440eb9f1a951ce1bcd95",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=831605689",
@@ -3184,7 +3236,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=836315569": {
-      "sha256": "f243d1dee192978e4ffa12c4c26092a2367d9caee7b599e138fd8ae4854e1a36",
+      "sha256": "753ca028d0a6588ee3afeb2e238271d2d0a674abda806fb953db945decc185a7",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=836315569",
@@ -3200,7 +3252,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=876311978": {
-      "sha256": "b34d6d869900cd60fdc157ed42791e5dbe37b6d8d55006ecc751d80edb2bd736",
+      "sha256": "136030a840f79bef3a65c75a5db2860e331f00e407ddd7c51944cbdc979122c9",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=876311978",
@@ -3208,7 +3260,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=904650307": {
-      "sha256": "cbeba26504ef421606b24a1ab83e758340c6ede8ee2088c726f27065d816d1df",
+      "sha256": "a69b52165630cfcd8eedf11bf42ac7d13704ca6066237e9833f4689d6618b8fe",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=904650307",
@@ -3216,7 +3268,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=94583782": {
-      "sha256": "4732f1496fc17157d1e44d55eae06aa9e74609d8a7272c7712c016edb9b1ae12",
+      "sha256": "270c0c1e551333d2d485b986c61ff99419acfef7b266ac982ebb6aabd882aba3",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=94583782",
@@ -3224,7 +3276,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=964699068": {
-      "sha256": "fd2b63bb7766cfb9c6d48fed7bf36541f5c65940a985bad4e5eb160bd156fe48",
+      "sha256": "840839d4d02e63709f28025c6ddcecbfa1faf7b2b4b7e767fc2971db3355426e",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=964699068",
@@ -3232,7 +3284,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=987264968": {
-      "sha256": "dbe82351457e2d0fd0514c129906402e778db2978232331ecbb7301073414350",
+      "sha256": "c114d17719bc80ce4efc5cc439e4f0cf55cd0441a46bb366fa543b64ca2ba125",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=987264968",
@@ -3240,7 +3292,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=989177993": {
-      "sha256": "e54e3af93e59c3f5b70db73a2756ea8516644e199a9816180e2deef82387e11c",
+      "sha256": "f16b6963f84917457aa1d955065de0f5dcf5308e0a238f13311a1a112274b4b5",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=989177993",
@@ -3248,7 +3300,7 @@
       "retrieval_note": "Direct capture from health.gov.au"
     },
     "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=990519269": {
-      "sha256": "d758ade5f8ec568e97875b57cb2d3e4555b92031521f0aa3fcdd971b16d63c85",
+      "sha256": "75763496a62952a11506ff2ebb9a372075b3a189ac5d948cef6dcd5727230942",
       "path": "archive/gov/health/ndis/consultations/ndis/nfp-public-consultation/consultation/view_respondent/current.html",
       "content_type": "text/html; charset=UTF-8",
       "canonical_url": "https://consultations.health.gov.au/ndis/nfp-public-consultation/consultation/view_respondent?_b_index=120&uuId=990519269",
