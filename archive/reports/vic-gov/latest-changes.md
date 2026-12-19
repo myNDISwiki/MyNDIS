@@ -1,5 +1,9 @@
-# Victorian Government latest changes
+# vic-gov latest archive changes
 
-Checked: 2026-12-19T17:45:11Z
+## MODIFIED
 
-No page changes detected in this run.
+- `archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-traditional-chinese/current.html`
+- `archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-turkish/current.html`
+- `archive/gov/vic-gov/pages/early-childhood-career-support/current.html`
+- `archive/gov/vic-gov/pages/early-childhood-update-december-2026/current.html`
+
