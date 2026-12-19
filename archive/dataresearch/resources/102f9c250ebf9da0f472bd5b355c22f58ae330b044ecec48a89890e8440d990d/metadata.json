@@ -1,5 +1,5 @@
 {
-  "bytes": 12595,
+  "bytes": 12594,
   "content_type": "application/pdf",
   "directory": "resources/102f9c250ebf9da0f472bd5b355c22f58ae330b044ecec48a89890e8440d990d",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4040",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-18T22:01:13Z",
+  "last_changed": "2026-12-19T21:18:16Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Interventions to support economic participation and employment.pdf\""
   },
-  "sha256": "da998e4a4c703e762cc623def719112d51c33cafaec030b5bb5a342f84e29006",
+  "sha256": "5b630117f9bbffb8fbb3d944bc8de392ae96d2c6a4fe3d08974cd756fa28936d",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4040"
 }
