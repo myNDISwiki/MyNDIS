@@ -1,5 +1,5 @@
 {
-  "bytes": 19090,
+  "bytes": 19089,
   "content_type": "application/pdf",
   "directory": "resources/14c7849a2bbb50c9e48d4c03323fa54b978dd9af42a7a82c9a20e3c6f031b9eb",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4050",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-19T21:18:16Z",
+  "last_changed": "2026-12-20T21:35:45Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Support for researchers.pdf\""
   },
-  "sha256": "da4efeb689277b3994dadab2630f40b1ece933b259c18ea347af59ec0da171c6",
+  "sha256": "bc0dcefa1288ede4938827dfd39cace72c687694528654b34c7accb30fe530a2",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4050"
 }

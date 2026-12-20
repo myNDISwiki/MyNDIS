@@ -1,5 +1,5 @@
 {
-  "bytes": 31738,
+  "bytes": 31739,
   "content_type": "application/pdf",
   "directory": "resources/13cffc17c1900d0a349e211522fbb5875d5a8f6f2493c8b882f6cc4059d6dadc",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4028",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-19T21:18:16Z",
+  "last_changed": "2026-12-20T21:35:45Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Technologybased interventions.pdf\""
   },
-  "sha256": "4be7fb61ce0641a41e3db4d313f8d05708b7508a84e2dd1e2610e26ebf24b562",
+  "sha256": "2b5f2b4a4866cf954d1d19a5e9d751ee7a7389ef7df8de2e5ea070ea979e7aa7",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4028"
 }
