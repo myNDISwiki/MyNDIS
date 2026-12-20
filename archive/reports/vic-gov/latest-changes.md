@@ -1,5 +1,14 @@
 # Victorian Government latest changes
 
-Checked: 2026-12-19T22:19:16Z
+Checked: 2026-12-20T06:36:32Z
 
-No page changes detected in this run.
+## MODIFIED
+
+- https://www.vic.gov.au/early-childhood-update-february-2025/complying-australias-foreign-relations-act
+- https://www.vic.gov.au/early-childhood-update-february-2025/introducing-arrival
+- https://www.vic.gov.au/early-childhood-update-february-2025/kinder-kits-are-here-2025
+- https://www.vic.gov.au/early-childhood-update-february-2025/new-early-learning-and-childcare-centres-now-open
+- https://www.vic.gov.au/early-childhood-update-february-2025/support-services-expand-their-education-programs
+- https://www.vic.gov.au/early-childhood-update-february-2025/welcome-2025
+- https://www.vic.gov.au/early-childhood-update-february-2025/welcome-new-year-learning
+
