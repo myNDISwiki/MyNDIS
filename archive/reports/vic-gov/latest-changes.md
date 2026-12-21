@@ -1,8 +1,13 @@
-# Victorian Government latest changes
+# vic-gov latest archive changes
 
-Checked: 2026-12-21T17:00:07Z
+## MODIFIED
 
-No page changes detected in this run.
-## Fetch failures
+- `archive/gov/vic-gov/pages/early-childhood-school-closures/current.html`
+- `archive/gov/vic-gov/pages/early-childhood-update-february-2025/complying-australias-foreign-relations-act/current.html`
+- `archive/gov/vic-gov/pages/early-childhood-update-february-2025/introducing-arrival/current.html`
+- `archive/gov/vic-gov/pages/early-childhood-update-february-2025/kinder-kits-are-here-2025/current.html`
+- `archive/gov/vic-gov/pages/early-childhood-update-february-2025/new-early-learning-and-childcare-centres-now-open/current.html`
+- `archive/gov/vic-gov/pages/early-childhood-update-february-2025/support-services-expand-their-education-programs/current.html`
+- `archive/gov/vic-gov/pages/early-childhood-update-february-2025/welcome-2025/current.html`
+- `archive/gov/vic-gov/pages/early-childhood-update-february-2025/welcome-new-year-learning/current.html`
 
-- https://www.vic.gov.au/early-childhood-update-august-2026/child-safety-and-protection-training: The read operation timed out
