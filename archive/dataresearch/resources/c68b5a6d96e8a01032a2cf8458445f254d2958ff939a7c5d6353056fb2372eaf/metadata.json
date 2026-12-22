@@ -1,5 +1,5 @@
 {
-  "bytes": 63987,
+  "bytes": 63986,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/c68b5a6d96e8a01032a2cf8458445f254d2958ff939a7c5d6353056fb2372eaf",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses/participant-dashboards/hearing-impairment",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-22T00:32:50Z",
+  "last_changed": "2026-12-22T23:05:03Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses%2Fparticipant-dashboards%2Fhearing-impairment",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -178,7 +178,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 04:41:11 GMT"
   },
-  "sha256": "d216088e17a0013fc9396dc47f6af726c6bf44b72b23f89623fc7efff15c34a0",
+  "sha256": "18a6d5a54cde49e46ceee883ad6826c99bdaed8a06a156db7de0cea4519c345d",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/participant-dashboards/hearing-impairment"
 }

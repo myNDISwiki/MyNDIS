@@ -1,5 +1,5 @@
 {
-  "bytes": 62458,
+  "bytes": 62457,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/8186c0800bcc2142e853463a50be69a078492dbad5a312ee5c7f54975a401441",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation/market-stewardship-and-employment/markets-and-innovations-research",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-22T00:32:50Z",
+  "last_changed": "2026-12-22T23:05:03Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation%2Fmarket-stewardship-and-employment%2Fmarkets-and-innovations-research",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -151,7 +151,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 04:03:56 GMT"
   },
-  "sha256": "ed5e8f56ca73513c2ec573bfb29999c9e1bc6962f18dc5f1140c74572771846a",
+  "sha256": "a95eb38e9634fde2ae6fc9b1954810e2687f3d2d249c1d7cdccb2d14aa302829",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/research-and-evaluation/market-stewardship-and-employment/markets-and-innovations-research"
 }

@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/3702",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-22T00:32:50Z",
+  "last_changed": "2026-12-22T23:05:03Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Market monitoring  SA.pdf\""
   },
-  "sha256": "4704cad81f391a15b53c77a2953a1d52ef14a1ae2c384e50c98452b306598734",
+  "sha256": "aa4563da650d85fbbecd49ad924c088c36ff206d3d9ce29776acca8e09ed5818",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/3702"
 }

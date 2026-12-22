@@ -1,5 +1,5 @@
 {
-  "bytes": 64109,
+  "bytes": 64108,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/92774ba0f35dbaa698abc24de9918ce697b373d0010c3390cc5a229e35e86655",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses/participant-dashboards/down-syndrome",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-22T00:32:50Z",
+  "last_changed": "2026-12-22T23:05:03Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses%2Fparticipant-dashboards%2Fdown-syndrome",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -178,7 +178,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 04:41:05 GMT"
   },
-  "sha256": "9ff8c2f987c5d46beccb52dc9fce606c60102878e7d234300a6bedd027848496",
+  "sha256": "e691b35018338309ec509ae7d1127f7118fa8db056ebcff179eb6e2f77dc3b70",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/participant-dashboards/down-syndrome"
 }

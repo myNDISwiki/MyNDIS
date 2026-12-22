@@ -1,5 +1,5 @@
 {
-  "bytes": 3859,
+  "bytes": 3860,
   "content_type": "application/pdf",
   "directory": "resources/90c82a1eb5127b44bc2169396e29fe3d10fb02294ccc9497ff01620b03673c0f",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/3934",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-22T00:32:50Z",
+  "last_changed": "2026-12-22T23:05:03Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"People with disability and their NDIS goals.pdf\""
   },
-  "sha256": "e5be44381a76634979c1bce03fbe26e1922889a5979c5d97cfbae96697002957",
+  "sha256": "42087012e889b73dd35066b8fc186b4c83c4201b78d623c5de74d6f316e8f12b",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/3934"
 }

@@ -1,5 +1,5 @@
 {
-  "bytes": 130486,
+  "bytes": 130485,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/0f57a3adb87dba6bea70e14f86536a2f74c35d2617d44c2e6ccab47e1db40e69",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses/quarterly-report-supplements",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-22T00:32:50Z",
+  "last_changed": "2026-12-22T23:05:03Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses%2Fquarterly-report-supplements",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -379,7 +379,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 02:47:34 GMT"
   },
-  "sha256": "57cde6788f20b03fb3a952e77f0f316f727fa4c987d72e0a6c9a064fad0e0ac7",
+  "sha256": "81dbb2e0601f5cf51c1390f97c007980bae002ff1824f4e5633e3ed95b851d6d",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/quarterly-report-supplements"
 }

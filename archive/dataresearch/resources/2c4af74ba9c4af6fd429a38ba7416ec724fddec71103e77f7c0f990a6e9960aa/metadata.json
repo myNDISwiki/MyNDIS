@@ -1,5 +1,5 @@
 {
-  "bytes": 58392,
+  "bytes": 58391,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/2c4af74ba9c4af6fd429a38ba7416ec724fddec71103e77f7c0f990a6e9960aa",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation/decision-making-access-and-planning/evidence-summary-art-and-music-therapy",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-22T00:32:50Z",
+  "last_changed": "2026-12-22T23:05:03Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation%2Fdecision-making-access-and-planning%2Fevidence-summary-art-and-music-therapy",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -151,7 +151,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 03:07:45 GMT"
   },
-  "sha256": "9a593eb7bbce7170fa95dad1c6a17b0c317e7399d4c9b48a90b02b731718eb57",
+  "sha256": "9037100b72abf4e314f284a21e67c49e3fb7c9af9936a5c6b1f8f26050ff4ba5",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/node/4080/"
 }
