@@ -1,5 +1,5 @@
 {
-  "bytes": 4136,
+  "bytes": 4135,
   "content_type": "application/pdf",
   "directory": "resources/b0cbbe71d15ca01eaab6c2f9f3ce79a8538df288588bc6a256724ebd23ab4f31",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/3973",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-20T21:35:45Z",
+  "last_changed": "2026-12-22T00:32:50Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Health and wellbeing of NDIS participants and their families and carers.pdf\""
   },
-  "sha256": "3a9b7ae968c9c3cd2aa9464386bd754d11ef1e2a4b4b9e2bdfa8fde698667b5a",
+  "sha256": "d25653acf57dc4fd8dcc85c316245acd80ff1ac51a1f7791ae583c4bd329a782",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/3973"
 }

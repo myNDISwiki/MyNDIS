@@ -1,5 +1,5 @@
 {
-  "bytes": 17505,
+  "bytes": 17504,
   "content_type": "application/pdf",
   "directory": "resources/719d36d03d7cc41f880b3a086fd45d571025b9b81fc847eecc835143c45cf137",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4081",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-20T21:35:45Z",
+  "last_changed": "2026-12-22T00:32:50Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Independent review into art and music supports.pdf\""
   },
-  "sha256": "a14c5276107bc0821c6d07e1d3784d1263ec8dfc61a1022020d2417edb3daa53",
+  "sha256": "5bd7b79ef879dc973c44d588a452e3d1365dc1c465301d651863978f504af845",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4081"
 }

@@ -1,5 +1,5 @@
 {
-  "bytes": 5065,
+  "bytes": 5064,
   "content_type": "application/pdf",
   "directory": "resources/4732f3eebcd06da70569fb43e49c496e8f5dcda62de15c608bcb02a77f056b6c",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4033",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-20T21:35:45Z",
+  "last_changed": "2026-12-22T00:32:50Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Market stewardship and employment.pdf\""
   },
-  "sha256": "b1de27fcba5b601c3de7f63073e4d74218c0654a00282e18edcf03e312fcf7f7",
+  "sha256": "f663ee674caf894100cbf3f048e7439ac00df7af7870080e9f92bcc1096fd602",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4033"
 }

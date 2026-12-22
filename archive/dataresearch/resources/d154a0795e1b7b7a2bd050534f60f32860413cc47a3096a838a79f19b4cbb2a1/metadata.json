@@ -1,5 +1,5 @@
 {
-  "bytes": 13012,
+  "bytes": 13011,
   "content_type": "application/pdf",
   "directory": "resources/d154a0795e1b7b7a2bd050534f60f32860413cc47a3096a838a79f19b4cbb2a1",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4032",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-20T21:35:45Z",
+  "last_changed": "2026-12-22T00:32:50Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Using capacity building supports to help make individualised living a reality.pdf\""
   },
-  "sha256": "a0d8f151b2047742741379818db122c8a4057ac6ff1580edb1be59bf6e6ee3c7",
+  "sha256": "d036971f0ad09ef1cc60ce303773ca63c4c25fe0b313da0d2f7560e2521d601d",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4032"
 }

@@ -1,5 +1,5 @@
 {
-  "bytes": 12425,
+  "bytes": 12424,
   "content_type": "application/pdf",
   "directory": "resources/87781a832ec8313796032a9ecb9e92c0f920204bc53df2448958c02f6e48b7bf",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/3295",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-20T21:35:45Z",
+  "last_changed": "2026-12-22T00:32:50Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Public data sharing.pdf\""
   },
-  "sha256": "10fd40de9991dbf30f4955efdc143a8a740326630c8cfe4a5aa39a85465f761b",
+  "sha256": "544ff3a0c421c0f4e832e239fad1e9e06425320e9f1a372aabc0108a5e089f21",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/3295"
 }
