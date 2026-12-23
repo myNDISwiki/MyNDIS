@@ -1,8 +1,12 @@
-# Victorian Government latest changes
+# vic-gov latest archive changes
 
-Checked: 2026-12-23T15:00:28Z
+## NEW
+
+- `archive/gov/vic-gov/pages/early-childhood-literacy-coaching/current.html`
+- `archive/gov/vic-gov/pages/early-childhood-mathematics-professional-learning/current.html`
 
 ## MODIFIED
 
-- https://www.vic.gov.au/early-childhood-update-december-2026
+- `archive/gov/vic-gov/pages/early-childhood-educator/current.html`
+- `archive/gov/vic-gov/pages/early-childhood-update-december-2026/current.html`
 

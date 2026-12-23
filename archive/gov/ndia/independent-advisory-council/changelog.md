@@ -1558,3 +1558,416 @@ Page bytes changed, but no visible-text change was detected.
 - Visible text lines removed: 0
 
 Page bytes changed, but no visible-text change was detected.
+
+## 2026-12-23T21:36:28Z — changed
+
+- Previous SHA-256: `0e20c419d84878d94d0e47f7d8d4a14cdbf82fc52e626f472352c04f0ac77ed1`
+- New SHA-256: `38762a5f0356de6083ccb1f4ccc06e821295143cc587f2727eb9a30a29ae8b49`
+- Visible text lines added: 171
+- Visible text lines removed: 176
+
+```diff
+--- before
++++ after
+@@ -1,112 +1,132 @@
+-Independent Advisory Council | NDIS
++Independent Advisory Council | National Disability Insurance Scheme (NDIS)
+ Skip to main content
+-Skip to main navigation
+-Independent Advisory Council
+-18/12/2026, 03:14
+-Notice
+-We are updating information on this website to reflect
+-new NDIS legislation
+-. Information on some pages may change.
+-NDIS
+-1800 800 110
++Language
++Contrast
++Font Size
++Contact
+ Webchat
+-Site search
+-Search
+-Search
+-Portal sign in menu
+ Portal sign in
+-Expand
+-Portal sign in
+-sub menu
+-Participant portal
+-(External website)
+-Provider portals
+-(External website)
+-Mobile
+-Menu
+-Main navigation
+-Home
+-Understanding the NDIS
+-Expand
+-Understanding the NDIS
+-sub menu
+-About the NDIS
+-Where to begin
+-People that help you
++Participant
++portal
++(Opens in a new tab/window)
++Provider
++portals
++(Opens in a new tab/window)
++Close
++Main Menu
++For participants
++Close
++For participants
+ Applying
+-Expand
+-Applying
+-sub menu
+-Eligibility requirements
+-Gathering evidence
+-Application process
+-Types of assessments
+-Eligibility reassessments
+-For children
+-For participants
+-Expand
+-For participants
+-sub menu
+ Creating a plan
+ Working with providers
+ Using your funding
+-Changing your plan
+-Home and living
++Everyday life and living
+ Assistive technology
+-Life transitions
+ For providers
+-Expand
++Close
+ For providers
+-sub menu
+ Pricing and payments
+ Working as a provider
+ Working with participants
+ Home and living providers
+-News and events
+-Expand
+-News and events
+-sub menu
+-Latest events
+-Latest news
+-Media releases
+-Stories and videos
+-Media
+-Engage
++Search
++Contact
++Webchat
++Portal sign in
++Close
++Portal sign in
++Participant
++portal
++(Opens in a new tab/window)
++Provider
++portals
++(Opens in a new tab/window)
++Contrast
++Font Size
++For participants
++Applying
++Creating a plan
++Working with providers
++Using your funding
++Everyday life and living
++Assistive technology
++For providers
++Pricing and payments
++Working as a provider
++Working with participants
++Home and living providers
++About the NDIA
++Home
+ About
+-Expand
+-About
+-sub menu
+-About the NDIA
+-Careers at NDIA
+-Changes to the NDIS
+-Service charter
+-Sharing information
+-Contact
+-Expand
+-Contact
+-sub menu
+-Find us
+-Office locations
+-Feedback and enquiries
+-Reporting fraud
+-Other support
+-Home
+-About us
+-About the NDIA
++About the NDIA
++Independent Advisory Council
+ Independent Advisory Council
+ Listen
+ Print this page
+ Save page as PDF
+-On this page:
+-Independent Advisory Council (IAC) – the voice of participants
+-IAC members
+-IAC’s Reference Groups
+-Get in touch with IAC
+-On this page:
+-1 - Independent Advisory Council (IAC) – the voice of participants
+-2 - IAC members
+-3 - IAC’s Reference Groups
+-4 - Get in touch with IAC
++(Opens in a new tab/window)
++Skip to main content
++About
++About the NDIA
++Our values
++Organisational structure
++NDIA board
++Board profiles
++Chief Executive Officer
++Independent Advisory Council
++What is the NDIS
++Access to information
++Changes to the NDIS
++New way of planning
++The NDIS review
++Changes to plan management
++NDIS laws
++Getting the NDIS back on track
++Summary of legislation changes
++Securing the NDIS for future generations
++Integrity and safeguarding
++Careers
++Opportunities and conditions
++Why work for the NDIA
++NDIS service delivery
++Career development and learning opportunities
++Working conditions and benefits
++Employee recognition
++Your health and wellbeing
++An inclusive workplace
++Inclusion and diversity
++Candidates with a disability
++First Nations candidates
++Culturally and Linguistically Diverse (CALD) candidates
++LGBTIQASB+ candidates
++Gender equity
++Career pathways
++Pathways into the NDIA
++First Nations entry level programs
++Graduate program
++Meet our graduates
++Service charter
++Participant Service Charter
++Participant Service Guarantee
++Safe and respectful interactions
++Reference groups
++Autism Advisory Group
++CALD Expert Advisory Group
++Children’s Expert Advisory Group
++Co-design Advisory Group
++Disability Representative and Carer Organisations
++Dispute Resolution Forum
++First Nations Advisory Council
++Industry Chief Executive Forum
++National Mental Health Sector Reference Group
++Neurodegenerative, Palliative Care and Rare Diseases Advisory Group
++Participant Reference Group
++Pricing Arrangement Reference Group
++Rural and Remote Advisory Group
++Self-Management Advisory Group
++SDA Reference Group
++Supported Decision Making Advisory Group
+ Independent Advisory Council (IAC) – the voice of participants
+ The Independent Advisory Council (IAC) represents the participants’ voice in the NDIS.
+ Under the NDIS Act 2013, IAC has a statutory function to advise the NDIA Board on the most important issues affecting participants, carers and families. Their advice aims to improve the Scheme, participant experience and outcomes.
+@@ -114,12 +134,14 @@
+ IAC also publishes their formal advice to the NDIA Board, their Work Plan and Annual Report.
+ Learn more on the
+ IAC website
++(Opens in a new tab/window)
+ .
+ IAC members
+ IAC members represent a wide range of disability and advocacy sectors. Their lived experience and expertise of disability offers valuable insights. This in turn helps the NDIA Board with its decision making.
+ IAC comprises a Principal Member and up to 12 other members. The Minister for the NDIS appoints members with the support of state and territory governments. The Principal Member must be a member of the NDIA Board.
+ Find out more about
+ IAC’s members
++(Opens in a new tab/window)
+ .
+ IAC’s Reference Groups
+ IAC established the following 4 Reference Groups to support its advice and priority work:
+@@ -129,103 +151,76 @@
+ Intellectual Disability Reference Group.
+ Find out more about
+ IAC'S Reference Groups
++(Opens in a new tab/window)
+ .
+ Get in touch with IAC
+ Please email the IAC Secretariat at
+ [email protected]
+ if you have an enquiry about IAC, its work or members.
+-Main navigation sidebar
++Page ID:
++NDIS10439
++Was this page useful?
++(required)
++No
++Yes
++Why?
++It was easy to understand
++The layout or style made it easy to read
++The information was easy to find
++Why not?
++It was too hard to understand
++I couldn't find the information
++The layout or style made it hard to read
++The information wasn't what I was looking for
++Tell us more (optional)
++Leave this field blank
++Last updated: 14 Sep 2026
++(Opens in a new tab/window)
++(Opens in a new tab/window)
++(Opens in a new tab/window)
++(Opens in a new tab/window)
++(Opens in a new tab/window)
+ About
+ About the NDIA
+-Expand or collapse sub-menu for About the NDIA
+-Our values
+-Organisational structure
+-NDIA board
+-Expand or collapse sub-menu for NDIA board
+-Board of the National Disability Insurance Agency
+-Board profiles
+-Chief Executive Officer
+-Independent Advisory Council
+-Careers at NDIA
+-Expand or collapse sub-menu for Careers at NDIA
+-Opportunities and conditions
+-Expand or collapse sub-menu for Opportunities and conditions
+-Why work for the NDIA
+-NDIS service delivery
+-Career development and learning opportunities
+-Working conditions and benefits
+-Employee recognition
+-Your health and wellbeing
+-An inclusive workplace
+-Expand or collapse sub-menu for An inclusive workplace
+-Inclusion and diversity
+-Candidates with a disability
+-First Nations candidates
+-Culturally and linguistically diverse (CALD) candidates
+-LGBTIQASB+ candidates
+-Gender equity
+-Career pathways
+-Expand or collapse sub-menu for Career pathways
+-Pathways into the NDIA
+-First Nations entry level programs
+-Graduate program
+-Expand or collapse sub-menu for Graduate program
+-Meet our graduates
+ Changes to the NDIS
++Careers
+ Service charter
+-Expand or collapse sub-menu for Service charter
+-Participant Service Charter
+-Safe and respectful interactions
+-Participant Service Guarantee
+-Sharing information
+-Expand or collapse sub-menu for Sharing information
+-Access to information
+-What information we can share
+-What is consent
+-How to give consent
+-How to complete an information access request
+-Participant information access request form
+-This page current as of
+-3 May 2026
+-Social Menu
+-Facebook
+-(External website)
+-Instagram
+-(External website)
+-LinkedIn
+-(External website)
+-Twitter
+-(External website)
+-YouTube
+-(External website)
+-Footer Menu
+-Recent website updates
+-Sitemap
+-eNewsletter sign up
+-(External website)
+-Changes to the NDIS
+-NDIS laws
+-Careers
++Reference groups
+ Governance
++About Freedom of Information
++Policy
++Legal
++Government information
++Fraud and integrity
++Resources
++Grants and projects
++Strategies
+ Publications
+-Policies, rules and legal
+-Strategies
+-Reference groups
+-Grants and projects
+-Copyright Menu
+-Privacy
+-Accessibility
+-Copyright
+-Disclaimers
+-Access to information
+-Data and research
+-(External website)
++Data and
++research
++(Opens in a new tab/window)
++Connect
++Contact
++News and events
++Newsletter
++(Opens in a new tab/window)
++NDIS
+ Engage
+-(External website)
+-Freedom of information
+-Our guidelines
+-Social media
++(Opens in a new tab/window)
++Offices and contacts in your area
++Feedback and enquiries
++Reporting fraud
++Other support
++Page IDs
+ The National Disability Insurance Agency acknowledges the Traditional Owners and Custodians of Country throughout Australia and acknowledges their continuing connection to land, sea and community. We pay our respects to the people, the cultures and the Elders past, present and emerging.
+ Aboriginal and Torres Strait Islander readers are advised that this website may contain images, voices and videos of deceased persons.
+-Developed by the National Disability Insurance Agency
+-https://www.ndis.gov.au/about-us/about-ndia/independent-advisory-council
++Developed by the National Disability Insurance Agency.
++Accessibility
++Auslan
++Privacy
++Copyright
++Terms of use
++Disclaimers
++©2026 Commonwealth of Australia
++Return focus to the top of the page
++Webchat
+```
