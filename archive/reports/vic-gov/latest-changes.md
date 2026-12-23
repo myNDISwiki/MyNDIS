@@ -1,13 +1,8 @@
 # Victorian Government latest changes
 
-Checked: 2026-12-23T07:23:59Z
+Checked: 2026-12-23T15:00:28Z
 
 ## MODIFIED
 
-- https://www.vic.gov.au/early-childhood-educator
-
-## REMOVED
-
-- https://www.vic.gov.au/early-childhood-update-february-2026/welcome-new-year-learning
-- https://www.vic.gov.au/early-childhood-update-february-2026/welcome-to-2026
+- https://www.vic.gov.au/early-childhood-update-december-2026
 

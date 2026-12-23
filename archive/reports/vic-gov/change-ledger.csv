@@ -6230,3 +6230,4 @@ timestamp,event,url,sha256_before,sha256_after
 2026-12-23T07:23:59Z,MODIFIED,https://www.vic.gov.au/early-childhood-educator,1bfe0225aef28b1964594dcd016c9bf3189ea5a4ba07b010f8c132fe83971ff8,d28a4d7ef483a769da889dae6b3d7246cbcf659eb18cca5319dd2a8a61d0bb2e
 2026-12-23T07:23:59Z,REMOVED,https://www.vic.gov.au/early-childhood-update-february-2026/welcome-new-year-learning,16aa801e261e4a7391350310019c1e5ef90e807729e6db6e15a5f2ed1636fa87,
 2026-12-23T07:23:59Z,REMOVED,https://www.vic.gov.au/early-childhood-update-february-2026/welcome-to-2026,9d5658b699a5312aed5361b1dae8a993f157bf0c9c0e5c76148eb452e119c790,
+2026-12-23T15:00:28Z,MODIFIED,https://www.vic.gov.au/early-childhood-update-december-2026,1b2ffef7e622c5ea287c5ccfa46de3fc540678f93e28f9490e22a8677031fbae,fc5ff04e4a681816c54baa84f6aa6acbcff0bfabd51f4cfab39a67306ffcc638
