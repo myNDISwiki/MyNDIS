@@ -1,12 +1,13 @@
 # Victorian Government latest changes
 
-Checked: 2026-12-23T00:03:33Z
+Checked: 2026-12-23T07:23:59Z
 
-## NEW
+## MODIFIED
 
-- https://www.vic.gov.au/early-childhood-literacy-coaching
-- https://www.vic.gov.au/early-childhood-mathematics-professional-learning
+- https://www.vic.gov.au/early-childhood-educator
 
-## Fetch failures
+## REMOVED
 
-- https://www.vic.gov.au/best-start-best-life-transforming-early-childhood-education-together/why-play-based-learning: The read operation timed out
+- https://www.vic.gov.au/early-childhood-update-february-2026/welcome-new-year-learning
+- https://www.vic.gov.au/early-childhood-update-february-2026/welcome-to-2026
+
