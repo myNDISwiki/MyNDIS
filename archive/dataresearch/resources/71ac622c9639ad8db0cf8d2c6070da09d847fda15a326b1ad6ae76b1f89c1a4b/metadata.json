@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4075",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-22T23:05:03Z",
+  "last_changed": "2026-12-23T22:57:52Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"SDA Market Information Statement.pdf\""
   },
-  "sha256": "62befd9c663e6666505e0d200eee6b8600526afbf857bc6a26bc8af8d7ac0711",
+  "sha256": "5a82abdd4c931d14ed3bcee6ef32c4f0dad9d77c20132fc25c901e85116af4e8",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4075"
 }

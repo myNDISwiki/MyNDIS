@@ -1,5 +1,5 @@
 {
-  "bytes": 37116,
+  "bytes": 37114,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/29c570c857f826421d6d46a1fcc278980258b79553df45f6a36ebf78a101f085",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-22T23:05:03Z",
+  "last_changed": "2026-12-23T22:57:52Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -114,7 +114,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 02:50:24 GMT"
   },
-  "sha256": "26ce36281d97eccbc97048f7c3e072186964e6e3e324ff6deb34ab384e5a03bb",
+  "sha256": "648b5d3b9173f6a612d3256ee207414231934038c70c9a4c2d1ac8ac7ec53543",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses"
 }

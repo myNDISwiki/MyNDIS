@@ -1,5 +1,5 @@
 {
-  "bytes": 36460,
+  "bytes": 36459,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/2b10cd05bbfe0521e42e2642dfb178dbdfd49df275b10630c86b9c30567562dd",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/copyright",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-22T23:05:03Z",
+  "last_changed": "2026-12-23T22:57:52Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fcopyright",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -111,7 +111,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 03:29:25 GMT"
   },
-  "sha256": "ae854ab00615bc35473f226efe41b8e471bfeea21c0052c276b4b8a297c61bca",
+  "sha256": "eef7902eb7cf016f9ea2473b612a070f7a26f21e9f20903b872244b42c2a92ce",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/copyright"
 }

@@ -1,5 +1,5 @@
 {
-  "bytes": 4490,
+  "bytes": 4491,
   "content_type": "application/pdf",
   "directory": "resources/9a7b176b376f6939db9e5245ffb360ae9f9084a750004ebf4c903e0c1e842383",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4060",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-22T23:05:03Z",
+  "last_changed": "2026-12-23T22:57:52Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"First Nations.pdf\""
   },
-  "sha256": "0f1a79303f3b2781485a23d0bc0626508d994be60f65afba6406fe3e6457bab6",
+  "sha256": "49d133363ecfbbf8971fbe07402c24201139c036b1a8755932bf8c4fa94f258e",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4060"
 }

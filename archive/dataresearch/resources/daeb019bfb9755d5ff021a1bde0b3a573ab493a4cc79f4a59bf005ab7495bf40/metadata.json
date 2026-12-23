@@ -1,5 +1,5 @@
 {
-  "bytes": 20383,
+  "bytes": 20382,
   "content_type": "application/pdf",
   "directory": "resources/daeb019bfb9755d5ff021a1bde0b3a573ab493a4cc79f4a59bf005ab7495bf40",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4083",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-22T23:05:03Z",
+  "last_changed": "2026-12-23T22:57:52Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Evaluation of NDIS supports lists and shorter funding periods.pdf\""
   },
-  "sha256": "b73d4a6a5ecbc22ddcb6174c43f948124862ff65afd2481619594aa5a9a2304e",
+  "sha256": "6bd14ebe2af4080b8ec15d2f5f3db3a0097464958c9f1a87c01fba37cbc4e2e2",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4083"
 }

@@ -1,5 +1,5 @@
 {
-  "bytes": 104532,
+  "bytes": 104529,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/05a6c8c47e696c0c4fc419e98cef13797cfacfef503ca60adac88dda23b48808",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses/market-monitoring/market-monitoring-sa",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-22T23:05:03Z",
+  "last_changed": "2026-12-23T22:57:52Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses%2Fmarket-monitoring%2Fmarket-monitoring-sa",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -293,7 +293,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 16:02:03 GMT"
   },
-  "sha256": "eb1652e9a8a1a4e9f14f1c4c65a7bb541a8f2b7b533ac90d3444e3d79f1cf361",
+  "sha256": "584ad033f85c0803e4e8b45fd03d8b9b40c32924a30cfaefa0ac06345efc5ec8",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/market-monitoring/market-monitoring-sa"
 }
