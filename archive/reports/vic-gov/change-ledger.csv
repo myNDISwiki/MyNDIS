@@ -6225,3 +6225,5 @@ timestamp,event,url,sha256_before,sha256_after
 2026-12-22T21:44:19Z,vic-gov,MODIFIED,archive/gov/vic-gov/pages/early-childhood-reform/current.html,555190c7b248d8215d2659db016daf2efab3a8c55e114cd94a0a114f183c4c0b,e5dc30cc8a3c030416e1bd2e42ffa520c5c4e60a6bb328d57ece71677a5966ca
 2026-12-22T21:44:19Z,vic-gov,MODIFIED,archive/gov/vic-gov/pages/early-childhood-school-closures/current.html,eac165ab1d0fc0fff086f2cf6841832776ce69e851aa09f2fe3b1125218e6c0f,395f92b4cb23f8917152b4476f4cac1e827f33a6093bd0efd32280104ec94b7e
 2026-12-22T21:44:19Z,vic-gov,MODIFIED,archive/gov/vic-gov/pages/early-childhood-services-and-parents-taking-part-premiers-reading-challenge/current.html,6d3fffa4a0297a52f0c68717d9131a3bcd1158e629cafaec246415063ae83725,af185f6386e5f831ccbdaa34178ecfcf8d198e447fcfbff1b7f444a0eab85387
+2026-12-23T00:03:33Z,NEW,https://www.vic.gov.au/early-childhood-literacy-coaching,,18c5e5e3c3eef10003bd49268be7e13e4660eb4b3fb56a1fec7ee3e611451fad
+2026-12-23T00:03:33Z,NEW,https://www.vic.gov.au/early-childhood-mathematics-professional-learning,,bc7a1f4d0135af3f929d0afb0b0eed3195129ee3d42590422aa6b2baa36d7c71

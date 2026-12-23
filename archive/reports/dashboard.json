@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:59:21Z",
+  "generated_at": "2026-12-23T00:33:39Z",
   "domains": [
     {
       "id": "dataresearch",
@@ -47,13 +47,13 @@
       "id": "vic-gov",
       "name": "Victorian Government reforms",
       "status": "partial",
-      "last_checked": "2026-12-22T15:06:59Z",
-      "tracked_pages": 250,
+      "last_checked": "2026-12-23T00:03:33Z",
+      "tracked_pages": 252,
       "registry": "vic-gov/page-registry.csv",
       "latest": "vic-gov/latest-changes.md",
       "changes": {
-        "NEW": 0,
-        "MODIFIED": 8,
+        "NEW": 2,
+        "MODIFIED": 0,
         "REMOVED": 0
       }
     },
@@ -159,12 +159,12 @@
       "id": "reports/vic-gov",
       "name": "Reports / Vic Gov",
       "status": "recorded changes",
-      "last_checked": "2026-12-22T21:44:19Z",
+      "last_checked": "2026-12-23T00:03:33Z",
       "tracked_pages": 0,
       "registry": "vic-gov/change-ledger.csv",
       "latest": "vic-gov/changes.html",
       "changes": {
-        "NEW": 271,
+        "NEW": 273,
         "MODIFIED": 3012,
         "REMOVED": 21
       }
