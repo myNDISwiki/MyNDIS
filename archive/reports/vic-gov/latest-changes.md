@@ -1,10 +1,7 @@
-# Victorian Government latest changes
-
-Checked: 2026-12-24T19:35:25Z
+# vic-gov latest archive changes
 
 ## MODIFIED
 
-- https://www.vic.gov.au/early-childhood-culturally-safe-environments
-- https://www.vic.gov.au/early-childhood-education-care
-- https://www.vic.gov.au/early-childhood-update-august-2025/information-sharing-and-maram-reforms
+- `archive/gov/vic-gov/pages/early-childhood-update-august-2025/information-sharing-and-maram-reforms/current.html`
+- `archive/gov/vic-gov/pages/early-childhood-update-december-2026/current.html`
 

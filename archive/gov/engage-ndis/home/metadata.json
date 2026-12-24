@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-23T21:36:28Z",
+  "checked_at": "2026-12-24T21:34:12Z",
   "id": "engage-ndis-home",
-  "sha256": "42eb8c816a341641277e9ea70417f8736abbc3c1abeb72c624cdb023d1d37583",
+  "sha256": "397499433ca7afa8a06e1d470c471796496d9773d6465a432ea79ab1a7caa8c7",
   "snapshot_note": "SHA-256 is calculated before credential redaction.",
   "snapshot_redactions": [
     "mapbox_access_token:1"
