@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation/market-stewardship-and-employment",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-23T22:57:52Z",
+  "last_changed": "2026-12-24T22:53:59Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation%2Fmarket-stewardship-and-employment",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -143,7 +143,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 03:12:30 GMT"
   },
-  "sha256": "29e47de9e9df34dab92462a099a6bf997cefe8dbc6579c20e111b90020515b48",
+  "sha256": "8fda300c1e6b8963b23c830fadb02d2583d9d57e494685f5718e233b55dc707f",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/research-and-evaluation/market-stewardship-and-employment"
 }

@@ -1,5 +1,5 @@
 {
-  "bytes": 3816,
+  "bytes": 3815,
   "content_type": "application/pdf",
   "directory": "resources/9e1c5c7b23b38139cc686eebb30f4613cb5691cadffda07203527b556d53cfa0",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/3970",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-23T22:57:52Z",
+  "last_changed": "2026-12-24T22:53:59Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"COVID19 impact on participant and familycarer outcomes 30 June 2020.pdf\""
   },
-  "sha256": "323b243551df40f82cb822285886e07f06e8780e191455e6f28c3e5d742f0da1",
+  "sha256": "3175c29b5786af01779d2da4915f0a6ba815ecd8932fda32e8e02a3950a1ae7f",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/3970"
 }
