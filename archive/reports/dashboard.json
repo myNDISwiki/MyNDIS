@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:53:17Z",
+  "generated_at": "2026-12-24T00:22:55Z",
   "domains": [
     {
       "id": "dataresearch",
@@ -46,14 +46,14 @@
     {
       "id": "vic-gov",
       "name": "Victorian Government reforms",
-      "status": "complete",
-      "last_checked": "2026-12-23T15:00:28Z",
+      "status": "partial",
+      "last_checked": "2026-12-23T23:55:48Z",
       "tracked_pages": 250,
       "registry": "vic-gov/page-registry.csv",
       "latest": "vic-gov/latest-changes.md",
       "changes": {
         "NEW": 0,
-        "MODIFIED": 1,
+        "MODIFIED": 3,
         "REMOVED": 0
       }
     },
@@ -159,13 +159,13 @@
       "id": "reports/vic-gov",
       "name": "Reports / Vic Gov",
       "status": "recorded changes",
-      "last_checked": "2026-12-23T21:38:50Z",
+      "last_checked": "2026-12-23T23:55:48Z",
       "tracked_pages": 0,
       "registry": "vic-gov/change-ledger.csv",
       "latest": "vic-gov/changes.html",
       "changes": {
         "NEW": 273,
-        "MODIFIED": 3014,
+        "MODIFIED": 3017,
         "REMOVED": 23
       }
     }
@@ -194,6 +194,12 @@
       "severity": "warning",
       "message": "Tracker status is partial.",
       "href": "../archive/reports/health/changes.html"
+    },
+    {
+      "project": "Victorian Government reforms",
+      "severity": "warning",
+      "message": "Tracker status is partial.",
+      "href": "../archive/reports/vic-gov/changes.html"
     }
   ]
 }

@@ -6235,3 +6235,6 @@ timestamp,event,url,sha256_before,sha256_after
 2026-12-23T21:38:50Z,vic-gov,NEW,archive/gov/vic-gov/pages/early-childhood-literacy-coaching/current.html,,18c5e5e3c3eef10003bd49268be7e13e4660eb4b3fb56a1fec7ee3e611451fad
 2026-12-23T21:38:50Z,vic-gov,NEW,archive/gov/vic-gov/pages/early-childhood-mathematics-professional-learning/current.html,,bc7a1f4d0135af3f929d0afb0b0eed3195129ee3d42590422aa6b2baa36d7c71
 2026-12-23T21:38:50Z,vic-gov,MODIFIED,archive/gov/vic-gov/pages/early-childhood-update-december-2026/current.html,1b2ffef7e622c5ea287c5ccfa46de3fc540678f93e28f9490e22a8677031fbae,fc5ff04e4a681816c54baa84f6aa6acbcff0bfabd51f4cfab39a67306ffcc638
+2026-12-23T23:55:48Z,MODIFIED,https://www.vic.gov.au/early-childhood-services-child-safety-physical-and-online-environments,57bfaa849eaea535a0a14fa0e34c85cd75a9c3858da2ed6a65dda1742fc87eac,2fb2cc1569151d03c1fc346d82f41c7ddb1aa7ad3c9626ec6cf1967d56fa1c67
+2026-12-23T23:55:48Z,MODIFIED,https://www.vic.gov.au/early-childhood-update,9f50d29dbffa6c32feb40ad6f3c4f8f0e9a89b8c63c9c581e1a80cd0f0215e81,f221ceea4f47d7c6942c4ff1fe52f2052ded819acc04a253ee4a9471c36f4422
+2026-12-23T23:55:48Z,MODIFIED,https://www.vic.gov.au/early-childhood-update-december-2026,fc5ff04e4a681816c54baa84f6aa6acbcff0bfabd51f4cfab39a67306ffcc638,1b2ffef7e622c5ea287c5ccfa46de3fc540678f93e28f9490e22a8677031fbae
