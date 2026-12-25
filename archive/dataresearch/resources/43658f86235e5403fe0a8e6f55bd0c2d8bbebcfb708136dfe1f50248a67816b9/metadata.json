@@ -1,5 +1,5 @@
 {
-  "bytes": 9585,
+  "bytes": 9584,
   "content_type": "application/pdf",
   "directory": "resources/43658f86235e5403fe0a8e6f55bd0c2d8bbebcfb708136dfe1f50248a67816b9",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4086",
   "first_seen": "2026-10-28T22:37:08Z",
   "kind": "file",
-  "last_changed": "2026-12-24T22:53:59Z",
+  "last_changed": "2026-12-25T22:54:03Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Justice Advisory Panel advice.pdf\""
   },
-  "sha256": "d8f3733888f67928b4362a451dd67d9411949a05164dafdf97d4ae0d957f9090",
+  "sha256": "fc6d071a068cfcc7013e7d5ddb22302dfd997a398a277e2c0ec19583f57f836f",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4086"
 }

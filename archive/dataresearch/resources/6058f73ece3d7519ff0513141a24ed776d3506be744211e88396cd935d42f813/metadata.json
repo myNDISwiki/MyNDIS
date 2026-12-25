@@ -1,5 +1,5 @@
 {
-  "bytes": 10752,
+  "bytes": 10751,
   "content_type": "application/pdf",
   "directory": "resources/6058f73ece3d7519ff0513141a24ed776d3506be744211e88396cd935d42f813",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4046",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-24T22:53:59Z",
+  "last_changed": "2026-12-25T22:54:03Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Selfmanagement research.pdf\""
   },
-  "sha256": "eeded79bde4b86c18a2601ae2bfda68058432503ef335e1cd53265702ebd192b",
+  "sha256": "2889f90b3c4c5ab64b9844553c04834c99fb48f32805c3f746028b7799aaf2bc",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4046"
 }

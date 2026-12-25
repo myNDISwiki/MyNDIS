@@ -1,5 +1,5 @@
 {
-  "bytes": 5319,
+  "bytes": 5320,
   "content_type": "application/pdf",
   "directory": "resources/5b981051cf04568bf34dcf497e5f366a7be35b2a31b032a0dcd8e338b48fda68",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/view/pdf/content_recent/page_1",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-24T22:53:59Z",
+  "last_changed": "2026-12-25T22:54:03Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Recent content.pdf\""
   },
-  "sha256": "2dd6e4dc42a326b24254486e8f7f44e9b197213c61ceb74a42e42a02a96364d6",
+  "sha256": "931bc2327ecd6c11725bccc76342fd6edca1a667cd7ea739522ec2e4c5747226",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/view/pdf/content_recent/page_1"
 }
