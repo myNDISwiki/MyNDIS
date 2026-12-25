@@ -1,8 +1,5 @@
 # Victorian Government latest changes
 
-Checked: 2026-12-25T07:45:19Z
+Checked: 2026-12-25T19:22:55Z
 
-## MODIFIED
-
-- https://www.vic.gov.au/early-childhood-update-august-2025/information-sharing-and-maram-reforms
-
+No page changes detected in this run.
