@@ -1,5 +1,5 @@
 {
-  "bytes": 91519,
+  "bytes": 91520,
   "content_type": "application/pdf",
   "directory": "resources/f98d0392f01a0b09932ed88bcae88da3838ca5215edc5c9fa9827cb6fa8bec5f",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4008",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-25T22:54:03Z",
+  "last_changed": "2026-12-26T21:50:01Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Quarterly report supplements.pdf\""
   },
-  "sha256": "b7bab965d5d8d2cc638487377a2962a5f5cbf6b6fe009a3218421f8797c8dd29",
+  "sha256": "ca1efbd495dbfe212f546a2e420f5f046074f2397cd63abb3225692be0822c38",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4008"
 }
