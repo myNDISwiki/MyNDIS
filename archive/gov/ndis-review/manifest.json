@@ -2,7 +2,7 @@
   "seeds": [
     "https://www.ndisreview.gov.au/"
   ],
-  "checked_at": "2026-12-25T22:46:34Z",
+  "checked_at": "2026-12-26T21:42:01Z",
   "status": "partial",
   "fetch_failures": [
     "https://www.ndisreview.gov.au/terms-of-reference.html: curl: (22) The requested URL returned error: 404\ncurl: (22) The requested URL returned error: 404\ncurl: (22) The requested URL returned error: 404",
@@ -71,19 +71,19 @@
   ],
   "items": {
     "https://www.ndisreview.gov.au/": {
-      "sha256": "d02bf35b223a3c7962021ce88eddf9ac0500e5ad8c80e2e3e10ef0477e730f72",
+      "sha256": "c20f00b26022dd45bfa3f43af2102112c16252b1d3aebda6587b16f3fa7350c9",
       "path": "archive/gov/ndis-review/index/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/"
     },
     "https://www.ndisreview.gov.au/about": {
-      "sha256": "2aa79bc58c427ab9d9c58783c10c8964258b4582b5cc1701fe634a7fc0b6af34",
+      "sha256": "5a54d27b522c2110cd7fd57a2df3ff31af854f9de0da4a9046331013e1e80bcf",
       "path": "archive/gov/ndis-review/about/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/about"
     },
     "https://www.ndisreview.gov.au/accessibility": {
-      "sha256": "112644dfba735582980e70e1ec8a86c4c2fd877b003d8e4461eacfd6187a25f5",
+      "sha256": "3a584a95c7b8b7f11d31b9d736950c560a99093e1de4454692b6f6e8400a1cc3",
       "path": "archive/gov/ndis-review/accessibility/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/accessibility"
@@ -96,7 +96,7 @@
     },
     "https://www.ndisreview.gov.au/changing-participant-experience.html": {},
     "https://www.ndisreview.gov.au/contact-us": {
-      "sha256": "b0040709e7e801e5958e73fef644bf84796473a340edbd5df1fa3330de75e25f",
+      "sha256": "a33e3e9b3ef53f742ee9eca1094cdaaec4017d1dc67844077bab8aae54ae2155",
       "path": "archive/gov/ndis-review/contact-us/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/contact-us"
@@ -108,7 +108,7 @@
       "canonical_url": "https://www.ndisreview.gov.au/contact-us.html"
     },
     "https://www.ndisreview.gov.au/copyright-and-disclaimer": {
-      "sha256": "27306770133e727e259bfdf1e5866003ab9055606921e84ce4571806f0121b9f",
+      "sha256": "3f14aa3f1bdbada7fec4d5c63c4f775d3160c5adc6ba23a64acef0fea9f1048c",
       "path": "archive/gov/ndis-review/copyright-and-disclaimer/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/copyright-and-disclaimer"
@@ -121,13 +121,13 @@
     },
     "https://www.ndisreview.gov.au/ecosystem-supports.html": {},
     "https://www.ndisreview.gov.au/events": {
-      "sha256": "5f6a0ec5b2f01103083178b2479a2320f2dd319288d6ef00deb1b15db4bd9fea",
+      "sha256": "3f7da719c59800f5875b5ebd1f17e8865499e32d8315fbb8b6b225548849a9c3",
       "path": "archive/gov/ndis-review/events/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/events"
     },
     "https://www.ndisreview.gov.au/events.html": {
-      "sha256": "178c47fd7959920c9942a730105770a86994f915e4752ac6618e223856ba83f3",
+      "sha256": "bc9fb34d139064c623af79e61a7601e311772e1cfbc9ac3a7728e3013056d9ba",
       "path": "archive/gov/ndis-review/events.html/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/events.html"
@@ -155,19 +155,19 @@
     "https://www.ndisreview.gov.au/index-5.html": {},
     "https://www.ndisreview.gov.au/index-6.html": {},
     "https://www.ndisreview.gov.au/news": {
-      "sha256": "c48723e5060fcc2330c40d3c031dc680df71c30c30ae6a2685b90d743e747aec",
+      "sha256": "ca7cec2be107ce4cc42ec57eaeade7c475669f3f7cace8d2256c89c71b3919ef",
       "path": "archive/gov/ndis-review/news/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/news"
     },
     "https://www.ndisreview.gov.au/news/final-report-has-been-published.html": {
-      "sha256": "3af391c9dcd253080a9ab97422cd71c3d82275f890fc438a405778fbf9fbdac1",
+      "sha256": "14b3aeff2e5fbd1a84b0e62a82a634dfca0efc543c3771c00b58e75311458c23",
       "path": "archive/gov/ndis-review/news/final-report-has-been-published.html/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/news/final-report-has-been-published.html"
     },
     "https://www.ndisreview.gov.au/privacy": {
-      "sha256": "b551b192072048e177f10c0f0cf376bf5469cd1c482164ee0779c56a561af315",
+      "sha256": "0518c3576f52c26cc53b3e23ad4a1841259614c8821da0fda020a2ef80eb698a",
       "path": "archive/gov/ndis-review/privacy/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/privacy"
@@ -176,13 +176,13 @@
     "https://www.ndisreview.gov.au/reports/our-final-report-guide-people-disability-and-their-families-2023": {},
     "https://www.ndisreview.gov.au/reports/working-together-deliver-ndis.html": {},
     "https://www.ndisreview.gov.au/resources": {
-      "sha256": "9f49b7884197183d59f6fbd7ec558e8362c793eced26117a2b961b072aa2a398",
+      "sha256": "bcf48dfb3ff2467ba566ae4d0c0b993212ff5cc641508380ef60a6fbe70dd95a",
       "path": "archive/gov/ndis-review/resources/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/resources"
     },
     "https://www.ndisreview.gov.au/resources.html": {
-      "sha256": "e2904f54c7e9868dd9a6e2ee13787ffdeb328074c3ab7b95b2e6770847b8c53d",
+      "sha256": "9b262ec5cdcd475019dfd6e9f0e18b3d73b34bf2dd8c69c0a4d6564d8635920f",
       "path": "archive/gov/ndis-review/resources.html/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/resources.html"
@@ -199,73 +199,73 @@
       "canonical_url": "https://www.ndisreview.gov.au/resources/fact-sheet"
     },
     "https://www.ndisreview.gov.au/resources/fact-sheet/access-support-needs-assessment-and-budget-setting.html": {
-      "sha256": "620e086ac5e1f7016aa2446709c26c35cc5f9d074ead759186b01fb962a51ca7",
+      "sha256": "9d34e3eae01f4a5a92d391a147583a587915f27971301b95b626aeac20cfe4cf",
       "path": "archive/gov/ndis-review/resources/fact-sheet/access-support-needs-assessment-and-budget-setting.html/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/resources/fact-sheet/access-support-needs-assessment-and-budget-setting.html"
     },
     "https://www.ndisreview.gov.au/resources/fact-sheet/commissioned-reports.html": {
-      "sha256": "2f9e9501aeb01748068f5c1e95d89325f8581f80c9da2a0925b55994be8105cd",
+      "sha256": "c535de4c2d8e07735faa582382bc18810d42e28399c3c95fe794c15c716fadd5",
       "path": "archive/gov/ndis-review/resources/fact-sheet/commissioned-reports.html/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/resources/fact-sheet/commissioned-reports.html"
     },
     "https://www.ndisreview.gov.au/resources/fact-sheet/connected-system-supports-all-people-disability.html": {
-      "sha256": "0a99f1ac42e6bc20b39560eb43d4c87b5b7c67f4c924c5709d85068604eb9e44",
+      "sha256": "13ae22a0a3471754c6c09d2aeeb340e9bb63c73c9bb428a4f7bc8c45236a079d",
       "path": "archive/gov/ndis-review/resources/fact-sheet/connected-system-supports-all-people-disability.html/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/resources/fact-sheet/connected-system-supports-all-people-disability.html"
     },
     "https://www.ndisreview.gov.au/resources/fact-sheet/disability-service-providers.html": {
-      "sha256": "30f8719fd83254bbf634d7e8be1d7374c95f5623b061dbba7debcc049c4aa58c",
+      "sha256": "7c09046dfb8dc2aa106832279ab69809d3570747e1c79828162efd879719fc95",
       "path": "archive/gov/ndis-review/resources/fact-sheet/disability-service-providers.html/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/resources/fact-sheet/disability-service-providers.html"
     },
     "https://www.ndisreview.gov.au/resources/fact-sheet/disability-support-workers.html": {
-      "sha256": "671599f2765e764a719680dc69266ab1771bd5d2fa895a73c787fa5b509f3d7a",
+      "sha256": "55fa6d1cfe9e345c3e970dab7a0db355e84bea8434366c4a08ba9f649ff7b8a1",
       "path": "archive/gov/ndis-review/resources/fact-sheet/disability-support-workers.html/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/resources/fact-sheet/disability-support-workers.html"
     },
     "https://www.ndisreview.gov.au/resources/fact-sheet/finding-your-way-around-help-navigator.html": {
-      "sha256": "2566d52850028918268cf9de36a91cdf56d8eb450996c8c240010bab0e9ebf6e",
+      "sha256": "3a1c0ae69ee8b4b83e14618dc1fd6c6df7f4c6c26e396acc90015d4080d99ebb",
       "path": "archive/gov/ndis-review/resources/fact-sheet/finding-your-way-around-help-navigator.html/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/resources/fact-sheet/finding-your-way-around-help-navigator.html"
     },
     "https://www.ndisreview.gov.au/resources/fact-sheet/first-nations-communities.html": {
-      "sha256": "25a56116a64d933597a3fffcbea784b3c7ad0c9370be429730f9dff31c568cf6",
+      "sha256": "a3c463519a7818d5a0c78dd9763800700e4255a8f33359f7def2e117feabf86e",
       "path": "archive/gov/ndis-review/resources/fact-sheet/first-nations-communities.html/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/resources/fact-sheet/first-nations-communities.html"
     },
     "https://www.ndisreview.gov.au/resources/fact-sheet/foundational-supports-all-people-disability.html": {
-      "sha256": "8f59428278c5056a9cf543000ffe5580f2181949155d26b04cf9707b474a7e37",
+      "sha256": "afb032d8dfe90bfb508debaec9e3e301e6c91c234f1ac36e4832d7fb69ef0a1d",
       "path": "archive/gov/ndis-review/resources/fact-sheet/foundational-supports-all-people-disability.html/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/resources/fact-sheet/foundational-supports-all-people-disability.html"
     },
     "https://www.ndisreview.gov.au/resources/fact-sheet/frequently-asked-questions.html": {
-      "sha256": "cc69826b07ca040cb0b247ec3e3506551a046992e6af8b4dc6deeedb1d0d0821",
+      "sha256": "45c6b94ca84fab5ac7e1d0ee08eae0797f7df9884b021e72508e22eacdc5b87a",
       "path": "archive/gov/ndis-review/resources/fact-sheet/frequently-asked-questions.html/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/resources/fact-sheet/frequently-asked-questions.html"
     },
     "https://www.ndisreview.gov.au/resources/fact-sheet/housing-and-living-supports.html": {
-      "sha256": "90dcd95de96a0da5f7cf138b19c037a4560ab23bbad3275d948497c606802b6b",
+      "sha256": "7fcda8bac3eaff468a8d52d60bfbccc69bb08a3b8510c95d769b1d2fe96deaf1",
       "path": "archive/gov/ndis-review/resources/fact-sheet/housing-and-living-supports.html/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/resources/fact-sheet/housing-and-living-supports.html"
     },
     "https://www.ndisreview.gov.au/resources/fact-sheet/new-connected-system-support-and-new-early-intervention-ndis-pathway.html": {
-      "sha256": "b40578227cf70ed638d5536c4451bd6d0f54ef6cbbc3f55551be80ac5cb0f147",
+      "sha256": "59c74c1fc376ee70263a27de1766e402f61c95a774ecdada2d30114cf41808ed",
       "path": "archive/gov/ndis-review/resources/fact-sheet/new-connected-system-support-and-new-early-intervention-ndis-pathway.html/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/resources/fact-sheet/new-connected-system-support-and-new-early-intervention-ndis-pathway.html"
     },
     "https://www.ndisreview.gov.au/resources/fact-sheet/psychosocial-supports.html": {
-      "sha256": "64986ad5b549ebd433af02d2038b2ccae51e2d9ab2bf586621a2bd0a548bad69",
+      "sha256": "ac667473a91be19dc8982a194ebd0f276187a44f122ef479de64aa667cca4762",
       "path": "archive/gov/ndis-review/resources/fact-sheet/psychosocial-supports.html/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/resources/fact-sheet/psychosocial-supports.html"
@@ -282,7 +282,7 @@
     "https://www.ndisreview.gov.au/resources/reports/endnotes": {},
     "https://www.ndisreview.gov.au/resources/reports/endnotes.html": {},
     "https://www.ndisreview.gov.au/resources/reports/our-final-report-guide-people-disability-and-their-families-2023.html": {
-      "sha256": "cc1bb91456c11e39d9cdc19c291255f761f0c4eec3bb57b3220099912772a156",
+      "sha256": "d9cd9fd10bf744a7dd00483056442b856216681a6ebad6cdf60ceb8ca949da05",
       "path": "archive/gov/ndis-review/resources/reports/our-final-report-guide-people-disability-and-their-families-2023.html/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/resources/reports/our-final-report-guide-people-disability-and-their-families-2023.html"
@@ -296,13 +296,13 @@
       "canonical_url": "https://www.ndisreview.gov.au/resources/reports/working-together-deliver-ndis"
     },
     "https://www.ndisreview.gov.au/resources/reports/working-together-deliver-ndis-supporting-analysis.html": {
-      "sha256": "2f436f2bb5a0d2c7f037f1fdd3732ea6796dc042e60a518b14124b816d2734b6",
+      "sha256": "a8d8bb30795cc6085edde86581b11ebe2339da39f97c38250e26d7e95ec73732",
       "path": "archive/gov/ndis-review/resources/reports/working-together-deliver-ndis-supporting-analysis.html/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/resources/reports/working-together-deliver-ndis-supporting-analysis.html"
     },
     "https://www.ndisreview.gov.au/resources/reports/working-together-deliver-ndis.html": {
-      "sha256": "e9108793e6571d188ac6ff866687e1e687be6bbc5278966148b384dc0e13d9a0",
+      "sha256": "53f491c845cdf1c6cf27d934b115121d62e2bb7283240b544b305d56e71ad3e4",
       "path": "archive/gov/ndis-review/resources/reports/working-together-deliver-ndis.html/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/resources/reports/working-together-deliver-ndis.html"
@@ -813,7 +813,7 @@
       "canonical_url": "https://www.ndisreview.gov.au/sites/default/files/resource/download/working-together-ndis-review-final-report.pdf"
     },
     "https://www.ndisreview.gov.au/sites/default/files/terms-of-reference-easy-read": {
-      "sha256": "ed1cae38227f8baed04aef439ae02625713ac837c222ea9223cdbe4b63539d3c",
+      "sha256": "f97f342de42fac19195a9cbfa3685ab8fa6798db2ae905b4ad48c85e908f9114",
       "path": "archive/gov/ndis-review/sites/default/files/terms-of-reference-easy-read/current.html",
       "content_type": "text/html",
       "canonical_url": "https://www.ndisreview.gov.au/sites/default/files/terms-of-reference-easy-read"
