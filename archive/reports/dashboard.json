@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-27T21:04:15Z",
+  "generated_at": "2026-12-27T23:45:00Z",
   "domains": [
     {
       "id": "dataresearch",
       "name": "NDIS data and research",
       "status": "partial",
-      "last_checked": "2026-12-26T21:50:01Z",
+      "last_checked": "2026-12-27T23:17:07Z",
       "tracked_pages": 131,
       "registry": "../dataresearch/manifest.json",
       "latest": "../dataresearch/latest-run.json",
       "changes": {
         "NEW": 0,
-        "MODIFIED": 253,
+        "MODIFIED": 11,
         "REMOVED": 0
       }
     },
@@ -171,18 +171,6 @@
     }
   ],
   "issues": [
-    {
-      "project": "NDIS data and research",
-      "severity": "warning",
-      "message": "25 capture error(s); successful captures were retained.",
-      "href": "../archive/dataresearch/latest-run.json"
-    },
-    {
-      "project": "NDIS data and research",
-      "severity": "info",
-      "message": "49 resource(s) excluded by robots.txt.",
-      "href": "../archive/dataresearch/latest-run.json"
-    },
     {
       "project": "NDIS data and research",
       "severity": "warning",

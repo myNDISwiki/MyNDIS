@@ -1,0 +1,421 @@
+{
+  "attempted": 1340,
+  "captured": 1340,
+  "checked_at": "2026-12-27T23:17:07Z",
+  "errors": [],
+  "events": [
+    {
+      "checked_at": "2026-12-27T23:17:07Z",
+      "event": "changed",
+      "kind": "page",
+      "new_hash": "8a8352cc58df70cbab137b4f38c4441cf45e557be28a0bc0d6deef991e7bc49d",
+      "previous_hash": "99f6eca9c162a63a01f46405da87ea876276c03cd8eb8225ef301e4a861ea4de",
+      "url": "https://dataresearch.ndis.gov.au/sitemap"
+    },
+    {
+      "checked_at": "2026-12-27T23:17:07Z",
+      "event": "changed",
+      "kind": "page",
+      "new_hash": "a464f822bc6a28731a31c2be8633b8bf3bed0096b65f0f8a9140831762d12f5f",
+      "previous_hash": "c5323abb20e44e35de97c7cc34103d8922e20e84e005594e3e9f15aa137bd59c",
+      "url": "https://dataresearch.ndis.gov.au/"
+    },
+    {
+      "checked_at": "2026-12-27T23:17:07Z",
+      "event": "changed",
+      "kind": "page",
+      "new_hash": "b2ca5b5504bfdc9eff02add57caa0e8c8ec146b07094ccd93ad62a6da6c287c3",
+      "previous_hash": "7ab71dfd46c93e9e6bf8e5c2dce28493e072ef65f3007f75c6594a7bfa7af8f9",
+      "url": "https://dataresearch.ndis.gov.au/about"
+    },
+    {
+      "checked_at": "2026-12-27T23:17:07Z",
+      "event": "changed",
+      "kind": "page",
+      "new_hash": "f7c7063bd998bf931b9a8f5a66a888599bbe897040708ffbe252a185c82d6e23",
+      "previous_hash": "d1739d7cf16832c174559d1940d96bb92968da70adb9d87221676ca5a1515cd1",
+      "url": "https://dataresearch.ndis.gov.au/about/insights-forums"
+    },
+    {
+      "checked_at": "2026-12-27T23:17:07Z",
+      "event": "changed",
+      "kind": "page",
+      "new_hash": "93535fbae6c543d9f2285e38d9d16c6e52fb1dccf2d3c6517400138d4f886960",
+      "previous_hash": "1be12bc7f4b6ec194d7ccbd8c0d1ff5eb1754bcec14de9387a28244ca7618022",
+      "url": "https://dataresearch.ndis.gov.au/copyright"
+    },
+    {
+      "checked_at": "2026-12-27T23:17:07Z",
+      "event": "changed",
+      "kind": "page",
+      "new_hash": "9b97d01a7d03c53b56c47be3750483b45545ad261f40e6917f1c00bb799e1c0d",
+      "previous_hash": "3edbb96ebba08dddfeae8813336843368acdae2ee0f5a4fdc52f898187aa5314",
+      "url": "https://dataresearch.ndis.gov.au/data-and-research"
+    },
+    {
+      "checked_at": "2026-12-27T23:17:07Z",
+      "event": "changed",
+      "kind": "page",
+      "new_hash": "1a8dab45376c5a33b9de339b4d019c6215a9da862e11e8546b092cfa103dccf7",
+      "previous_hash": "76d19912ad1141cd9ae5929049c88935d26e050d00882ba97b756f91ca3f85fc",
+      "url": "https://dataresearch.ndis.gov.au/datasets"
+    },
+    {
+      "checked_at": "2026-12-27T23:17:07Z",
+      "event": "changed",
+      "kind": "page",
+      "new_hash": "c3ecfadeaa890ebb17ece1c188b55a4259ca3829efeb8400a9e79346bfbcea52",
+      "previous_hash": "8525792abab952722747a679ffa6a4a995c754c8934e164beac6b4d533e54c7c",
+      "url": "https://dataresearch.ndis.gov.au/datasets/participant-datasets"
+    },
+    {
+      "checked_at": "2026-12-27T23:17:07Z",
+      "event": "changed",
+      "kind": "page",
+      "new_hash": "0534393335c5e9bf7c4bbe4c78cf18932d885659960403cfada5ac2f55d0b869",
+      "previous_hash": "4f9dae1605d89357d385e3dada244d4e6edb50e5ae9397d3ac3f3633fdd8ed8f",
+      "url": "https://dataresearch.ndis.gov.au/datasets/payments-datasets"
+    },
+    {
+      "checked_at": "2026-12-27T23:17:07Z",
+      "event": "changed",
+      "kind": "page",
+      "new_hash": "f4402d104406a58c31fd6b8fadb30e8d2caf3c2a52782342948184f760986c39",
+      "previous_hash": "216985d43eabb44f06d0c6d9a8157fa52223fd2b2ac82673ba2653656dd0ab7c",
+      "url": "https://dataresearch.ndis.gov.au/datasets/provider-datasets"
+    },
+    {
+      "checked_at": "2026-12-27T23:17:07Z",
+      "event": "changed",
+      "kind": "page",
+      "new_hash": "16ee90a99c88be15f711f7ac925f1f3c0285a07da8a5e3760be9e16194899c96",
+      "previous_hash": "d883018e30bc216de86a546f12e9d53b6c87e4d2a76cabf87942435e79683240",
+      "url": "https://dataresearch.ndis.gov.au/explore-data"
+    }
+  ],
+  "external_links_and_embeds": {
+    "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fabout": [
+      "https://dataresearch.ndis.gov.au/about"
+    ],
+    "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fabout%2Finsights-forums": [
+      "https://dataresearch.ndis.gov.au/about/insights-forums"
+    ],
+    "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fcopyright": [
+      "https://dataresearch.ndis.gov.au/copyright"
+    ],
+    "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fdata-and-research": [
+      "https://dataresearch.ndis.gov.au/",
+      "https://dataresearch.ndis.gov.au/data-and-research"
+    ],
+    "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fdatasets": [
+      "https://dataresearch.ndis.gov.au/datasets"
+    ],
+    "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fdatasets%2Fparticipant-datasets": [
+      "https://dataresearch.ndis.gov.au/datasets/participant-datasets"
+    ],
+    "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fdatasets%2Fpayments-datasets": [
+      "https://dataresearch.ndis.gov.au/datasets/payments-datasets"
+    ],
+    "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fdatasets%2Fprovider-datasets": [
+      "https://dataresearch.ndis.gov.au/datasets/provider-datasets"
+    ],
+    "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fexplore-data": [
+      "https://dataresearch.ndis.gov.au/explore-data"
+    ],
+    "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fsitemap": [
+      "https://dataresearch.ndis.gov.au/sitemap"
+    ],
+    "https://cloud.email.ndis.gov.au/newsletter-signup": [
+      "https://dataresearch.ndis.gov.au/",
+      "https://dataresearch.ndis.gov.au/about",
+      "https://dataresearch.ndis.gov.au/about/insights-forums",
+      "https://dataresearch.ndis.gov.au/copyright",
+      "https://dataresearch.ndis.gov.au/data-and-research",
+      "https://dataresearch.ndis.gov.au/datasets",
+      "https://dataresearch.ndis.gov.au/datasets/participant-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/provider-datasets",
+      "https://dataresearch.ndis.gov.au/explore-data",
+      "https://dataresearch.ndis.gov.au/sitemap"
+    ],
+    "https://connect.facebook.net/": [
+      "https://dataresearch.ndis.gov.au/",
+      "https://dataresearch.ndis.gov.au/about",
+      "https://dataresearch.ndis.gov.au/about/insights-forums",
+      "https://dataresearch.ndis.gov.au/copyright",
+      "https://dataresearch.ndis.gov.au/data-and-research",
+      "https://dataresearch.ndis.gov.au/datasets",
+      "https://dataresearch.ndis.gov.au/datasets/participant-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/provider-datasets",
+      "https://dataresearch.ndis.gov.au/explore-data",
+      "https://dataresearch.ndis.gov.au/sitemap"
+    ],
+    "https://creativecommons.org.au/": [
+      "https://dataresearch.ndis.gov.au/copyright"
+    ],
+    "https://data.ndis.gov.au/node/3295": [
+      "https://dataresearch.ndis.gov.au/datasets",
+      "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/provider-datasets"
+    ],
+    "https://data.ndis.gov.au/public-data-sharing": [
+      "https://dataresearch.ndis.gov.au/about"
+    ],
+    "https://data.ndis.gov.au/sitemap": [
+      "https://dataresearch.ndis.gov.au/",
+      "https://dataresearch.ndis.gov.au/about",
+      "https://dataresearch.ndis.gov.au/about/insights-forums",
+      "https://dataresearch.ndis.gov.au/copyright",
+      "https://dataresearch.ndis.gov.au/data-and-research",
+      "https://dataresearch.ndis.gov.au/datasets",
+      "https://dataresearch.ndis.gov.au/datasets/participant-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/provider-datasets",
+      "https://dataresearch.ndis.gov.au/explore-data",
+      "https://dataresearch.ndis.gov.au/sitemap"
+    ],
+    "https://f1-oc.readspeaker.com/": [
+      "https://dataresearch.ndis.gov.au/",
+      "https://dataresearch.ndis.gov.au/about",
+      "https://dataresearch.ndis.gov.au/about/insights-forums",
+      "https://dataresearch.ndis.gov.au/copyright",
+      "https://dataresearch.ndis.gov.au/data-and-research",
+      "https://dataresearch.ndis.gov.au/datasets",
+      "https://dataresearch.ndis.gov.au/datasets/participant-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/provider-datasets",
+      "https://dataresearch.ndis.gov.au/explore-data",
+      "https://dataresearch.ndis.gov.au/sitemap"
+    ],
+    "https://f1-oc.readspeaker.com/script/8973/webReader/webReader.js?lang=en_au&pids=wr": [
+      "https://dataresearch.ndis.gov.au/",
+      "https://dataresearch.ndis.gov.au/about",
+      "https://dataresearch.ndis.gov.au/about/insights-forums",
+      "https://dataresearch.ndis.gov.au/copyright",
+      "https://dataresearch.ndis.gov.au/data-and-research",
+      "https://dataresearch.ndis.gov.au/datasets",
+      "https://dataresearch.ndis.gov.au/datasets/participant-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/provider-datasets",
+      "https://dataresearch.ndis.gov.au/explore-data",
+      "https://dataresearch.ndis.gov.au/sitemap"
+    ],
+    "https://fonts.googleapis.com/css?family=Asap%3A400%2C500%2C600%2C700%7COpen+Sans%3A300%2C400%2C600%2C700": [
+      "https://dataresearch.ndis.gov.au/",
+      "https://dataresearch.ndis.gov.au/about",
+      "https://dataresearch.ndis.gov.au/about/insights-forums",
+      "https://dataresearch.ndis.gov.au/copyright",
+      "https://dataresearch.ndis.gov.au/data-and-research",
+      "https://dataresearch.ndis.gov.au/datasets",
+      "https://dataresearch.ndis.gov.au/datasets/participant-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/provider-datasets",
+      "https://dataresearch.ndis.gov.au/explore-data",
+      "https://dataresearch.ndis.gov.au/sitemap"
+    ],
+    "https://fonts.gstatic.com/": [
+      "https://dataresearch.ndis.gov.au/",
+      "https://dataresearch.ndis.gov.au/about",
+      "https://dataresearch.ndis.gov.au/about/insights-forums",
+      "https://dataresearch.ndis.gov.au/copyright",
+      "https://dataresearch.ndis.gov.au/data-and-research",
+      "https://dataresearch.ndis.gov.au/datasets",
+      "https://dataresearch.ndis.gov.au/datasets/participant-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/provider-datasets",
+      "https://dataresearch.ndis.gov.au/explore-data",
+      "https://dataresearch.ndis.gov.au/sitemap"
+    ],
+    "https://myplace.ndis.gov.au/ndisstorefront": [
+      "https://dataresearch.ndis.gov.au/sitemap"
+    ],
+    "https://myplace.ndis.gov.au/supplier": [
+      "https://dataresearch.ndis.gov.au/sitemap"
+    ],
+    "https://twitter.com/NDIS": [
+      "https://dataresearch.ndis.gov.au/",
+      "https://dataresearch.ndis.gov.au/about",
+      "https://dataresearch.ndis.gov.au/about/insights-forums",
+      "https://dataresearch.ndis.gov.au/copyright",
+      "https://dataresearch.ndis.gov.au/data-and-research",
+      "https://dataresearch.ndis.gov.au/datasets",
+      "https://dataresearch.ndis.gov.au/datasets/participant-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/provider-datasets",
+      "https://dataresearch.ndis.gov.au/explore-data",
+      "https://dataresearch.ndis.gov.au/sitemap"
+    ],
+    "https://webchat-widget.ndis.gov.au/ndia-ncc-webchat-widget.js": [
+      "https://dataresearch.ndis.gov.au/",
+      "https://dataresearch.ndis.gov.au/about",
+      "https://dataresearch.ndis.gov.au/about/insights-forums",
+      "https://dataresearch.ndis.gov.au/copyright",
+      "https://dataresearch.ndis.gov.au/data-and-research",
+      "https://dataresearch.ndis.gov.au/datasets",
+      "https://dataresearch.ndis.gov.au/datasets/participant-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/provider-datasets",
+      "https://dataresearch.ndis.gov.au/explore-data",
+      "https://dataresearch.ndis.gov.au/sitemap"
+    ],
+    "https://www.facebook.com/": [
+      "https://dataresearch.ndis.gov.au/",
+      "https://dataresearch.ndis.gov.au/about",
+      "https://dataresearch.ndis.gov.au/about/insights-forums",
+      "https://dataresearch.ndis.gov.au/copyright",
+      "https://dataresearch.ndis.gov.au/data-and-research",
+      "https://dataresearch.ndis.gov.au/datasets",
+      "https://dataresearch.ndis.gov.au/datasets/participant-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/provider-datasets",
+      "https://dataresearch.ndis.gov.au/explore-data",
+      "https://dataresearch.ndis.gov.au/sitemap"
+    ],
+    "https://www.facebook.com/NDISAus": [
+      "https://dataresearch.ndis.gov.au/",
+      "https://dataresearch.ndis.gov.au/about",
+      "https://dataresearch.ndis.gov.au/about/insights-forums",
+      "https://dataresearch.ndis.gov.au/copyright",
+      "https://dataresearch.ndis.gov.au/data-and-research",
+      "https://dataresearch.ndis.gov.au/datasets",
+      "https://dataresearch.ndis.gov.au/datasets/participant-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/provider-datasets",
+      "https://dataresearch.ndis.gov.au/explore-data",
+      "https://dataresearch.ndis.gov.au/sitemap"
+    ],
+    "https://www.googletagmanager.com/ns.html?id=GTM-W89TBRX": [
+      "https://dataresearch.ndis.gov.au/",
+      "https://dataresearch.ndis.gov.au/about",
+      "https://dataresearch.ndis.gov.au/about/insights-forums",
+      "https://dataresearch.ndis.gov.au/copyright",
+      "https://dataresearch.ndis.gov.au/data-and-research",
+      "https://dataresearch.ndis.gov.au/datasets",
+      "https://dataresearch.ndis.gov.au/datasets/participant-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/provider-datasets",
+      "https://dataresearch.ndis.gov.au/explore-data",
+      "https://dataresearch.ndis.gov.au/sitemap"
+    ],
+    "https://www.instagram.com/ndis_australia/": [
+      "https://dataresearch.ndis.gov.au/",
+      "https://dataresearch.ndis.gov.au/about",
+      "https://dataresearch.ndis.gov.au/about/insights-forums",
+      "https://dataresearch.ndis.gov.au/copyright",
+      "https://dataresearch.ndis.gov.au/data-and-research",
+      "https://dataresearch.ndis.gov.au/datasets",
+      "https://dataresearch.ndis.gov.au/datasets/participant-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/provider-datasets",
+      "https://dataresearch.ndis.gov.au/explore-data",
+      "https://dataresearch.ndis.gov.au/sitemap"
+    ],
+    "https://www.linkedin.com/company/national-disability-insurance-agency": [
+      "https://dataresearch.ndis.gov.au/",
+      "https://dataresearch.ndis.gov.au/about",
+      "https://dataresearch.ndis.gov.au/about/insights-forums",
+      "https://dataresearch.ndis.gov.au/copyright",
+      "https://dataresearch.ndis.gov.au/data-and-research",
+      "https://dataresearch.ndis.gov.au/datasets",
+      "https://dataresearch.ndis.gov.au/datasets/participant-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/provider-datasets",
+      "https://dataresearch.ndis.gov.au/explore-data",
+      "https://dataresearch.ndis.gov.au/sitemap"
+    ],
+    "https://www.ndis.gov.au/": [
+      "https://dataresearch.ndis.gov.au/",
+      "https://dataresearch.ndis.gov.au/about",
+      "https://dataresearch.ndis.gov.au/about/insights-forums",
+      "https://dataresearch.ndis.gov.au/copyright",
+      "https://dataresearch.ndis.gov.au/data-and-research",
+      "https://dataresearch.ndis.gov.au/datasets",
+      "https://dataresearch.ndis.gov.au/datasets/participant-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/provider-datasets",
+      "https://dataresearch.ndis.gov.au/explore-data",
+      "https://dataresearch.ndis.gov.au/sitemap"
+    ],
+    "https://www.ndis.gov.au/about-us/policies/disclaimers": [
+      "https://dataresearch.ndis.gov.au/",
+      "https://dataresearch.ndis.gov.au/about",
+      "https://dataresearch.ndis.gov.au/about/insights-forums",
+      "https://dataresearch.ndis.gov.au/copyright",
+      "https://dataresearch.ndis.gov.au/data-and-research",
+      "https://dataresearch.ndis.gov.au/datasets",
+      "https://dataresearch.ndis.gov.au/datasets/participant-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/provider-datasets",
+      "https://dataresearch.ndis.gov.au/explore-data",
+      "https://dataresearch.ndis.gov.au/sitemap"
+    ],
+    "https://www.ndis.gov.au/about-us/policies/privacy": [
+      "https://dataresearch.ndis.gov.au/",
+      "https://dataresearch.ndis.gov.au/about",
+      "https://dataresearch.ndis.gov.au/about/insights-forums",
+      "https://dataresearch.ndis.gov.au/copyright",
+      "https://dataresearch.ndis.gov.au/data-and-research",
+      "https://dataresearch.ndis.gov.au/datasets",
+      "https://dataresearch.ndis.gov.au/datasets/participant-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/provider-datasets",
+      "https://dataresearch.ndis.gov.au/explore-data",
+      "https://dataresearch.ndis.gov.au/sitemap"
+    ],
+    "https://www.ndis.gov.au/about-us/policies/terms-use": [
+      "https://dataresearch.ndis.gov.au/",
+      "https://dataresearch.ndis.gov.au/about",
+      "https://dataresearch.ndis.gov.au/about/insights-forums",
+      "https://dataresearch.ndis.gov.au/copyright",
+      "https://dataresearch.ndis.gov.au/data-and-research",
+      "https://dataresearch.ndis.gov.au/datasets",
+      "https://dataresearch.ndis.gov.au/datasets/participant-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/provider-datasets",
+      "https://dataresearch.ndis.gov.au/explore-data",
+      "https://dataresearch.ndis.gov.au/sitemap"
+    ],
+    "https://www.ndis.gov.au/about-us/publications/annual-financial-sustainability-reports": [
+      "https://dataresearch.ndis.gov.au/datasets/participant-datasets"
+    ],
+    "https://www.ndis.gov.au/contact": [
+      "https://dataresearch.ndis.gov.au/",
+      "https://dataresearch.ndis.gov.au/about",
+      "https://dataresearch.ndis.gov.au/about/insights-forums",
+      "https://dataresearch.ndis.gov.au/copyright",
+      "https://dataresearch.ndis.gov.au/data-and-research",
+      "https://dataresearch.ndis.gov.au/datasets",
+      "https://dataresearch.ndis.gov.au/datasets/participant-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/provider-datasets",
+      "https://dataresearch.ndis.gov.au/explore-data",
+      "https://dataresearch.ndis.gov.au/sitemap"
+    ],
+    "https://www.ndis.gov.au/contact/trademark-and-use-logo": [
+      "https://dataresearch.ndis.gov.au/copyright"
+    ],
+    "https://www.youtube.com/embed/mVjkSHVynqE?autoplay=0&rel=0&start=0": [
+      "https://dataresearch.ndis.gov.au/about/insights-forums"
+    ],
+    "https://www.youtube.com/embed/uF_OxmTK-gg?autoplay=0&rel=0&start=0": [
+      "https://dataresearch.ndis.gov.au/about/insights-forums"
+    ],
+    "https://www.youtube.com/user/DisabilityCare": [
+      "https://dataresearch.ndis.gov.au/",
+      "https://dataresearch.ndis.gov.au/about",
+      "https://dataresearch.ndis.gov.au/about/insights-forums",
+      "https://dataresearch.ndis.gov.au/copyright",
+      "https://dataresearch.ndis.gov.au/data-and-research",
+      "https://dataresearch.ndis.gov.au/datasets",
+      "https://dataresearch.ndis.gov.au/datasets/participant-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/payments-datasets",
+      "https://dataresearch.ndis.gov.au/datasets/provider-datasets",
+      "https://dataresearch.ndis.gov.au/explore-data",
+      "https://dataresearch.ndis.gov.au/sitemap"
+    ]
+  },
+  "pending": 1486,
+  "robots_exclusions": {},
+  "status": "partial"
+}

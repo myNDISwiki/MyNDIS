@@ -1,26 +1,26 @@
 # Data and research archive
 
-Last checked: 2026-12-26T21:50:01Z
+Last checked: 2026-12-27T23:17:07Z
 
 Status: **partial**
 
-Captured this run: 2799; pending: 0; errors: 25; robots exclusions: 49.
+Captured this run: 1340; pending: 1486; errors: 0; robots exclusions: 0.
 
 [Manifest](manifest.json) · [Run details and external embeds](latest-run.json)
 
 ## Captured resources
 
 - [https://dataresearch.ndis.gov.au/](resources/5c94165abb97908ac0f48e12cb23461902d134f9ac935042c8b4c55e085f3b4c/metadata.json) — page, 38388 bytes
-- [https://dataresearch.ndis.gov.au/about](resources/9e862c7d67dafb5c798e90c15ca35633a6fd3853239b452eb9fe3df80f1bd4a4/metadata.json) — page, 36466 bytes
-- [https://dataresearch.ndis.gov.au/about/insights-forums](resources/467101bb2f08b2bebd9b0ca5f14503d9ae87ffa202fe9a030c025665d4a42e17/metadata.json) — page, 35852 bytes
+- [https://dataresearch.ndis.gov.au/about](resources/9e862c7d67dafb5c798e90c15ca35633a6fd3853239b452eb9fe3df80f1bd4a4/metadata.json) — page, 36468 bytes
+- [https://dataresearch.ndis.gov.au/about/insights-forums](resources/467101bb2f08b2bebd9b0ca5f14503d9ae87ffa202fe9a030c025665d4a42e17/metadata.json) — page, 35853 bytes
 - [https://dataresearch.ndis.gov.au/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js](resources/a307f32cab6361a136c9244dbf7877346fd8ca94c428b7f5603c9034b1e68485/metadata.json) — file, 1239 bytes
-- [https://dataresearch.ndis.gov.au/copyright](resources/2b10cd05bbfe0521e42e2642dfb178dbdfd49df275b10630c86b9c30567562dd/metadata.json) — page, 36460 bytes
-- [https://dataresearch.ndis.gov.au/data-and-research](resources/d37f4181444502bb89eaf9ec155063e147669e55dd7dfff1960e0518361d5688/metadata.json) — page, 38389 bytes
-- [https://dataresearch.ndis.gov.au/datasets](resources/4355886ea4cac99e99c8663cb08191ffb234ab4ab7c917cec7c12557286fc573/metadata.json) — page, 38055 bytes
+- [https://dataresearch.ndis.gov.au/copyright](resources/2b10cd05bbfe0521e42e2642dfb178dbdfd49df275b10630c86b9c30567562dd/metadata.json) — page, 36459 bytes
+- [https://dataresearch.ndis.gov.au/data-and-research](resources/d37f4181444502bb89eaf9ec155063e147669e55dd7dfff1960e0518361d5688/metadata.json) — page, 38387 bytes
+- [https://dataresearch.ndis.gov.au/datasets](resources/4355886ea4cac99e99c8663cb08191ffb234ab4ab7c917cec7c12557286fc573/metadata.json) — page, 38056 bytes
 - [https://dataresearch.ndis.gov.au/datasets/participant-datasets](resources/db282f8e54bf5ff47f56ee9d5557dc2b9cb498b98a26809032db601e769b51ce/metadata.json) — page, 76665 bytes
-- [https://dataresearch.ndis.gov.au/datasets/payments-datasets](resources/59ccc433ccad43ac959c6bb772e5c5a7b35d65b1b6d2b38b3ae2c629e0201095/metadata.json) — page, 37078 bytes
-- [https://dataresearch.ndis.gov.au/datasets/provider-datasets](resources/4a5e4dbeb457a33c3bc52985c225da08fdc4f410db463daa2571e00f59365ee2/metadata.json) — page, 38947 bytes
-- [https://dataresearch.ndis.gov.au/explore-data](resources/be03dd223687c88434608f68386351259f2b07a1ff0231c2bd9d1ea312b3eb76/metadata.json) — page, 30913 bytes
+- [https://dataresearch.ndis.gov.au/datasets/payments-datasets](resources/59ccc433ccad43ac959c6bb772e5c5a7b35d65b1b6d2b38b3ae2c629e0201095/metadata.json) — page, 37077 bytes
+- [https://dataresearch.ndis.gov.au/datasets/provider-datasets](resources/4a5e4dbeb457a33c3bc52985c225da08fdc4f410db463daa2571e00f59365ee2/metadata.json) — page, 38948 bytes
+- [https://dataresearch.ndis.gov.au/explore-data](resources/be03dd223687c88434608f68386351259f2b07a1ff0231c2bd9d1ea312b3eb76/metadata.json) — page, 30912 bytes
 - [https://dataresearch.ndis.gov.au/media/1527/download?attachment=](resources/24cebeb39daa32e5ff4eabdfa23495caecdc9613f4b073c00364d10205d26871/metadata.json) — file, 48314 bytes
 - [https://dataresearch.ndis.gov.au/media/1528/download?attachment=](resources/69ba00f8506fe703096984825873a5d49efe7a7d24a5ba693d9320a6e5b08956/metadata.json) — file, 219189 bytes
 - [https://dataresearch.ndis.gov.au/media/1531/download?attachment=](resources/7b733f35af0ed6cbe5fc0776609690e19c91b44772e042b6c24cfa05d7e5e779/metadata.json) — file, 263422 bytes
