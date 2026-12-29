@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation/evidence-action",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-26T21:50:01Z",
+  "last_changed": "2026-12-29T01:54:11Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation%2Fevidence-action",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -148,7 +148,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 03:12:33 GMT"
   },
-  "sha256": "0d381355559f04912a8f9d1317e97c8f194bb2ecf7175bdd04508e02a8ed208e",
+  "sha256": "63e554790740e747642a597cf93c10f3e61afc8c81f9bd9540f9fe6fcd1cd70d",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/research-and-evaluation/evidence-action"
 }

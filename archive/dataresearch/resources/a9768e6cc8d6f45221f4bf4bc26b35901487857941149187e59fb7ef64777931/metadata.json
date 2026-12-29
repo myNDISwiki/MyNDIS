@@ -1,5 +1,5 @@
 {
-  "bytes": 30073,
+  "bytes": 30071,
   "content_type": "application/pdf",
   "directory": "resources/a9768e6cc8d6f45221f4bf4bc26b35901487857941149187e59fb7ef64777931",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4021",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-26T21:50:01Z",
+  "last_changed": "2026-12-29T01:54:11Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Animalassisted interventions.pdf\""
   },
-  "sha256": "0970e73027a3a090e555ea9f71c50cd79bccec60f420ac879f0e636f203c5036",
+  "sha256": "610fb9a95c0bfea433c6700bbeff55a81c0a6d248ca8f3ee097ebc964ae464e7",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4021"
 }

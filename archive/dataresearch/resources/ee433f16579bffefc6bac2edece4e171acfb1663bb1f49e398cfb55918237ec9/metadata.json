@@ -1,5 +1,5 @@
 {
-  "bytes": 62492,
+  "bytes": 62491,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/ee433f16579bffefc6bac2edece4e171acfb1663bb1f49e398cfb55918237ec9",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation/support-researchers",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-26T21:50:01Z",
+  "last_changed": "2026-12-29T01:54:11Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation%2Fsupport-researchers",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -160,7 +160,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 03:11:56 GMT"
   },
-  "sha256": "352348a61c832e31d7e263a0e2da6dd7331ea8f84634bd915c9ad461f0326551",
+  "sha256": "867d336619b20c5a59ee0e33aa36619e96ac5665c797459f9bcb8f433fd8be72",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/research-and-evaluation/support-researchers"
 }
