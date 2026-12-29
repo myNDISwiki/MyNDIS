@@ -5,55 +5,55 @@
   },
   "archive/gov/aph/bills/r7487/changelog.md": {
     "domain": "aph",
-    "sha256": "77fe501696cdafef6f4908ca5358edf75f110278bee6fbf1cfa1b7910231450d"
+    "sha256": "018178fd87bbd08b7009966eda322700585f017b397eb222229e228cd76ec1ce"
   },
   "archive/gov/aph/bills/r7487/current.html": {
     "domain": "aph",
-    "sha256": "a4588b5f5b26eec8ddb290cd5f00532643a9ed9674b10626a7f4224b0658a4e0"
+    "sha256": "47dc6fa2dbcc7fb971835208f81e1e58ac5f3b5de9ab760e235cc7afc60fb673"
   },
   "archive/gov/aph/bills/r7487/metadata.json": {
     "domain": "aph",
-    "sha256": "4502b3472bdfb95ef556e0ac5218687c832624e2ed3411c03ed00dd5dd90202e"
+    "sha256": "9efbc288229e39522645f9d907e42e3145519d60686f00d0ae5103beb063087a"
   },
   "archive/gov/engage-ndis/home/changelog.md": {
     "domain": "engage-ndis",
-    "sha256": "9f4f4c2acce6b26140ffd85cab74ac6c98d5d61e57b31cbf113f3cd438234a32"
+    "sha256": "b62dda9af858a22ca722ba714251c63d491f22dd20dea15c50f9b694bbfa0e4d"
   },
   "archive/gov/engage-ndis/home/current.html": {
     "domain": "engage-ndis",
-    "sha256": "bae444c51492b32a808e8669dcaa63f3a425dbf6cf4f3cf9e89a188ba91caa3f"
+    "sha256": "5e46c80221caaf20ec60407784d5eca31221894e93de61a329c6040a0cabc089"
   },
   "archive/gov/engage-ndis/home/metadata.json": {
     "domain": "engage-ndis",
-    "sha256": "04f842ae9b235490377853b4a181354ea2db27bd1d565f90f8d06c087c699222"
+    "sha256": "b553b16fba41d599b4de0e6c16e389f9e9cc24aa5483808b170cecabfc950a55"
   },
   "archive/gov/engage-ndis/index.html": {
     "domain": "engage-ndis",
-    "sha256": "9ef31a10f8f20d30ef8795420b15f2716abbc24bf643fba68fae5ce35148a5d5"
+    "sha256": "76fb69a04681b616d07bd6ca167d0c7739a1d69fa0611677f14fe8bf78abad4f"
   },
   "archive/gov/engage-ndis/manifest.json": {
     "domain": "engage-ndis",
-    "sha256": "f01c7625a5f819fd02147fa8c3660a04f9442dcc0aa5b952d7096bbfcee14e71"
+    "sha256": "cffce9f0e92fe98b725d650a688377ec6cd7f822475706e9884b917b6258f0e8"
   },
   "archive/gov/engage-ndis/pages/home/index.html": {
     "domain": "engage-ndis",
-    "sha256": "10d5311564fd536c1a1e9ff9afb2e29e94d16964a322b767b862454921b1ae99"
+    "sha256": "36ae73021f064fc8997c5f0466cf8bfbab8cbb379ef65542eb2ab14f5ce70f3a"
   },
   "archive/gov/engage-ndis/pages/projects/index.html": {
     "domain": "engage-ndis",
-    "sha256": "1ca8a627b1423632932884c1b10544f08f282b1ca4dced7ddcd40ea3443827f1"
+    "sha256": "a1ae295d8564b061183caf6d2bbf988a31cdace00e0f2d9a8ca7b1c2932e8963"
   },
   "archive/gov/engage-ndis/reforms-information/changelog.md": {
     "domain": "engage-ndis",
-    "sha256": "720e63ecfdc238e3f0ee403fffa56e9a9cd1e45e39f193a206cf14d39d8869b2"
+    "sha256": "fc01c58e89363fbec35fc42835421c39b21da65f0f977338e522820db24ef3a2"
   },
   "archive/gov/engage-ndis/reforms-information/current.html": {
     "domain": "engage-ndis",
-    "sha256": "8acf2aa9efb1f921145e2e0b221dad7e3e280aea497790d954308284be84c79a"
+    "sha256": "489215b8582ea6b51ed74a221f8e2661f005f7440fedab4dae7aa7e6418bbf1b"
   },
   "archive/gov/engage-ndis/reforms-information/metadata.json": {
     "domain": "engage-ndis",
-    "sha256": "908576608c21a6f8781a32437cf14852f9c9587acf6ae9299a4fe98e1ab36cbf"
+    "sha256": "34db68485e096e5024d8c99485feee2bd34d249aceb70a9f8860bc61e47a5500"
   },
   "archive/gov/health/national-autism-strategy-reference-group/README.md": {
     "domain": "health",
@@ -749,27 +749,27 @@
   },
   "archive/gov/ndia/independent-advisory-council/changelog.md": {
     "domain": "ndia",
-    "sha256": "ac2166972558c1f4f6c1138011a82f4a4edb56b23827535166a11a6b61bc8334"
+    "sha256": "7e9103bfcea5338185d38eba6705dfa9c1e5a0d458de16e991759737798ea290"
   },
   "archive/gov/ndia/independent-advisory-council/current.html": {
     "domain": "ndia",
-    "sha256": "5386bb3779439198908dfda4b3ba60f9c5a951c30059994b685a87a70afeef82"
+    "sha256": "05d22d8c44a0153a5104db9419bae7155b539e240eb0a211dfb8edab01c9e443"
   },
   "archive/gov/ndia/independent-advisory-council/metadata.json": {
     "domain": "ndia",
-    "sha256": "f9879f8eef8712d56d7bf253a557e4dbd8e70095ae8681382efa227da996dd47"
+    "sha256": "3bb5b3461eb8ca688cea0ad9216f4d7f83ddab6d8fb4764bd3b46837796dc91b"
   },
   "archive/gov/ndia/independent-advisory-council/site/changelog.md": {
     "domain": "ndia",
-    "sha256": "f346ed0b4d922127097169a3129b80a2bc72deb875bdf02e43e15b1249e06754"
+    "sha256": "9ab96d9b691a5294f3a6b5b836bcef4375cc37fa88f8619cbd1ea58cca5c5a85"
   },
   "archive/gov/ndia/independent-advisory-council/site/current.html": {
     "domain": "ndia",
-    "sha256": "56d5ee97bae9ac6d1a140d558445a4882a59a3109d058dfdbbc4c6e92cf76a2c"
+    "sha256": "0e8169974a36d8147161da581b7865d3615cc483cb39da5f5b96b94f01924b7d"
   },
   "archive/gov/ndia/independent-advisory-council/site/metadata.json": {
     "domain": "ndia",
-    "sha256": "3e7ee831a77f1135c19decd3ba1e1ebeac17e6ab6f8063d733fc1838709d426a"
+    "sha256": "6b645ef90d3e0b52886ccd151e114e8597b134ebffcbf7065fa9269a1741966f"
   },
   "archive/gov/ndia/reviewing-actuary/README.md": {
     "domain": "ndia",
@@ -805,11 +805,11 @@
   },
   "archive/gov/ndis-commission/manifest.json": {
     "domain": "ndis-commission",
-    "sha256": "bd8478798beb1ee10f620e7d956a72cb6e85816c971f51df04b8f99251fd9b79"
+    "sha256": "3b83e6e2b2a954a7b463db8b5a2fd409a17f73af5bf29303c7582ac6e940c1d6"
   },
   "archive/gov/ndis-review/about/current.html": {
     "domain": "ndis-review",
-    "sha256": "5a54d27b522c2110cd7fd57a2df3ff31af854f9de0da4a9046331013e1e80bcf"
+    "sha256": "75611378e05142d70dd95261944b73792625819f6cfda0cd23edc5a7e0bce602"
   },
   "archive/gov/ndis-review/accessibility.html/current.html": {
     "domain": "ndis-review",
@@ -817,7 +817,7 @@
   },
   "archive/gov/ndis-review/accessibility/current.html": {
     "domain": "ndis-review",
-    "sha256": "3a584a95c7b8b7f11d31b9d736950c560a99093e1de4454692b6f6e8400a1cc3"
+    "sha256": "6ceb2fdfd564ff78d6fa5d0ea7b20e71639d0739ad0a0f9d5dfee8c188392b07"
   },
   "archive/gov/ndis-review/contact-us.html/current.html": {
     "domain": "ndis-review",
@@ -825,7 +825,7 @@
   },
   "archive/gov/ndis-review/contact-us/current.html": {
     "domain": "ndis-review",
-    "sha256": "a33e3e9b3ef53f742ee9eca1094cdaaec4017d1dc67844077bab8aae54ae2155"
+    "sha256": "d78d5eb57876b770d1f171669c059523089abb84ca664bce95127bbe0440d2a6"
   },
   "archive/gov/ndis-review/copyright-and-disclaimer.html/current.html": {
     "domain": "ndis-review",
@@ -833,55 +833,55 @@
   },
   "archive/gov/ndis-review/copyright-and-disclaimer/current.html": {
     "domain": "ndis-review",
-    "sha256": "3f14aa3f1bdbada7fec4d5c63c4f775d3160c5adc6ba23a64acef0fea9f1048c"
+    "sha256": "31b9c81fd8167aab507f663e8e0d8cc05b239bdc014ca662fc59e38cb8d65ed9"
   },
   "archive/gov/ndis-review/events.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "bc9fb34d139064c623af79e61a7601e311772e1cfbc9ac3a7728e3013056d9ba"
+    "sha256": "1ec5a1b7142b1332aed7dc5b90b3af11d0f6c187a650fadef7177958b04e3318"
   },
   "archive/gov/ndis-review/events/current.html": {
     "domain": "ndis-review",
-    "sha256": "3f7da719c59800f5875b5ebd1f17e8865499e32d8315fbb8b6b225548849a9c3"
+    "sha256": "7fc418f58c8a4efd977c2a5033bae30b6e33ee2be44c81571d34c744107bce48"
   },
   "archive/gov/ndis-review/index/current.html": {
     "domain": "ndis-review",
-    "sha256": "c20f00b26022dd45bfa3f43af2102112c16252b1d3aebda6587b16f3fa7350c9"
+    "sha256": "d8a2358e3958b383e3d3f8e94a5754494399131f8fc53c5ed8a08d2e4ae32331"
   },
   "archive/gov/ndis-review/manifest.json": {
     "domain": "ndis-review",
-    "sha256": "ecd21bebf8388c9754c726eb7a24c5ffc23b9a0d397291759f19258cf0b04c54"
+    "sha256": "995e215fea77f3574af0caa2b17547c3115affb1dfca5961b240e77455a6f9fc"
   },
   "archive/gov/ndis-review/news/current.html": {
     "domain": "ndis-review",
-    "sha256": "ca7cec2be107ce4cc42ec57eaeade7c475669f3f7cace8d2256c89c71b3919ef"
+    "sha256": "e4d461e1187af9f18717159fb3e8116fdb49c87dee94da1e0298e38438f36252"
   },
   "archive/gov/ndis-review/news/final-report-has-been-published.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "14b3aeff2e5fbd1a84b0e62a82a634dfca0efc543c3771c00b58e75311458c23"
+    "sha256": "9570d19b042b636a3e848a86431fea10a80031a5a89f85a1a5f8797914193ca5"
   },
   "archive/gov/ndis-review/privacy/current.html": {
     "domain": "ndis-review",
-    "sha256": "0518c3576f52c26cc53b3e23ad4a1841259614c8821da0fda020a2ef80eb698a"
+    "sha256": "0634e62bd16c171079bfc8e616631930209fcf6a46d669635ecd487932cf3d7a"
   },
   "archive/gov/ndis-review/resources.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "9b262ec5cdcd475019dfd6e9f0e18b3d73b34bf2dd8c69c0a4d6564d8635920f"
+    "sha256": "7650b781ca128d54c19d0f602795f66077cd3c1c5e3a5f2304210cef85bde26b"
   },
   "archive/gov/ndis-review/resources/current.html": {
     "domain": "ndis-review",
-    "sha256": "bcf48dfb3ff2467ba566ae4d0c0b993212ff5cc641508380ef60a6fbe70dd95a"
+    "sha256": "0b2ed5689571c8e661dcbe144805f38f05490eae7fcf18378e07a2eff5150ea4"
   },
   "archive/gov/ndis-review/resources/fact-sheet/access-support-needs-assessment-and-budget-setting.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "9d34e3eae01f4a5a92d391a147583a587915f27971301b95b626aeac20cfe4cf"
+    "sha256": "b4054dbec20dade1e302e8d8a7c59ced78796793c5d9c7580217390688c24974"
   },
   "archive/gov/ndis-review/resources/fact-sheet/commissioned-reports.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "c535de4c2d8e07735faa582382bc18810d42e28399c3c95fe794c15c716fadd5"
+    "sha256": "29e37b6339835d405d0828eca4e9f846df49cde06042559ee3fe8a95749d67cc"
   },
   "archive/gov/ndis-review/resources/fact-sheet/connected-system-supports-all-people-disability.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "13ae22a0a3471754c6c09d2aeeb340e9bb63c73c9bb428a4f7bc8c45236a079d"
+    "sha256": "f71bd7aa099c41cce4bcc5716eda4d413961e4ee10faa24ef0c9aa8ca8f6b87a"
   },
   "archive/gov/ndis-review/resources/fact-sheet/current.html": {
     "domain": "ndis-review",
@@ -889,51 +889,51 @@
   },
   "archive/gov/ndis-review/resources/fact-sheet/disability-service-providers.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "7c09046dfb8dc2aa106832279ab69809d3570747e1c79828162efd879719fc95"
+    "sha256": "ccb9fc03447401db35feb77dc04b0e62da5a32b675921690c8ffa6be41901bc0"
   },
   "archive/gov/ndis-review/resources/fact-sheet/disability-support-workers.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "55fa6d1cfe9e345c3e970dab7a0db355e84bea8434366c4a08ba9f649ff7b8a1"
+    "sha256": "d54ed1816ed03ef03a17c224e5e6e061725e5bcfe123b938bee58ae74d012080"
   },
   "archive/gov/ndis-review/resources/fact-sheet/finding-your-way-around-help-navigator.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "3a1c0ae69ee8b4b83e14618dc1fd6c6df7f4c6c26e396acc90015d4080d99ebb"
+    "sha256": "323f7c4f6303342583478c2ff9025274bf46208b6c4ea48bd2f4437db426ee3a"
   },
   "archive/gov/ndis-review/resources/fact-sheet/first-nations-communities.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "a3c463519a7818d5a0c78dd9763800700e4255a8f33359f7def2e117feabf86e"
+    "sha256": "533b4ace625495352a11646df432ca7653554c0c47d0e43a19300fbcdb712d2e"
   },
   "archive/gov/ndis-review/resources/fact-sheet/foundational-supports-all-people-disability.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "afb032d8dfe90bfb508debaec9e3e301e6c91c234f1ac36e4832d7fb69ef0a1d"
+    "sha256": "271771fe12bda4425dee7ac28c43c541b4af15796c92bd8205e2e4ca43040e57"
   },
   "archive/gov/ndis-review/resources/fact-sheet/frequently-asked-questions.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "45c6b94ca84fab5ac7e1d0ee08eae0797f7df9884b021e72508e22eacdc5b87a"
+    "sha256": "300cf9d7b600458c8d996ec5759662c9d11f094bad5af0629bf686480a55e56b"
   },
   "archive/gov/ndis-review/resources/fact-sheet/housing-and-living-supports.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "7fcda8bac3eaff468a8d52d60bfbccc69bb08a3b8510c95d769b1d2fe96deaf1"
+    "sha256": "468d1f05b7f17724d8130f59c76debd4807f76a47af797b921b13d6a57990550"
   },
   "archive/gov/ndis-review/resources/fact-sheet/new-connected-system-support-and-new-early-intervention-ndis-pathway.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "59c74c1fc376ee70263a27de1766e402f61c95a774ecdada2d30114cf41808ed"
+    "sha256": "2e2f428bac4dc453e18ecb3483e9c42f4a83a9ac91e3adb54097022af0d68c4b"
   },
   "archive/gov/ndis-review/resources/fact-sheet/psychosocial-supports.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "ac667473a91be19dc8982a194ebd0f276187a44f122ef479de64aa667cca4762"
+    "sha256": "043475a700a17eabc46e1e2984a1e3d126e38e657398a7a6ea26d09556b47006"
   },
   "archive/gov/ndis-review/resources/reports/our-final-report-guide-people-disability-and-their-families-2023.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "d9cd9fd10bf744a7dd00483056442b856216681a6ebad6cdf60ceb8ca949da05"
+    "sha256": "2f60459fba592b792b97e6bbbc2aacde0a2dec48cd1e395bb8b2c22e4e7aef6f"
   },
   "archive/gov/ndis-review/resources/reports/working-together-deliver-ndis-supporting-analysis.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "a8d8bb30795cc6085edde86581b11ebe2339da39f97c38250e26d7e95ec73732"
+    "sha256": "3ccf8a38d3fb63bf5e2ff32903bcd734bfdab1f3ce19c5fedd9e9660c9839f36"
   },
   "archive/gov/ndis-review/resources/reports/working-together-deliver-ndis.html/current.html": {
     "domain": "ndis-review",
-    "sha256": "53f491c845cdf1c6cf27d934b115121d62e2bb7283240b544b305d56e71ad3e4"
+    "sha256": "2a0791318b86a85d64a2fd345b5333db271d1ca5af8e825cad3f49a5bd6078c5"
   },
   "archive/gov/ndis-review/resources/reports/working-together-deliver-ndis/current.html": {
     "domain": "ndis-review",
@@ -1269,1003 +1269,1003 @@
   },
   "archive/gov/ndis-review/sites/default/files/terms-of-reference-easy-read/current.html": {
     "domain": "ndis-review",
-    "sha256": "f97f342de42fac19195a9cbfa3685ab8fa6798db2ae905b4ad48c85e908f9114"
+    "sha256": "1608d22b3e13cdb126a555aa7f93765148520e969b448cd0bdc1a8822c09a6c3"
   },
   "archive/gov/vic-gov/pages/STEM-in-early-childhood/current.html": {
     "domain": "vic-gov",
-    "sha256": "a518e870b57fb0c89665af0b0923e9fd2185ef9d36aa2d7e63dc6afc988d010d"
+    "sha256": "0e864a47b0f3baa684730ac110ca4442660b069612e509a665b0bacb20ec507a"
   },
   "archive/gov/vic-gov/pages/about-thriving-kids/current.html": {
     "domain": "vic-gov",
-    "sha256": "57e1e254c41a4dee9ba5f4f2e3b3884318c16250f6c878c19b8eba9e9b73fa40"
+    "sha256": "e377986b242b7a19001161edf947ac19557557cf757b27ac54aaf4010a49bfa5"
   },
   "archive/gov/vic-gov/pages/best-start-best-life-transforming-early-childhood-education-together/acknowledgement-country/current.html": {
     "domain": "vic-gov",
-    "sha256": "190b0a66cb8b169d171cfa5ea2077911ceea9cbd76ae8662042c3fbd7dbe63a7"
+    "sha256": "16ce4981410e8b4b3cfb6ec72aa06e01016e46cd8ce4f80400b0de243d06c072"
   },
   "archive/gov/vic-gov/pages/best-start-best-life-transforming-early-childhood-education-together/best-start-best-life-early/current.html": {
     "domain": "vic-gov",
-    "sha256": "499ba415ae7e5f8673b041793c87d9e64ce26de5142c42e9d63adad4b62a2e1c"
+    "sha256": "ad2ffb0b4854e7a4f5506e5bcb311abbe125c24f3c66f519bd126a27167c1901"
   },
   "archive/gov/vic-gov/pages/best-start-best-life-transforming-early-childhood-education-together/best-start-best-life-reform/current.html": {
     "domain": "vic-gov",
-    "sha256": "980b735f6767977194ddee394bee77f567148fcc4691b1838f49d185b80ff997"
+    "sha256": "a52a5d6bd50f429273130360c29046ab794064514e5fa1db1d3a85b5726a5b0b"
   },
   "archive/gov/vic-gov/pages/best-start-best-life-transforming-early-childhood-education-together/best-start-best-life/current.html": {
     "domain": "vic-gov",
-    "sha256": "e2a6f9832304aa0818fa9574158ae34db5e58ce2013bca56bee911f18ce6a05e"
+    "sha256": "0012db707a3ac2f80cb97920626158fa750bf5c640130365fa78f4b4b528715d"
   },
   "archive/gov/vic-gov/pages/best-start-best-life-transforming-early-childhood-education-together/current.html": {
     "domain": "vic-gov",
-    "sha256": "5e0b5eae16aadae138fd329f82b34f6640448a54dba2e41cfe6e046857e1b055"
+    "sha256": "0de557554c1007229403075bd2d86ee8da384ac0d7eb200a71e78adf0b65be3e"
   },
   "archive/gov/vic-gov/pages/best-start-best-life-transforming-early-childhood-education-together/ministers-message/current.html": {
     "domain": "vic-gov",
-    "sha256": "f15364959bb94ae2ea6858623f459bd6a532b3500a69449a607be4e791016823"
+    "sha256": "29b6b054f2d9a2911cbae134093f8a86b02b3d3351d812d9d760b10b032c0c89"
   },
   "archive/gov/vic-gov/pages/best-start-best-life-transforming-early-childhood-education-together/next-steps/current.html": {
     "domain": "vic-gov",
-    "sha256": "b29a757efd716e8bfc44ff2ad3a2bb64b0102acb99cc4c3aa8839c2351011bea"
+    "sha256": "db769a69b745d2f1b76eade0bfc0ba3d1dd1b6a41b90689f44d4010a581d4ef9"
   },
   "archive/gov/vic-gov/pages/best-start-best-life-transforming-early-childhood-education-together/premiers-message/current.html": {
     "domain": "vic-gov",
-    "sha256": "4d1ed181dd568e35a539e1baed652ad0f7e9a522f6d8d18e6debcba818d473cb"
+    "sha256": "d6cac024db97c669b5ffed1c939341582e7e25ac74c562a3e0eebc1c46bf12fb"
   },
   "archive/gov/vic-gov/pages/best-start-best-life-transforming-early-childhood-education-together/why-play-based-learning/current.html": {
     "domain": "vic-gov",
-    "sha256": "59b14358ea2ad587cf5cfaa679570dbcb261e9a528792d0cac09d339f20489ed"
+    "sha256": "2e4d3fb37f579bd249e580159272730a40949e3e61d104a61dc85200cc2dc449"
   },
   "archive/gov/vic-gov/pages/best-start-best-life-transforming-early-childhood-education-together/why-two-years-and-more-time/current.html": {
     "domain": "vic-gov",
-    "sha256": "e273ea5f21314c80c31219e2c280b08dfd865b46d980c2935b4ccf07618dbacf"
+    "sha256": "34bc51ad0c4e2d12db1d53e9e75cf13eededa66552ccb2394bf5a61806706bf9"
   },
   "archive/gov/vic-gov/pages/building-blocks-kindergarten-infrastructure-strategy/early-childhood-infrastructure-streams/current.html": {
     "domain": "vic-gov",
-    "sha256": "4943e3fcdb061d39d2f76ea128d5a2e11b62482c403b881d6a57507d05754c14"
+    "sha256": "39e3d5ab665b91d1eea01a2dbd1c952872790440ee901a9919169a4370f092f2"
   },
   "archive/gov/vic-gov/pages/career-in-early-childhood-education/current.html": {
     "domain": "vic-gov",
-    "sha256": "b11a6332151e563117551d5c408e06885dbb467a108a4cdd42ccaa532070ac81"
+    "sha256": "77a70c2b1a320b05ea4fa8f4582f4e6d19e59e7371734a12069fe20497eb8c9c"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-Oromo/current.html": {
     "domain": "vic-gov",
-    "sha256": "d525f9c5f5a0d4b15845b9404d31775b64744c8d7e59c78a96511d17819ef225"
+    "sha256": "e54be15fa258cb7cc0c541aee32c7e1669d6fd3ae000b74153c497fca513984e"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-amharic/current.html": {
     "domain": "vic-gov",
-    "sha256": "56faaf2de0a7c3f2ba417b2d6b3d216089b770cf5328a5ca4db1eca7c7ec5aa5"
+    "sha256": "f0386fb16f070c387b9279d4588fd5ee1dc724068db9d35a18b9fbdd7ad14945"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-arabic/current.html": {
     "domain": "vic-gov",
-    "sha256": "46552bf1441b60bd913a18c506999e0d593aff9e9d8d0dd831d19ca4a5a212e1"
+    "sha256": "f8e52684508cbba251ccc722986363370cdf16cf1f5a91beda43c848f238989f"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-assyrian/current.html": {
     "domain": "vic-gov",
-    "sha256": "3f46273220cd28f9f8b654689dceb09803c96b4b53d43ec86ddb0903da52bca3"
+    "sha256": "03de997a38cea0e827908693e166d42307dfc94c35fbb60df33ad8cbf9fda43e"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-burmese/current.html": {
     "domain": "vic-gov",
-    "sha256": "d59f61b4f64de18d31b514cf83888e7efe4953cc9659eb122656ba9ae4a28d32"
+    "sha256": "9dda2f88acba0b35e17675ecc8e1d5719755ca9d00a7b47db2b55c9dc32e9989"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-dari/current.html": {
     "domain": "vic-gov",
-    "sha256": "ed7e5775b175c8d30a7fcc13f741cd44f8f189c04af9cee0e9daacaa04bb9825"
+    "sha256": "6d695a678ad57958f75c8fa127b2f9577e49832017a6beb0394ca238d5ee3a00"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-dinka/current.html": {
     "domain": "vic-gov",
-    "sha256": "fe109beb9a5cdb914716f60436d40300dce8dfd3b83fa978ee2ec53b657734d3"
+    "sha256": "76decfc331e2717c6ca58d6bb45413f58a67c63ec6734d8a114d1a52b195949f"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-farsi/current.html": {
     "domain": "vic-gov",
-    "sha256": "358d6bc52b605007b96fb5e8d674774bddfe4af97b4862705246f0d3e0199aa4"
+    "sha256": "293a18cb832df046a41f2b4a64313ede0b2b9c44a07cb19daa24d24555a79863"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-filipino/current.html": {
     "domain": "vic-gov",
-    "sha256": "cfcdb35a27140c818d58200ba7c384663e0835fe01c5c47a7f5b8063d4876eb1"
+    "sha256": "9de78554c9ec4ad52654e9e936e6dcbafb3d6beb37f0812557be352be46452c5"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-gujarati/current.html": {
     "domain": "vic-gov",
-    "sha256": "322e88bbe3c6ebf05b3293e37ab132f68b0871f953303932d86ef3fefe42d482"
+    "sha256": "869abcf1226f546d4f28f7a41a81b40917387a5c90bfd5c2b842747899c917ef"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-hakha-chin/current.html": {
     "domain": "vic-gov",
-    "sha256": "bd722586d3ffdb66854b149f3a232d2a2ba16d173488314fc280e0d7ec80c699"
+    "sha256": "2ffef99451bf349efce3b81912752df07aafa17544cd5fbac7300fe0a8d6a1e3"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-hazaragi/current.html": {
     "domain": "vic-gov",
-    "sha256": "1b2de99b99c00d542fe79a064eee5034e0dbf2ce55f423f923a2cb662d493efa"
+    "sha256": "0833c1b810da5c58acaa413b0413366de1147877408fff7271ce41c4b64089e3"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-hindi/current.html": {
     "domain": "vic-gov",
-    "sha256": "a79d354fce2895d4d4cf47dd935b71126b415fe0b04d331cebe37d656f790212"
+    "sha256": "b7e08c02199d41ad055b1c3b138d4071bd4d26597e349d2432ab288739f26c1b"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-karen/current.html": {
     "domain": "vic-gov",
-    "sha256": "edb20a4a0ee13d425c3c0592fdc451886094ef32af58d3931c11ca0ed13d32a1"
+    "sha256": "b7d1f13abc8a5bfe00e8584b7bde5ee13fab85b4b370b29d14fe84a836b520e9"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-nepali/current.html": {
     "domain": "vic-gov",
-    "sha256": "88b180182aac477c393a088e2940f20a250f42c5ca1e9a259ae33e0af4483979"
+    "sha256": "a3c218e3a9710a48af648e821502dd59fba9370184e87b78755fbbc0ab47d0a7"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-pashto/current.html": {
     "domain": "vic-gov",
-    "sha256": "07a636067d3e41e342976e5783ccb9e1cfc67943123301d4b957c66cd3aaa3a0"
+    "sha256": "59a612f2eb0a85fcf5c92dcaf587c2e67a38f39321824ada38ac7bb36bc0dec5"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-punjabi/current.html": {
     "domain": "vic-gov",
-    "sha256": "248b2223154e33be284a364d09c26b3a6f5de5599d9818f10d8d02ab8bfd5578"
+    "sha256": "eb5e9c90f094aecc5e79424bf1a9809e0c5fcdfe810abd17f3f1e3ffe577f12f"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-samoan/current.html": {
     "domain": "vic-gov",
-    "sha256": "f6347b2b899ed100a7068eb728be5ce3e0616bdd6617dc7bd404efaef49f5669"
+    "sha256": "67846d98a1514b25dc8cafa77e4d7d36e7ca92fb626d0996a1f6df4be411985c"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-simplified-chinese/current.html": {
     "domain": "vic-gov",
-    "sha256": "6021803ff00e54467008714d47d68776ac9e7122e1dec135bba4d63e6d696fa2"
+    "sha256": "5db99641833e97384406292661052afed7c80ba4dce5fae14758839d089de908"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-sinhalese/current.html": {
     "domain": "vic-gov",
-    "sha256": "41f3e54edf0089957148cf1f4df6e28f2d8e0405909cc706b89782be5c58fe9b"
+    "sha256": "987e9a322dcba1ee609d5b7e539a6f05e9652aa8ce2f629e5575d5d7af3b975b"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-somali/current.html": {
     "domain": "vic-gov",
-    "sha256": "8e7ab22cf1fc3484b2ba7f677c67efd7f98580e8cd5f094d91a00b670b82935c"
+    "sha256": "1bf935517b19c3f39a082ffd34726f6e0b98601a2d8a523ac486f1f48a293e4f"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-swahili/current.html": {
     "domain": "vic-gov",
-    "sha256": "6fe45e93795253092d92af6e019360be9049c2f8dc733de147bd430a3b752f24"
+    "sha256": "cda21cd1be3a8a3620d63c8bd7278e75b1633ad0061bfa2433554019cc7ed2a8"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-tamil/current.html": {
     "domain": "vic-gov",
-    "sha256": "4c3364f5d515b2c342f490b403ab352b49d81306eea7e56caf80e2ea6ecea4b1"
+    "sha256": "15db9889cc8a28c7a412afc85db520f656fc977d5a711393201d489c7636e221"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-telugu/current.html": {
     "domain": "vic-gov",
-    "sha256": "a7d12d5b7d915dbe6a3663ffe52e076f3222c093be43c8984d207b589c4eb1a6"
+    "sha256": "0ead456a5fbc1d0c529776be10f3b31e259fa24dcca32bb6af8b3fe57a62cf71"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-tigrinya/current.html": {
     "domain": "vic-gov",
-    "sha256": "d221715ac8ab9a82317a667db093955daee374bab52c5e043eba654178c4feac"
+    "sha256": "541aefec5b775b61e61aad6d6689f600875efeb9a22d5a5cfb1ff9bc52f3d2d5"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-traditional-chinese/current.html": {
     "domain": "vic-gov",
-    "sha256": "b4ff0952e52e9984b1f930661d665b0335a4cc17a4b8a2366bd4bdf7cd8c5847"
+    "sha256": "9d04c8cac17a640990ae07b42fa607d0aab0a8b79af3a018f2df014a057594a4"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-turkish/current.html": {
     "domain": "vic-gov",
-    "sha256": "b5cd7977646bfb22c3f9f75577cc718425458ff1ca9ad06df3cf1628da533614"
+    "sha256": "7e7040d5638b9f809aeac3a7b44abdabbd7d63a6607298f62e1a1b7901f83ef8"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-ukrainian/current.html": {
     "domain": "vic-gov",
-    "sha256": "17d0e0a104f61b84ccf94a77a00124b7f716e76c41a50058e12bda3a36eac42e"
+    "sha256": "40b804685c8fa439ab8198277343ebbc66081b6289356d9f1f88d39b511d684f"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-urdu/current.html": {
     "domain": "vic-gov",
-    "sha256": "b4dfdfbbad1eae95b11a0874726c384c748246706f6527e3e68106c7ef375cdb"
+    "sha256": "521f44b815ce9999c17ddf1c5e2f3f768d89029b5733ce1c39e747f5dcdffcef"
   },
   "archive/gov/vic-gov/pages/career-opportunities-early-childhood-education-vietnamese/current.html": {
     "domain": "vic-gov",
-    "sha256": "15b79b853ad796e634af12c27577da3b0fe838ba0173f4abb33de75add837f77"
+    "sha256": "05a106c0e35e97d09a2b8c2767253b3ae3d79cc90391f8cebc3350ea3cdb7817"
   },
   "archive/gov/vic-gov/pages/cavendish-primary-school-number-116/current.html": {
     "domain": "vic-gov",
-    "sha256": "11872e5b0a02c2554b93dd3d102d41ff6efc45f1c859f9102ce5f8c871b71959"
+    "sha256": "a8a29b51e33b74cee470fdd263082ab04e792860ebeab0ae64eaefa69143d66e"
   },
   "archive/gov/vic-gov/pages/child-protection-early-childhood-online-learning/current.html": {
     "domain": "vic-gov",
-    "sha256": "3d6c6274b5a7b92c1a0ff072b9194cae38d85f9af3bbf1768a95f2cd40a9a8cd"
+    "sha256": "39831713357427ddeb0b9631e79a34e07278952bfb485cf146550a8e688d9cf8"
   },
   "archive/gov/vic-gov/pages/child-protection-early-childhood-privacy-and-information-sharing/current.html": {
     "domain": "vic-gov",
-    "sha256": "5e18152060524ef2273c5a7f92fd7fb43a6e206d152a3daa9e7d8ce22f1c4327"
+    "sha256": "b96d5be3723a2f84631b42aa415cbc578dd9607f531a4e07bde2880bb2372a42"
   },
   "archive/gov/vic-gov/pages/child-safety-early-childhood-parents/current.html": {
     "domain": "vic-gov",
-    "sha256": "82ea3847b3c1b378d89e5dda83a2e3b89d0423df9b754d664c7518fae496213f"
+    "sha256": "98fc3042c81eec0b5c7eb35ff6e7c23eef00d5f973d3a11099295dad10c6206c"
   },
   "archive/gov/vic-gov/pages/children-additional-needs-early-childhood/current.html": {
     "domain": "vic-gov",
-    "sha256": "f7c89b7842e9652ac0de44161438d4120c93bac99cff7440cee4cc6ee9b7a11e"
+    "sha256": "cac98d172ae1ff88ff62104eafb4e313dbc1d7f21f35abf229030b37c33014b5"
   },
   "archive/gov/vic-gov/pages/choose-early-childhood-service/current.html": {
     "domain": "vic-gov",
-    "sha256": "8dae8855bdf4ae20ab95c73be969bbdeadeb45504b5efd57916bb8d1f78921cd"
+    "sha256": "3c78bc1ac9a6d6678e8038c0e5173ac847c1b8d89381051e01856b8466113153"
   },
   "archive/gov/vic-gov/pages/contact-early-childhood-improvement-branch/current.html": {
     "domain": "vic-gov",
-    "sha256": "173dcdbd567c6a7c2928515b185eab733b560e73df4c831ba641a7527c066cfd"
+    "sha256": "1aaae9578a89715a60321a646f49d41122a4a7b386ee2fb7a3f62a70ed756f80"
   },
   "archive/gov/vic-gov/pages/contact-early-childhood-office/current.html": {
     "domain": "vic-gov",
-    "sha256": "f4eb07f02b3eeb061ea972cea889458a9d5301f5bb6aa3970a0cd318a16cb779"
+    "sha256": "461926839a002d0909da2d7072d4d2f09e0973f585412d4efb8c52b2c2cce94a"
   },
   "archive/gov/vic-gov/pages/early-childhood-agreement-children-out-home-care/current.html": {
     "domain": "vic-gov",
-    "sha256": "3ea45ad01416df61b9ad05f289fe2e367d875e79041d95606dd52251ed33d5d3"
+    "sha256": "01d050adfabbedf7c6a03ded71a86d14c31ad89fc624a1ea4d2cc30a4ffdc5f7"
   },
   "archive/gov/vic-gov/pages/early-childhood-career-support/current.html": {
     "domain": "vic-gov",
-    "sha256": "a202ed3776d91c0bec052cb4fd340ad2557c55842d2755e733944929580f4b62"
+    "sha256": "a3eed5637a29b276c0e1e67032ada65eb2c8564b14fc40d83533e5d9de3cdd13"
   },
   "archive/gov/vic-gov/pages/early-childhood-culturally-safe-environments/current.html": {
     "domain": "vic-gov",
-    "sha256": "99a2424a0a5701d13d68fc4b2d88976eab2fd1f286428d351b23150e72d2c475"
+    "sha256": "17fec88e325842aa7655d47be5eec7c293a618c6b026d60a1b576e9486316294"
   },
   "archive/gov/vic-gov/pages/early-childhood-education-care/current.html": {
     "domain": "vic-gov",
-    "sha256": "9f35342f670263ac5b9ed4980c33c0f8981c0b6ad18a3685de035585ed2cbc6d"
+    "sha256": "35709c0d2a938d401713798e6e3a13b4c9dbea2cbfcaaca714e97b00edfe55ad"
   },
   "archive/gov/vic-gov/pages/early-childhood-education-information-professionals/current.html": {
     "domain": "vic-gov",
-    "sha256": "13aa1d4df13f34729ebaaa432b2ab7a1130f0ec192b57f758d43dda6fa7ceaf2"
+    "sha256": "f6774bba954116194d20b34d7c06db6705b747789ec5a2f9c80ee7a91e9e97b4"
   },
   "archive/gov/vic-gov/pages/early-childhood-education-leadership-training/current.html": {
     "domain": "vic-gov",
-    "sha256": "fa4ff32c7fe3e96160aa9eb573ab474476eb787a7309388b2b203be0cea3fbe9"
+    "sha256": "bcc4fd39ad6316b9d8fb8304aac9ed687e50c84eb2e97f260a43c4bb5cce0a67"
   },
   "archive/gov/vic-gov/pages/early-childhood-education-programs-supporting-aboriginal-children/current.html": {
     "domain": "vic-gov",
-    "sha256": "4b30ea3dcf0d857638257fbbf9933f9a821d6edea9b5da884d48a97f51699feb"
+    "sha256": "e958812f7e453f092c628236cedbaf9c2eb6a33a49d1d9cfb2fe26dfa0bacd05"
   },
   "archive/gov/vic-gov/pages/early-childhood-education-training-health-wellbeing/current.html": {
     "domain": "vic-gov",
-    "sha256": "e5d47065d1552cc39d2a977c9af213dd834c49a6b1fa805b4c3120ad17aa1a17"
+    "sha256": "44f35f73ecd4c059b8d9a05c9b9e6be046b2106196aa2829d28ea2a6642b1b05"
   },
   "archive/gov/vic-gov/pages/early-childhood-education-training-support-children-additional-needs/current.html": {
     "domain": "vic-gov",
-    "sha256": "00b9a2ce130e630d4c8c4efdcebb9544cf08ff453e675d706dd0d79f74f0877d"
+    "sha256": "06fbb3920b43fe1ce0f5fdd903b0d16a0d4e527e3be91ceaad3486e32e99575e"
   },
   "archive/gov/vic-gov/pages/early-childhood-educator/current.html": {
     "domain": "vic-gov",
-    "sha256": "d28a4d7ef483a769da889dae6b3d7246cbcf659eb18cca5319dd2a8a61d0bb2e"
+    "sha256": "01f3dad2a984350c8deb4e84245f895177e40abe061df33cb077eba68a11068f"
   },
   "archive/gov/vic-gov/pages/early-childhood-induction-toolkit/current.html": {
     "domain": "vic-gov",
-    "sha256": "45a0b98603a4a77af4cb03b20684ae8f6903380c8e457120bc126f2d4c909995"
+    "sha256": "c37d7672a88f7d76e0d825c4baf0c60db3e6f60c21ab5bfd53f7be141b3ae123"
   },
   "archive/gov/vic-gov/pages/early-childhood-language-program-children-support-and-implementation-guide/current.html": {
     "domain": "vic-gov",
-    "sha256": "fed643a190793fe51e18968fabba1e74e0dd6d5133597c5dbd2733ff2b212275"
+    "sha256": "cf08a232a2f7c40d4fda64de99deac72e0a259f829086ece886dca9dc9ad6a77"
   },
   "archive/gov/vic-gov/pages/early-childhood-language-program/current.html": {
     "domain": "vic-gov",
-    "sha256": "5ef6107aee07e3dfc7a9bbc4f87c5037a2362f29495081dd173a3700a702d38e"
+    "sha256": "9946758f7c5b8ad75ea3a8660e255d3dd02a73cddd4f07430dd127001f75be1f"
   },
   "archive/gov/vic-gov/pages/early-childhood-learning-teaching-play/current.html": {
     "domain": "vic-gov",
-    "sha256": "84c80d3c55b32ab2b7d07537534c1ac0f234c21657bd93c6e889c75dc8057518"
+    "sha256": "f3f4d8820d14cdfa970b4f8052497563f869090c565b6a9cce394fb9c4802a4d"
   },
   "archive/gov/vic-gov/pages/early-childhood-literacy-coaching/current.html": {
     "domain": "vic-gov",
-    "sha256": "18c5e5e3c3eef10003bd49268be7e13e4660eb4b3fb56a1fec7ee3e611451fad"
+    "sha256": "afadee66e170d0b1f420647e79b2864a4755d2a01fffdbb357bf92ebe32eff91"
   },
   "archive/gov/vic-gov/pages/early-childhood-literacy-teaching-toolkit-explained/current.html": {
     "domain": "vic-gov",
-    "sha256": "26251c65a10fd98505c9c0ccc21fbd28ee8c97d723583fef9795c87462b791c6"
+    "sha256": "d3476fd6c7747bb29fc55f7d7f46306c6e9dbf5eac62059a9666b85bbdb2546b"
   },
   "archive/gov/vic-gov/pages/early-childhood-mandatory-reporting-training/current.html": {
     "domain": "vic-gov",
-    "sha256": "db877848426ac7b2c3cb7c7d097edb20467ab145512890ce67a559cf15085fbb"
+    "sha256": "6d62bbc0cb005d3132d09222b2158277f06e98daf4f9bd7279acbb31e5808c4c"
   },
   "archive/gov/vic-gov/pages/early-childhood-mathematics-professional-learning/current.html": {
     "domain": "vic-gov",
-    "sha256": "bc7a1f4d0135af3f929d0afb0b0eed3195129ee3d42590422aa6b2baa36d7c71"
+    "sha256": "18aa5240d5d04c911b80410074fd0b1f5cbc9df300d88849fe7f48cadf912a75"
   },
   "archive/gov/vic-gov/pages/early-childhood-play-matters/current.html": {
     "domain": "vic-gov",
-    "sha256": "354c98df947c1ca2b02112bebb50697b35a1eb5beb3f136b1778b7bd15599f3a"
+    "sha256": "afe3d3d7ab0db293b2dd707d80a94fee1d8674fef58c40430705f16609b073e8"
   },
   "archive/gov/vic-gov/pages/early-childhood-provisionally-registered-teacher-prt-grants-program/current.html": {
     "domain": "vic-gov",
-    "sha256": "5aacb62a8cbc927c61861689e7b9491b15fd231cc3d307f75df0685df1fa302d"
+    "sha256": "a24a770a49d2fd9bd75af88c640a00b369b067e5417cf6a1baecc5c8540d5c51"
   },
   "archive/gov/vic-gov/pages/early-childhood-reform/current.html": {
     "domain": "vic-gov",
-    "sha256": "e5dc30cc8a3c030416e1bd2e42ffa520c5c4e60a6bb328d57ece71677a5966ca"
+    "sha256": "7e46a8248eb76233bf57c19a5c412537e1d44ce0b23572d2e9af41b5205e5ca6"
   },
   "archive/gov/vic-gov/pages/early-childhood-school-additional-needs/current.html": {
     "domain": "vic-gov",
-    "sha256": "51b90d799a0e66ac09be85ab78340659f243fad9344e925690ed4afc41a5a4da"
+    "sha256": "517f67d9dfca470423d6bd24f1fbc41d94b7036d56805032e67ebef3bce31ac4"
   },
   "archive/gov/vic-gov/pages/early-childhood-school-closures/current.html": {
     "domain": "vic-gov",
-    "sha256": "395f92b4cb23f8917152b4476f4cac1e827f33a6093bd0efd32280104ec94b7e"
+    "sha256": "aaa4ad6bfe163b0f0bd5b4a9a32560cf5519e38e5a691dc2c83e7ffeed1e0597"
   },
   "archive/gov/vic-gov/pages/early-childhood-service-funding-and-grants/current.html": {
     "domain": "vic-gov",
-    "sha256": "4aac1fbfdee5bc58a55ff90ca94acfd13d4e5d04df2fa0b9bea99fc1847c5e7c"
+    "sha256": "fae18be7a03606c44a84b71a4def5d0b5d790d90c541d0c240961a94e1abbf05"
   },
   "archive/gov/vic-gov/pages/early-childhood-services-and-parents-taking-part-premiers-reading-challenge/current.html": {
     "domain": "vic-gov",
-    "sha256": "af185f6386e5f831ccbdaa34178ecfcf8d198e447fcfbff1b7f444a0eab85387"
+    "sha256": "56ff0accb1a2ed203e8d114a855ed9f9953c147b4631b770d74062cd20cad2a9"
   },
   "archive/gov/vic-gov/pages/early-childhood-services-child-and-student-empowerment/current.html": {
     "domain": "vic-gov",
-    "sha256": "a0e1bcb66be7e44c9192f8f701b230786f78ecd851d83ccea3836ad6a378f4bd"
+    "sha256": "8e6d4b32bcfa9c8b5a0ea5e5b944f8434420d59ef3dd7a444fddc953ac23c9f6"
   },
   "archive/gov/vic-gov/pages/early-childhood-services-child-safe-standards/current.html": {
     "domain": "vic-gov",
-    "sha256": "24c904aa796a7a98e62b6326d24d080cd3e0f25ec0e0a636895a0d0d1263210b"
+    "sha256": "84c8a1e8149181ed9db401bfb1be2fb0d1324d35f9f0293e0704644f08a3b277"
   },
   "archive/gov/vic-gov/pages/early-childhood-services-child-safety-and-wellbeing/current.html": {
     "domain": "vic-gov",
-    "sha256": "6a0cd341d6f25d6b45e3bb28746975c92764aca05047c0a7bd30da24cb794975"
+    "sha256": "a8f75866d63bfb0019c6a79a3b9e080bb508177f961cb98d66bf3dbae66bf2a7"
   },
   "archive/gov/vic-gov/pages/early-childhood-services-child-safety-knowledge-skills-and-awareness/current.html": {
     "domain": "vic-gov",
-    "sha256": "728e6e3eacc4c839902625de57a0835017d4ae82ffb293e4856f8a72a1bfba38"
+    "sha256": "2440d875ca6f3f8a11467a8234910bceb7e83d0e356a0372efc782e499635a17"
   },
   "archive/gov/vic-gov/pages/early-childhood-services-child-safety-physical-and-online-environments/current.html": {
     "domain": "vic-gov",
-    "sha256": "57bfaa849eaea535a0a14fa0e34c85cd75a9c3858da2ed6a65dda1742fc87eac"
+    "sha256": "cc997aa3d87925c8d129847ac04de66ce506db4e3f7c59f26778f0fa73aa02fe"
   },
   "archive/gov/vic-gov/pages/early-childhood-services-complaints-processes/current.html": {
     "domain": "vic-gov",
-    "sha256": "6e09d5f6dc202f2120b3b0d9a23167a730c81ca18fba4391c0dfbed823bbd94b"
+    "sha256": "c426bc703911f7d53854ef0bc05a0bb1b5d76957e2c9788eacb8c94cecc8053e"
   },
   "archive/gov/vic-gov/pages/early-childhood-services-diversity-and-equity/current.html": {
     "domain": "vic-gov",
-    "sha256": "c69ea2c8f4313eb813139f21c7296d1f4ddde82d422565b005684710c41e821d"
+    "sha256": "9d5b91ef696047aa0eb813e5305364eaf5ce0d8c9fb16108fb00f2cfde81828e"
   },
   "archive/gov/vic-gov/pages/early-childhood-services-family-engagement/current.html": {
     "domain": "vic-gov",
-    "sha256": "4fbaf7abd5351260a018c808fb204e3dec596605c848813d07a1a03374cc5ded"
+    "sha256": "a599fe977e8a8c08c57aef863fb7c98e00bc3857b1544a3ff9a3949116a305e6"
   },
   "archive/gov/vic-gov/pages/early-childhood-services-implementation-child-safety-practices/current.html": {
     "domain": "vic-gov",
-    "sha256": "cc175e3e551937b237e57492934f7f37c6cbdc9aed0ad391a56a61d6734096cb"
+    "sha256": "c72c1a209af92fc4445f8ce4d774c00496057843074de1c231366fabd770f990"
   },
   "archive/gov/vic-gov/pages/early-childhood-services-review-child-safety-practices/current.html": {
     "domain": "vic-gov",
-    "sha256": "7da9e2ec3cab8216ff2f8a13941b1e05ca71382c01a5286e3a5bc704c28253d5"
+    "sha256": "cb903a92304f984a3f6fee0a12d55c9c07290da959ba9ae18171986179e9015d"
   },
   "archive/gov/vic-gov/pages/early-childhood-services-suitable-staff-and-volunteers/current.html": {
     "domain": "vic-gov",
-    "sha256": "9f70a086ac5d6386ee10c729156dd41dcf1ff4267e843a8104df874a7591a6d6"
+    "sha256": "77e35c9073d2fa789c47b9648949637f5411ec0186bf6d07094e076270474b0b"
   },
   "archive/gov/vic-gov/pages/early-childhood-teacher-professional-standards-and-supports/current.html": {
     "domain": "vic-gov",
-    "sha256": "2e0741f858d2d081e5f1085e905c9e13a709d7022094cf7343ff511f9bdb7708"
+    "sha256": "d5ca3bb65d05a037666d0cfd7f9e2a6402fafe79d7008abcf41917fa21540496"
   },
   "archive/gov/vic-gov/pages/early-childhood-teachers-and-educators-expression-interest-data-collection-statement/current.html": {
     "domain": "vic-gov",
-    "sha256": "dbd68beb1cb61ca23da33f5bd40f36916ce431c465d05965a03766a699cdf1bd"
+    "sha256": "b1aa52adf2d445b0b1b01488488df8591bae5042c350e9950a1944e221c49db5"
   },
   "archive/gov/vic-gov/pages/early-childhood-tertiary-partnerships-program/current.html": {
     "domain": "vic-gov",
-    "sha256": "8834259bc40be7d0ece9fe6ebc6cc0fa95b551fd333df16ff55cf04577ee08f7"
+    "sha256": "73966887facee019e8a4240c4bbdcb1996d0bbf807fece46481c9f4429322e09"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-28-october-2026/changing-careers-while-raising-family/current.html": {
     "domain": "vic-gov",
-    "sha256": "11dddb9ce64d418798e7aad251b8b52a01b598fd5efd551d3f6728060220db00"
+    "sha256": "508a139231c515f8f8ff2d32ce8549cfc450a43c76ea307f7c855fac0f78176a"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-28-october-2026/child-link-resources-and-training/current.html": {
     "domain": "vic-gov",
-    "sha256": "325b5f8facf91bddcc9e6676e96d05ac84728943b0cebd7f0731686af45b9e82"
+    "sha256": "db70bbea20c252b651c2c2ff0ad375e02d392f305c7870d666b30e1d88edc12c"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-28-october-2026/current.html": {
     "domain": "vic-gov",
-    "sha256": "51f309bcff0af9135f1335785b9ec11b0ec0995d00650e618569ae78358f96c1"
+    "sha256": "1c6f4dbafd1124b01e70f5ccabf8c3dcc6329cbaa0357921bcc689b2271bec8d"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-28-october-2026/kindergarten-funding-updates-2027/current.html": {
     "domain": "vic-gov",
-    "sha256": "78cd5041b6e6adb5da91b835a3271341a8cd816b7c63051f26135f202c44845e"
+    "sha256": "201467463fdec61c6599604c5264be2959741e28fe2501ffa481adb4e49e8222"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-28-october-2026/new-early-career-workshops/current.html": {
     "domain": "vic-gov",
-    "sha256": "8e4bb5526267c657e2afe9e4780c4eda440743ce17dc4475a0d422ba843871ac"
+    "sha256": "ede10b62361d3a1ef2bd667f8a9edc78ce1def80f8ea615d3873f4b06f4f755e"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-28-october-2026/new-intentional-teaching-professional-learning/current.html": {
     "domain": "vic-gov",
-    "sha256": "8c21761b2b2c38ca71d313e4a073296b8b00adb3063adc76e66bc7e1ac5c179a"
+    "sha256": "5a18eed65900f53ae5f2a814cd1437f539cb0f4bd2725812ac917b64769db992"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-28-october-2026/priority-access-and-more-hours-4-year-old-kinder-criteria-2028-enrolments/current.html": {
     "domain": "vic-gov",
-    "sha256": "d5d980abd7aada01373e7dd3234c974f8e78e56f8f6d2a298b278de07beab852"
+    "sha256": "fbb29bff52b06ad9fa977369f03b1ee8455df0a5377ec1b87bf0691103fe351e"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-28-october-2026/school-readiness-funding-planning-2027-2028/current.html": {
     "domain": "vic-gov",
-    "sha256": "5b5d5f7892e95c3a0a922db518a8e43b5ce432c58a6e2ae838a21985498144c1"
+    "sha256": "bf8416a01ce71e2ec715a3b716c3ddf39f4160ebcb0d054e0dcfc4968b74b53a"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-28-october-2026/streamlining-teacher-registration-early-childhood-employers/current.html": {
     "domain": "vic-gov",
-    "sha256": "7ccff94caa95c619f89f334bd3f2b5e0d30171011a66361cb42930aa5ab39d47"
+    "sha256": "ee26b0e5fb2620116f578d3232325d72563b714b5a5c5b4309ae4f9d7acb4686"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-28-october-2026/strengthening-first-nations-recognition-and-self-determination/current.html": {
     "domain": "vic-gov",
-    "sha256": "e24e6787ee643e4ae949f8cc3d7e38407a8ee43da3b6c63b1e740fedddae4287"
+    "sha256": "f4b396e141f11def1e5e01795d2f24e530c3828c486f847432ea5b31b12dcd6f"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-28-october-2026/updated-kindergarten-funding-guide/current.html": {
     "domain": "vic-gov",
-    "sha256": "0deadd6d53828b8b336c46a6288800473ac012b64efa9bbcde435fe18f14aa5b"
+    "sha256": "9a15dbe92618fa0da1b774c286954f3a65a258b20ca96555dfb1ba273beb50c6"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-28-october-2026/updated-victorian-early-years-learning-and-development-framework/current.html": {
     "domain": "vic-gov",
-    "sha256": "d6ecb284929a060c5bab87be561a7924b58d110c75b49affc0975abb6cd05188"
+    "sha256": "46b9152021d5202f387fe966ce367ee716ff156255300115d5b5dadac599a4cb"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-28-october-2026/victorian-early-years-awards-2026-winners/current.html": {
     "domain": "vic-gov",
-    "sha256": "40973bad1578bf8c1d9311cad047f1c380ae3fd1e002fb2d7950435859569f87"
+    "sha256": "f8841a157563ebaadc752228bb3b35c46b44494854b9660c32afa694e78b7b8b"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-28-october-2026/working-children-check-changes-effect/current.html": {
     "domain": "vic-gov",
-    "sha256": "45ee5dfc866200f880e2e6ac5f782ed983ea9d5f179ecac01474a124b7313d37"
+    "sha256": "3d318c563a25f5d567e84e5bec16f475a6d59a1793a48ad35b60e870cb420061"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2024/community-outreach-initiative-success/current.html": {
     "domain": "vic-gov",
-    "sha256": "7e179e5399bf1cf911fb26e2f1c521d63cc0b4fc04c1ce7a6150cef331b80e6b"
+    "sha256": "de5d92b0ad359b1479b0fe1f6f950bb39ec085101e57fc1a2d10baa50dd89183"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2024/cultural-diversity-week-and-talking-enrolments-ahead-next-year/current.html": {
     "domain": "vic-gov",
-    "sha256": "2aa790e33a1a5a524116bd61f0b3948c488fbf6bc6ca21b356531988df444986"
+    "sha256": "7c0d1af1ee2334212e420b42295ee9c26c4469689117bce4ccdf176b87a8efe2"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2024/current.html": {
     "domain": "vic-gov",
-    "sha256": "02268c5ad04001b33d0c86b7e61d3c6486e856ad2a88e6b992f5397db4b39688"
+    "sha256": "9e956b03bdc6a2ddd097a1e4c50ceccabe6ecb1a5ed7d36a21499dd9d059b2a0"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2024/early-years-assessment-and-learning-tool-update/current.html": {
     "domain": "vic-gov",
-    "sha256": "0f632961649ad3f73008aa6a00b17000d06093ec8dccc2c03e0c70a2a00a25dd"
+    "sha256": "c62a933c2bf8bb307ccf2c08d4cd3f07ccf3848e4e959f22e0f6c6e721aaf2d0"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2024/expanded-interpreting-and-translation-services/current.html": {
     "domain": "vic-gov",
-    "sha256": "59651d7924e72a42f630e00e6f49ba5e56869f5d6db70e3a80e5617fd28a92af"
+    "sha256": "c04d90b027ef109af3dd1ca3eb36c405f3bcf33cfb4d06f591a41d6173ddaba7"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2024/foundation-prep-2025-enrolments-open-term-2-2024/current.html": {
     "domain": "vic-gov",
-    "sha256": "564dab964a1d066899a8fff8371585331326bcdf5042ea12969f9fec35488d2a"
+    "sha256": "063b15d53b000841e4a149875cd8ecd777da327cacd266b475e75785b2e93005"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2024/national-workforce-census/current.html": {
     "domain": "vic-gov",
-    "sha256": "78316f865e9b36656f3a7fe038c6f94ebcb50da753fea5633f98468a34abdc35"
+    "sha256": "964421221f0e6d35d68f30e20fa66641870a98eec8d651c0fa1dcda46e64c6fd"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2024/new-translated-child-information-sharing-scheme-resources/current.html": {
     "domain": "vic-gov",
-    "sha256": "0c108a4d133affc0eebf2a0c19f617f8b365aecd002aab5856196d2a196f6ebc"
+    "sha256": "ac1e4f850534c61819e01a8e6b8d52e2000ed6030573e71f3d7cb963fcd885f4"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2024/premiers-reading-challenge-2024/current.html": {
     "domain": "vic-gov",
-    "sha256": "e0635994e8b36e6f7f21ad82f6f92ccb475cce550decaec8dd24044efb819772"
+    "sha256": "aafce15e7710d8c133650581c128f59c67862cff8dd1b4e3ab85031440fa37e0"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2024/resources-support-cultural-safety-koorie-children-and-families/current.html": {
     "domain": "vic-gov",
-    "sha256": "16e4b69baf017c5170c142cd0ef5fd4d8b1d8d727eaf6b7ef9f3719962839615"
+    "sha256": "3e319cb99061e47f30a00f8791f0d15cc9ad19991f4d34851e3c7999b9cb413f"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2024/respectful-relationships-program-early-childhood-educators/current.html": {
     "domain": "vic-gov",
-    "sha256": "c281eb6443d271819ce2734e81ab455616e20d755bd1a23547aedf5c1296bb97"
+    "sha256": "04a495159b9029761e8be426fea87ece6cf43d7658dca0313d3aad6b3493c90a"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2024/share-your-inspiring-early-childhood-education-stories/current.html": {
     "domain": "vic-gov",
-    "sha256": "efce3468e0524c28b8327dfdaa9e72bc00ccddb372469e12a888e92979cb4a55"
+    "sha256": "e3450222c23ebcad43e0cc6c32ea59633279809ac802e7cf0c20c020b85a853a"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2024/toy-library-grants-program-recipients-announced/current.html": {
     "domain": "vic-gov",
-    "sha256": "fb04c76dadf3e3f15f92a20ece592e36dc415205786336a597813738eb7dea86"
+    "sha256": "7817fbe2f3ad03bf614e1bc03fd7ae4de545d0548e317a31bc75b9e4d8c3a83e"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2025/best-start-best-life-evening-leadership-series/current.html": {
     "domain": "vic-gov",
-    "sha256": "0975a64e776251da87db975b2a35f93f4b8cd0b07bea57c002baf16c1d6fa12e"
+    "sha256": "1b4e8595735a727fd9f761e09bc800d69efd18c4f5811a6693b21be25985ee48"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2025/current.html": {
     "domain": "vic-gov",
-    "sha256": "3fb589f7030874f7bf975ee302288575939ab7cad563ff4798254c3e2d3df949"
+    "sha256": "63048b954abddf31e75e2a37f034893c8b7bc60af9353e9f869f6489a8558ce1"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2025/disability-inclusion-research-kindergartens-project/current.html": {
     "domain": "vic-gov",
-    "sha256": "5246baf83d1e4c7054fd5fa2f8faefc64cc1e3dae19321cc1054769163e748ff"
+    "sha256": "887aa3da067ae8363931290d7b093676085a646579d67025980f0ee895cf8db0"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2025/educational-leaders-conference-march/current.html": {
     "domain": "vic-gov",
-    "sha256": "f48bd16a955d529a07327fd46fda63098524b68838b99f5fe14dfc85a535fbf6"
+    "sha256": "75af73a5fe1424f356f1660c2dfec5c6dff53f068d4435b39df53c9e215902d6"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2025/empowering-first-nations-voices-early-childhood-education/current.html": {
     "domain": "vic-gov",
-    "sha256": "e585517ac5bc24dca155402b78b179f7634d4556bccbcef03f266ae0690001d8"
+    "sha256": "bd94f188ce7b768eb12a1110b4ebf84122309987e8b2d66f67c1230b15d62249"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2025/foundation-prep-2026-enrolments-open-term-2-2025/current.html": {
     "domain": "vic-gov",
-    "sha256": "401258e260228eff020488efa2d3132f891dc288e18c4cd08297436867d66554"
+    "sha256": "1c005e58e327a57a6808050ef3b6ce48c1421d54c1e87f075f5e403dab8c3243"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2025/next-steps-using-arrival/current.html": {
     "domain": "vic-gov",
-    "sha256": "045f027e7bd153532aa4bf3e6de281a91cef08c294ce79c57b6875597ac83eb2"
+    "sha256": "1c8c189617e05f579ed4b5b6fc5f2167249207c0ee35f15bc73d45f2b281f245"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2025/promoting-2026-kindergarten-enrolments/current.html": {
     "domain": "vic-gov",
-    "sha256": "320031bbbb8a5d9c293eb74ec5693fd6c267c78ea22ef78aa548d58d117da83b"
+    "sha256": "305edf7ce2668247bd2680d1ecdbf531c4755422bfa911522189a73be1c9fd3d"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2025/promoting-benefits-kindergarten-ahead-2026-enrolment-period/current.html": {
     "domain": "vic-gov",
-    "sha256": "8664e1e3ba51067b67a63b34bfef6431c664b2d8fac3df8f8ca260090baea904"
+    "sha256": "b531d9a820d90169b65cc3f9e4ea2ff79a54641c37419215d2f94e261cc739d6"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2025/respectful-relationships-professional-learning-early-childhood-educators/current.html": {
     "domain": "vic-gov",
-    "sha256": "f6e0964c80666a28d4c9d8f5ca55b5c6d8d2d59810162199bd0ccde5dc9b7148"
+    "sha256": "4f12d7d5225c26c9e094431530b492d70e4c81e585816221d21c4b7774e80a42"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2025/strengthening-leadership-skills/current.html": {
     "domain": "vic-gov",
-    "sha256": "a586671d13fb8e22d7f68f3e1c734c5661cdc48cbebc6a890a38cb28804b8016"
+    "sha256": "1d855cdb058bc040178f28062ee09579569b006f3a40d8017f94d9c13eadf724"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2025/supports-early-childhood-workforce/current.html": {
     "domain": "vic-gov",
-    "sha256": "980555f864ae197e1ca06a87322a5427244f7af0b3af8e038d3b7a1cfce0fd74"
+    "sha256": "12ffe5740a3c538bbac8df614b1bf6efcf9091411d345f78b5e11c30732d9fff"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2026/2026-victorian-protecting-children-awards/current.html": {
     "domain": "vic-gov",
-    "sha256": "526ec0f0abbeef8eb1d4b54f82377c8fcfc4f31c3dba9a856cedfbdee476013b"
+    "sha256": "bb9176f650053e065f9083818118dc03b148bb77b7050252d183ef01fd018cbf"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2026/annual-confirmation-closes-soon/current.html": {
     "domain": "vic-gov",
-    "sha256": "9c6a4152e0ef2f1f4bfdf7acee909f941124103087253f6f2abd9931ad9a480d"
+    "sha256": "04e18f8b09cc7b83079b4e060652c30a5b856f74194125cb9534bd34e11583b0"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2026/be-part-premiers-reading-challenge-2026/current.html": {
     "domain": "vic-gov",
-    "sha256": "0d89c0bd35b418c4d08dedc9350b2f2e92a729667dcdd46f8623aff9b64bcce4"
+    "sha256": "1e198868804b0ad952ae12fb64696f28d5ff39732a9649b6195ebde5401634ee"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2026/current.html": {
     "domain": "vic-gov",
-    "sha256": "5a2c90f68ecc1844d103dcb97a71322aff9f634de87fda23a22a1412ef18f3bd"
+    "sha256": "0a9495fc11b1e0434c702d23774ab6198427d923ab553e7e49e0b255ec5dec39"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2026/effective-mentoring-program-experienced-teachers/current.html": {
     "domain": "vic-gov",
-    "sha256": "c9b211111d8c88dd20b33be218a35f77ac45cda766bdd9fbdd41bf0b022184c8"
+    "sha256": "65b1d1748ab1443f12e431932b06380e4330a085bdd54b570fe58e73223008b5"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2026/foundation-prep-2027-enrolments-open-term-2-2026/current.html": {
     "domain": "vic-gov",
-    "sha256": "5f219e8023ac1f6c381a3093fad8d70097deaecdc1062ff6466ed5b770ff5007"
+    "sha256": "7c9608fe01c061a2db5a96333bccc24a4381d54055bbb3c5458a47b156458973"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2026/preparing-for-the-2027-enrolment-period/current.html": {
     "domain": "vic-gov",
-    "sha256": "2a318a2d987a4f86c21c9dfc35792e98fee5a8cabb957572382bc6cd27d0b2cb"
+    "sha256": "2370e44d817326edcedc64077b9a5077b5c8ba7597c6b99aa94bb9418a62d287"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2026/supporting-children-living-out-home-care/current.html": {
     "domain": "vic-gov",
-    "sha256": "8b2a17bf1009c3e1e0f650a5543f2b8f58b1bc82df6186fc7df0981ca55ee308"
+    "sha256": "5f27267f31998b13593eafc741d2867f7b0931c2ca4376b37474fd901efaee0c"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2026/transition-early-childhood-jobs-website/current.html": {
     "domain": "vic-gov",
-    "sha256": "ccf350557cd7df03028c46beabc476106697bbf2c6549a4fffca6ac8194c010f"
+    "sha256": "16b370dc73a27e2224cdcc41b878cda2a0f756943a1f2d61e17ac1ab1fe6b63a"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-april-2026/visiting-our-2027-pre-prep-communities/current.html": {
     "domain": "vic-gov",
-    "sha256": "18516a3e495b765aefa1230f4a2aaa90d286dc7478db4925f00997be16404241"
+    "sha256": "86855c81603a72b3f947af7e6105437038cdc6ca7d9568a7fd14ab527908b25f"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2024/apply-2024-bush-kinder-grants-program/current.html": {
     "domain": "vic-gov",
-    "sha256": "0e4a52f2c484395ebfa6fdc172082ef5112de0635a668dcfd0f9151958d9b621"
+    "sha256": "d81bc4383daffa2aef3cadad828dc8cf67b2ddb806634264f01a423a89cdecca"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2024/building-blocks-grants-open-applications/current.html": {
     "domain": "vic-gov",
-    "sha256": "53702176a4298381d230b1a0a22771c5aa708d0ac54b0dc1c4aba883ea9a7b38"
+    "sha256": "e1ab96b1818944bde350234f2bef1f3e3ed3673c1319710c1296fffd30317503"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2024/celebrate-early-childhood-educators-day/current.html": {
     "domain": "vic-gov",
-    "sha256": "c4e07d0774b6788b4dd40e277174854f0d4a140b2e6d9ba7ff506631bf696d31"
+    "sha256": "a8c4f86c684e77e9e6ad71bf6bc76b0b408991e10f0477feb7ec3f5a0e411cf6"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2024/celebrating-national-aboriginal-and-torres-strait-islander-childrens-day/current.html": {
     "domain": "vic-gov",
-    "sha256": "66c18ff348396cd6abd6c119e3520815d4c4c44cc38213a63390624f3418ecdf"
+    "sha256": "1071e313f34104939d54b02498405ee8a903f78b3e9a234d563d4920ed9b1b2c"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2024/current.html": {
     "domain": "vic-gov",
-    "sha256": "e26762c91f6b69902118d0c2567403d4a384008eeb730feaa0b4d183782aefc4"
+    "sha256": "d64d77362ec0380d25981613c1ba522a62fb175412575a100ecb5bfd6ee31dd2"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2024/disability-inclusion-research-kindergartens/current.html": {
     "domain": "vic-gov",
-    "sha256": "97097c067da6572602231373a08999adebf12e205eae438a84351c78e3470795"
+    "sha256": "fae663242d361301b540a73e34eb20bb6e4e7ed5f7d7185960674e796142fded"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2024/helping-teachers-and-educators-return-sector/current.html": {
     "domain": "vic-gov",
-    "sha256": "ec8a6870ca1bb372f0ad9955500cb406af122d3890e49bfe78ea39fc34d1fd67"
+    "sha256": "20fe98e61c0f12bae56e1ebe43cb37ed0f3b728b2f5d4531ab83b75a9310b818"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2024/its-time-2024-annual-kindergarten-census/current.html": {
     "domain": "vic-gov",
-    "sha256": "84ed9802e06d5e3fed257119f97bd042a2adfe2cc3691c0fe0f803bcd956d97b"
+    "sha256": "05c73d861307f512bd8f59861194bff4a5ce42cc75f35462cee2cd6a1954ce42"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2024/new-code-keep-children-safe-digital-age/current.html": {
     "domain": "vic-gov",
-    "sha256": "1f0bddb4c4c0dca087d41782c1f7207b7595a61188da1587ab3297038a4d7b57"
+    "sha256": "9a7e307a183c1c0abbaf3ab97d281360b799ef2d1967bc5aa2c6909b1c12237d"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2024/new-factsheet-captures-evidence-behind-2-years-quality-early-learning/current.html": {
     "domain": "vic-gov",
-    "sha256": "373d0b7a63c9c96271189f31c010534ec8881c5df131478c5e2ab1efe6b08d97"
+    "sha256": "af11d223dea577f040fe2b74b6a02c88240f8e90f567c379343b20eb02bccf64"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2024/new-system-reporting-kindergarten-data/current.html": {
     "domain": "vic-gov",
-    "sha256": "a3cb52588192a9e60f4ed9e555c5a391e9355768b3ea5d062da48f48e40bf68e"
+    "sha256": "0e281a94bd21e4d729794533ec4777533a46e005b5b3b83dcd74eab594399d73"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2024/reflecting-naidoc-week/current.html": {
     "domain": "vic-gov",
-    "sha256": "7b20fdbbe44f733fa98ebe29178d531c945eb843eaf147cdd2cdab8e8bf1deed"
+    "sha256": "0fb6d2f191a82826c09eb4387e2f869645268733d807788cb6d5c8b902c23b33"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2024/using-social-media-promote-free-kinder/current.html": {
     "domain": "vic-gov",
-    "sha256": "b1076230ab34c6c1284580ad538f04e92a5c2dc4cc4d475486cde6b53a130297"
+    "sha256": "caec47714aadc17959842e28c8c4877da672b79b056ff703797d352e8a969c20"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2025/2025-annual-kindergarten-census/current.html": {
     "domain": "vic-gov",
-    "sha256": "b7256b08983d6ecbc5c58fff409c5a0ef1f57a7c73455fa1a6397fa4084e7192"
+    "sha256": "cea59d3aac9963bcabe71f8a2e95d85a26888f5569079fc3873bbc9c6a37795e"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2025/applications-open-for-building-blocks-inclusion-grants/current.html": {
     "domain": "vic-gov",
-    "sha256": "a83775f76859b8f7910db42f2094f3547877096acf13ab0f2082daf61d88889a"
+    "sha256": "f61e072a9231168747168cb815925ae12db57e9b1547295da91ce19e26135876"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2025/collection-of-surplus-kinder-kits/current.html": {
     "domain": "vic-gov",
-    "sha256": "157d09746acf3bf9412bf1ed8e09aeaa4138abd7fa7303d2a2efdeefd5d8dbe8"
+    "sha256": "d1b8d6c80ccc166c8e96fe489d24403c3c0c74c532c334871c68b8d3445c980d"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2025/current.html": {
     "domain": "vic-gov",
-    "sha256": "179bba63d38373cec220bea19994cbfa59545f4466dbc4664fe00b79f6fbe439"
+    "sha256": "3a0f7301da8962bf8fdd08d80f99086f0f40196f67c01496d71a46bc26f4f5ff"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2025/early-childhood-education-and-care-connect-workforce-and-wellbeing-forum/current.html": {
     "domain": "vic-gov",
-    "sha256": "6f937ec92f0f7d3d79a53e3e0d9ad947bb789dd0fbd84be349e6ed2d092c9beb"
+    "sha256": "2dcb9897335b90ef59261242b8e096b8226091a0491f8b3b03f4d16a2f821c86"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2025/early-childhood-educators-day/current.html": {
     "domain": "vic-gov",
-    "sha256": "b438892bc3d24155c4fe4a36dff296891940aaa64992890b0c56e8e789f2b6d6"
+    "sha256": "056bb0643e0492b15204b13bfba5500b793e82b675222801b321c64ac90872f3"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2025/early-childhood-workforce-register/current.html": {
     "domain": "vic-gov",
-    "sha256": "a595c69b47732ee822e2efd36ec9013e7e6cbf8ff21b2d316363d59e03b06d95"
+    "sha256": "130ed3db8ac1f68235ea55fb68671d228332c9a5fe5d72640b5591216128dfbf"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2025/early-years-assessment-and-learning-tool-mid-year-intake/current.html": {
     "domain": "vic-gov",
-    "sha256": "c4bcf81fc4bc9a7c78e932f5d829604f0b47ea6953bab01624fe3c56be18f7bc"
+    "sha256": "32769b489d0aee4857b35d7aa61690f8f68fd8f3ed795c43d0b02a3a384bf97b"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2025/fresh-safety-measures-across-early-childhood-sector/current.html": {
     "domain": "vic-gov",
-    "sha256": "a89f13c55c4a8394cb46589e0248c39b9c948984df0d2a391e694b1a4b7660ac"
+    "sha256": "b128aa5394ab6c99cba856d04242aef36f2b25245dec0c730f257c408e90d030"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2025/improvements-make-transition-learning-and-development-statements-faster-and-easier/current.html": {
     "domain": "vic-gov",
-    "sha256": "e7528e5334e5cc14a997b40f975d4ae849d8e89292442e3c7e799b48b43c2490"
+    "sha256": "52f57f4975a9c49f143ebef81eee4260ed4184381c16702b5dfeedf5485ab455"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2025/information-sharing-and-maram-reforms/current.html": {
     "domain": "vic-gov",
-    "sha256": "da5684beb0afedf4b07523009ba4152f011113c0996fbfd4e21af132387f88f1"
+    "sha256": "c981dfff074d0cf49a7099b580dadac36fccbcc4ac88d35283a7ebb85a4d8d21"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2025/supports-for-early-career-teachers-and-educators/current.html": {
     "domain": "vic-gov",
-    "sha256": "b1813f91efb92247f63484280243f1d33f354726d315105bf9353939c93174ec"
+    "sha256": "39b57c95469434f36aadc2e7d2e30b7e647068dd0bc465b6143d9659ebf0333c"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2025/the-journey-to-excellence/current.html": {
     "domain": "vic-gov",
-    "sha256": "299f64f699e6b504161c4d60142797eaf49e5dee2a03f62be25b21e5487120c7"
+    "sha256": "037b0a5eed9b8275907ae006522133918f6682c281f93952732cb7c24f5dfa77"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2025/updated-koorie-kids-shine-communications-resource/current.html": {
     "domain": "vic-gov",
-    "sha256": "823d6a0f6c5f87ac473e2a6f28072f795831a20f82b6bd587bce18a5a70331bd"
+    "sha256": "430dcdf9b3f55326f541531cc0144197be4cead2c575a6f190bbe215cd704bad"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2025/using-the-early-childhood-workforce-retention-guide/current.html": {
     "domain": "vic-gov",
-    "sha256": "665843fad2a4e6550d2fc45e1312549ff96495639de183fa4fe98d36b5d818ce"
+    "sha256": "50b01df9c6c2b5dd240c3107fa4840abe5e906f5ee5beac29586a33372f3b6aa"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2026/2026-annual-kindergarten-census/current.html": {
     "domain": "vic-gov",
-    "sha256": "1a2ac364c1a1089e26dc40d1bd2fecd630cf28b4ac64cb0a07d820c05091e544"
+    "sha256": "217af882eded2ae21580600229940109b88d228e64487d061ab68bd81c60de67"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2026/canine-companion-classroom-supports-connection-and-inclusion/current.html": {
     "domain": "vic-gov",
-    "sha256": "42c4c814cfc3bb1008746b2939332b6940a12554dea9fa75843e43ab36766232"
+    "sha256": "fadc0ed94fc0aeb1e11af8d0861797efe54e09869340f566a000043468cf1c5d"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2026/child-safety-and-protection-training/current.html": {
     "domain": "vic-gov",
-    "sha256": "5c97eaafe8c62ce584c64255f63924d020bc06f9ab275d1262defdfc8d762311"
+    "sha256": "77be9085880d4de926eb659625913a9ab4ca02b32a8ff07b950ad5e6ccd643d9"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2026/collection-surplus-kinder-kits/current.html": {
     "domain": "vic-gov",
-    "sha256": "c1145cc6d3140d83ac3faa350c7b5de403d01fbb7dbe5462d14b51e8550b3b85"
+    "sha256": "7636daa294645c1936721b6f743189b3c155b6ee4d5c0e20645b10a6bd96de9b"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2026/completing-2026-transition-learning-and-development-statements/current.html": {
     "domain": "vic-gov",
-    "sha256": "5101c66e1ac68a4c0188289049b9d8c6c0a031b222f3d44d6af0605c5986964c"
+    "sha256": "6526472d3a5bff0f1065746e2892bc9d8d69e252e8dd69d72a7d60bcf52e21e5"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2026/current.html": {
     "domain": "vic-gov",
-    "sha256": "fb672e7f455c6a65db313ee0b409a58d1254c66ea36123b37b1534d8eefc915b"
+    "sha256": "50974b327a5a0a74a8383192a82880582f49376cc7e4ed76d5248fa1ae167e94"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2026/early-childhood-aboriginal-pathways-scholarships-supporting-emerging-sector-leaders-start/current.html": {
     "domain": "vic-gov",
-    "sha256": "44188312e569b774d4833b2cd18c7da3e9de27ceeb164d068179280bf660360d"
+    "sha256": "e7bef557eaf841eed4ae8a4a932cbddc73e594efd8e83e9debbbb6cb90ae99fd"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2026/early-childhood-educators-day-2026/current.html": {
     "domain": "vic-gov",
-    "sha256": "efea447c2aa12567dda5b4f81375a706f316c2704395d6e37993b79b1dfb168e"
+    "sha256": "ea47362e577a0dc9d89b9c59d0f9657b1c75a1ab9da512e5e81ed880bef3860e"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2026/provisionally-registered-teacher-grants-program/current.html": {
     "domain": "vic-gov",
-    "sha256": "9fc996dcf88acb9cf320a6b0afe5b4017fb6ad51570ebf451695b2ba6c696a77"
+    "sha256": "1d88a9ef77cf76afa79a9f0be89a63b4eb1af8e86c8d15430e45a3b1b7f028e9"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2026/save-date-celebrate-educators/current.html": {
     "domain": "vic-gov",
-    "sha256": "3ab704c18fc301bb2901da241e45f43fc1c6086ae98179dcbbd52dcac0f2a333"
+    "sha256": "52aec484d6d55bf847cd502227e3b1d803fe0f78490e6fae8b29e8c41df9ad28"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2026/supporting-children-disability-transition-school/current.html": {
     "domain": "vic-gov",
-    "sha256": "ae3b851941722375c1f90f3d9b6ef59a12dca2bffd88835ec069d2f890fc4a1d"
+    "sha256": "12b3a8fd1544e1439bf076107080271b658ff658a4636f0c725dc277dd73e91f"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-august-2026/training-information-sharing-and-maram-reforms/current.html": {
     "domain": "vic-gov",
-    "sha256": "49fa03f57fd980e20663c58a1b12f7e04857bac6c25f8f1330066b6d224a6c01"
+    "sha256": "dc54a233c47ce2be4d30fc27740d9b00e88c82b1814ccec3ef7bb64b88b543c0"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2024/accessing-arrival-2025/current.html": {
     "domain": "vic-gov",
-    "sha256": "8ae31aea441b08cf3e04473f8d6b2d57e749ce58f9a33a1984bec0675ffd3789"
+    "sha256": "3fdd9e1722055f19e9917b5fee26529796e2ac3eba81ea7896966eb178b11610"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2024/applications-open-building-blocks-capacity-building-grants/current.html": {
     "domain": "vic-gov",
-    "sha256": "4bdb5f9547ed9f3e6b5610f8b7b64784efe3780da8c6aa97ae482344587cf95f"
+    "sha256": "4c9ce2749ce2bedd6043e61e1e96524b780e6f8623e356042141d0a6fc37656b"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2024/applications-open-toy-library-grants-program/current.html": {
     "domain": "vic-gov",
-    "sha256": "ff4734ea7368b3cac7b986bac598eefca1c137bb0ad833b61c88e99053acd0c5"
+    "sha256": "66bde0ff2d7157a38808db2b3e1934951f74f8350f36a6d0c845f6e49d86e0ad"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2024/check-out-new-pre-prep-calculator/current.html": {
     "domain": "vic-gov",
-    "sha256": "a6b00826b9210790b8190b9949f1287bbf0f8a3c905e23cf27de4bbff08379ba"
+    "sha256": "d039525705c29618f21e92f39b59bc00763944259df7cc79b901a284b3c988a1"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2024/current.html": {
     "domain": "vic-gov",
-    "sha256": "55fdde5f537bcfbc6b77f59f934aeb253a26757a32fa37c0b4c7bf18779fca53"
+    "sha256": "ff5d37f7415927fc3092aaaa1cfc10b87cd7d1db35ffe7f0f63a2d3f447b9f01"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2024/early-childhood-education-and-care-staff-survey-2024/current.html": {
     "domain": "vic-gov",
-    "sha256": "b717bad894bd945ca4aed9f79431685dc7ad65154d236942e7542850715ebccf"
+    "sha256": "feb55d91a199b587f011573b2bccb06294f876e5243be9c2347167654d9f1806"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2024/kinder-kits-2025/current.html": {
     "domain": "vic-gov",
-    "sha256": "8aa22d449412dfb0b074c47ed022506e83008558044be813851a6d4e1a87d5f4"
+    "sha256": "d47113ac039c620f4b9466375f27340ea5d41bc266e3297055b9891fb01aa662"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2024/looking-new-kindergarten-year/current.html": {
     "domain": "vic-gov",
-    "sha256": "b56e9adb23f36d63177f7b57c5ad6c6eb4b75481e86a7228c398f65b4637e06d"
+    "sha256": "ae89cd0cd0b0d12eace258ef984465a658650a076663a91c8c5cc797f16548d1"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2024/new-provider-early-childhood-language-services/current.html": {
     "domain": "vic-gov",
-    "sha256": "48df045967ee743e53ebaef2647a572be3c75dc0058502b66a657edc8e49b046"
+    "sha256": "f4cff0d70bedc1a5b05a9189c398d9b083573ad5c731bd82c361728615e2d19b"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2024/raising-children-victoria-survey/current.html": {
     "domain": "vic-gov",
-    "sha256": "c038d0bfde6a19223add1a70c6a973121abfca8f6039be5f19b3eabcd5523b9c"
+    "sha256": "eddc79aec7664778ed4f2ded6576bf6935649af1ed2cb3c1eb9d8542e7d3338b"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2024/reflections-2024-and-looking-ahead-year-come/current.html": {
     "domain": "vic-gov",
-    "sha256": "44ffd6c3206006326a0137e4b29c149ba839557c27e92a7bb7fa341a20c7aef8"
+    "sha256": "835d1f3e478d45533fca2881ccf62311e6471b73dbb157e1eaef4109edf62d44"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2024/school-saving-bonus-now-available-children-transitioning-school/current.html": {
     "domain": "vic-gov",
-    "sha256": "064847a8716b8801494ee8f863f01fb00a93fbf4d7449d8f4c49b01cc81fda14"
+    "sha256": "f71c9f1f780b867d6a8e33d692759cf3ce2263c0a5214984e9ce56b5f3c7dcdf"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2024/victorian-early-years-awards-2024-winners-announced/current.html": {
     "domain": "vic-gov",
-    "sha256": "2d0e208ef647b47336b49e360910a94d164b10865494361a99b42c4ffbe3fb74"
+    "sha256": "ac23e0a18dd96bf28386644dd45e88903806d410e927dc8df47eb08ed89e6f69"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2024/victorias-skilled-visa-nomination-program-boosting-our-early-childhood-workforce/current.html": {
     "domain": "vic-gov",
-    "sha256": "39696fe9c2b3663b453bcb808f5aea9294fbc213ef8416f3795d35d521b70d8b"
+    "sha256": "97aa5f0d2dd30cb9565cd60962fd108684a95da5667e55ff566f0182737b79e0"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2025/conversations-families-about-pre-prep/current.html": {
     "domain": "vic-gov",
-    "sha256": "894b02c7649a2e35c185ee29ceb3e378d19e63fdd5dd25899099a7328cb0b9b3"
+    "sha256": "e87b38d229896a3d1c4dd1e6fbec00c6c6e2f3d27c6eb466f9832f02de362a3e"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2025/creating-classroom-where-diversity-embraced-and-celebrated/current.html": {
     "domain": "vic-gov",
-    "sha256": "c412b24964f3fab5e389765dfb0d696017b2d6dcea82c8beb2753a96a5589d02"
+    "sha256": "ec1f89b79231118221cede58b719b915bee3de6ce87dd6dec2b795b34bb3c75e"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2025/current.html": {
     "domain": "vic-gov",
-    "sha256": "3e8fe12cfa3fd46f1d30fa8b59eaca3d5c1fd4fd501ef15ae12a85a7f2a48dda"
+    "sha256": "bf3734ec4bd82c817cd98e5b488b5f927c04ecd4f9c0e04e9e0a8612b1b22e6b"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2025/early-childhood-workforce-register/current.html": {
     "domain": "vic-gov",
-    "sha256": "97cf19a66e30218d2e4cb5b4073d4a28af5a0892989a6e174e94753d38e53589"
+    "sha256": "634182ac1008397db3328028aa196cc827662e9f3f3a1dffce179aa0abadc0cb"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2025/free-public-transport/current.html": {
     "domain": "vic-gov",
-    "sha256": "d19e5e878e7cba6061ddd187ce6e4cc89136b1a59c09e6e6d417d8af9da9ac57"
+    "sha256": "36d9a601cf42dd9ede8b974736033e4cb3849cdffce30d687d5cb9f33a686498"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2025/get-ready-new-kindergarten-year/current.html": {
     "domain": "vic-gov",
-    "sha256": "ee9b0cee2f54693fe795bd4b02f7dc89a3e35732e7584e8e63d55f282a580555"
+    "sha256": "0e102aef121e5ce37a00faea08d0a95d97d1d719386653178df737f8fdc99ed8"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2025/kinder-kits-2026/current.html": {
     "domain": "vic-gov",
-    "sha256": "37202f073a0425ff99f11f4a480ccdae7adab781a748a5e604e919851f45bd76"
+    "sha256": "a8737f780396649e906c8266d334a5ae9778c90748a84fb3923da89f1509c2c7"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2025/reflecting-2025-and-looking-new-year/current.html": {
     "domain": "vic-gov",
-    "sha256": "c3f29ec0881b377f8575a452773f54cb61a47eec2a4ca9da1cc57768f3519723"
+    "sha256": "c9ac90f2ece077a53270f943b17b2aa3dea48667f6e76bcb1e53220d4f925170"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2025/scholarship-opens-door-lifelong-dream-early-childhood-educator/current.html": {
     "domain": "vic-gov",
-    "sha256": "6ccc777066c788147037bb6c40a515062429404fc2e8bae11be32563e4faf447"
+    "sha256": "a00c6ad8d6ddb074dae46f79e6426c44a6262800fe714d237998b1d72856f567"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2025/victorian-early-years-awards-2025-winners/current.html": {
     "domain": "vic-gov",
-    "sha256": "ac78c7ba0d8f035e611aec79463bc69c0bc3a14924a160dfac7d985cf74e0629"
+    "sha256": "567bf059274088d21c59e34c73d95a76d8c6ba6dba30e617cb46ed6e76d04914"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2025/victorian-skilled-visa-nomination-program/current.html": {
     "domain": "vic-gov",
-    "sha256": "50f7c1946e274a6f118b4aff2ffb690bdf39f28fc0dc9b7670c07e8d9cb43e0a"
+    "sha256": "1da25a97b613d7b8cd49287fb02ad2f9c8c10807cbf2d8f9b86f5a22a6db078a"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2026/Best-wishes-for-the-festive-season/current.html": {
     "domain": "vic-gov",
-    "sha256": "7cfd6aa48e957d076e8beaf2b12eafe69d60c4b72510c1e1dfd3efc4065d3dc7"
+    "sha256": "d01a85b617a92549ff3a3b3ba7b50ffe08083b6bd27620adf40f94688b3a739d"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2026/Changes-to-exclusion-periods-for-some-infectious-diseases/current.html": {
     "domain": "vic-gov",
-    "sha256": "462643dfa886c0d3891beda6a77d9795da5fdfafef6ffb81e826915b07fd028b"
+    "sha256": "bb7cb482d6714a77dc8e76549a1d2f4dda0ae16fe67c0d4eae2f50ca659c9950"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2026/bushfire-and-grassfire-preparedness/current.html": {
     "domain": "vic-gov",
-    "sha256": "2cdd13ae24d77aa0438cb50a0c5ed9fccb12463beb7fdf7917dd3fc23c3d2799"
+    "sha256": "ad28647fafc08a5043eedd4befe911dee9da71f87dc50b3575153788a340e8cd"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-december-2026/current.html": {
     "domain": "vic-gov",
-    "sha256": "1b2ffef7e622c5ea287c5ccfa46de3fc540678f93e28f9490e22a8677031fbae"
+    "sha256": "a0eafc81b8ce1cbb895e6ae674573dd8c6f748a0941ca6e44ac684698c7ee0ce"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2024/best-start-best-life-evening-leadership-series/current.html": {
     "domain": "vic-gov",
-    "sha256": "8f0524862174f9f8ff94d851b0debd11fe8d82b062360b4c13267f2377f32d72"
+    "sha256": "fb8a60743c1994df809fd3b7bd95208187fb9938c1ea5ab5090d099894e21509"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2024/building-our-workforce-through-early-childhood-tertiary/current.html": {
     "domain": "vic-gov",
-    "sha256": "fdb4e28fd163924ae21a641875985683704feb578998a78018fc22bb33f76e03"
+    "sha256": "88aae78b4b56b0449e88f2e0d3d3ef10284651a111ff89b392f4329fd8e5172a"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2024/complying-australias-foreign-relations-act/current.html": {
     "domain": "vic-gov",
-    "sha256": "8db4131243f49629b734dd761aa61a6d0d3099e76fc29b8d13ef83b0272dbc10"
+    "sha256": "204ed2ee7132fc999b796097f1af5680897033e00550b58ec602e8c0f8b59270"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2024/current.html": {
     "domain": "vic-gov",
-    "sha256": "8c9da6a6cc1762b2b5eecef360e2e03b55ce372d4d5dddc7b1f9a8dbb6847990"
+    "sha256": "7a5f0e7a5a7350747bed5ddc3b8efa4dba8a1ba28c0a21d0c13868960a2b95ed"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2024/enhancing-disability-inclusion-victorian-kindergartens/current.html": {
     "domain": "vic-gov",
-    "sha256": "f8ae2189b6be49062ae694fa0667ee623643dc1cfd91deb78fac620fb55577db"
+    "sha256": "138159e07d0e1220f5247f7cb1fa7fc6c8e93c4638ede77bcc82f9f2b5fd64e6"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2024/express-your-interest-victorian-educational-leadership-program/current.html": {
     "domain": "vic-gov",
-    "sha256": "e51012b9b73d23cee870af19dce3b2d3cfd1b9d108c3ccd247ab5c789f84c129"
+    "sha256": "28c5fc8216f36fed3b1eac183d9dd7993b3daf5197b91a737938bf7dce162773"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2024/kinder-kits-are-here-2024/current.html": {
     "domain": "vic-gov",
-    "sha256": "4bbd00b339f45d6ffa839d7c6392c33ace6038f8bbf5b99e44e74b365ed32978"
+    "sha256": "f8c2e9f50655ed8071a5c039f0cd871b4f6d85698796c6bd7388897eeb46b642"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2024/protecting-against-mosquito-borne-diseases/current.html": {
     "domain": "vic-gov",
-    "sha256": "7e87464e8eb1dac0a6da2cd72825f4c0d3421919121385b3fd82e1eb48261f7d"
+    "sha256": "0e5587f5884b8c4efa985aa3ea72f9e1f4db9cd64a35e8d5d25c72f11701682b"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2024/support-our-revision-victorian-early-years-learning/current.html": {
     "domain": "vic-gov",
-    "sha256": "63f1c9f1169e62468e86226bce544b5583a6e233a53297255ce20d41ff6a2f80"
+    "sha256": "5c3421e319933f377191a3c4dd385e9842cea7b80e74cd2ca69ea62d6b60169b"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2024/supporting-our-workforce-through-best-start-best-life-reforms/current.html": {
     "domain": "vic-gov",
-    "sha256": "fa32ddf4518246e324222247f98467804e2277819728215813e7f96e8f5eda5c"
+    "sha256": "bea8fac76c9736b962899f21e680f9ede55f48b462a6c196797a0aba57f4697b"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2024/victorian-early-childhood-teacher-and-educator-incentives/current.html": {
     "domain": "vic-gov",
-    "sha256": "6ab3fae91bca1eed83cf54f4484a8c82da942fcb07c613398e445dddd967027d"
+    "sha256": "77b5e937da1500c01accc110692213a96b65282f441d8367f161f0d1e961e1e6"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2024/victorias-visa-program-ready-boost-our-workforce/current.html": {
     "domain": "vic-gov",
-    "sha256": "aa785bd648d25e0929e92593a0d95d1b8fda1393ac2dfc8419387af69e98b75e"
+    "sha256": "415aa243879f9149b83325b5d4170dc7ab7c86284b131dd25223c67a0541f867"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2024/welcome-2024/current.html": {
     "domain": "vic-gov",
-    "sha256": "8cc9d2f3d9196df1fcb72dddd32e69cf1d7ea689ecc37f393902ff14f1285466"
+    "sha256": "4bda885a754573bdef16f3a3878f55d10db71eb1222865996db2e77c69ab2d58"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2025/be-you/current.html": {
     "domain": "vic-gov",
-    "sha256": "3cfe1b95a15c8ec6649d6fe77fd7b0f913ec511a6c5f0ecca3f3d67bc99990b8"
+    "sha256": "840cdd7fc9e2b35d54ca47f49e1341af68e097fba1e6e80c3541198fa506afc6"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2025/coaching-supports-early-childhood-professionals/current.html": {
     "domain": "vic-gov",
-    "sha256": "a044364f26caafd6cb5f284f2ffab60d662b5fb44a27857622497590466658c8"
+    "sha256": "9c0dd0c5194246836dcc464e3c9b98ccca096c2e73a3e02c44da11477d6b989a"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2025/complying-australias-foreign-relations-act/current.html": {
     "domain": "vic-gov",
-    "sha256": "23277d41378edae0133f2ed1e4ee42c95b47db6c40f2d739d2b3ef47f3eaa89c"
+    "sha256": "06bfa0070dc05e296426e4f9cd036707ca90cfa5fab289191e714e02b3fd7a25"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2025/current.html": {
     "domain": "vic-gov",
-    "sha256": "5f5c70eca2d2dc73aad4190756fce3af892028b7a6fb331824089d6f77d56b3b"
+    "sha256": "75309dbefdb3c846d367442c20b00cbe3aa26767bdc5c746bf1e6e8b391b8be0"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2025/effective-mentoring-program-experienced-teachers/current.html": {
     "domain": "vic-gov",
-    "sha256": "ceb3490c7099c7898e1967f6fabdb6f898e97a2bb1f07afbd143f0e7d092f739"
+    "sha256": "c852837abca8d05aab8c36d47e3f4fc5378b1ab6c0b5f39ec75be318ad2797f8"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2025/helping-early-childhood-education-trainees-gaining-edge/current.html": {
     "domain": "vic-gov",
-    "sha256": "c4b100f052def112c5e1291e05c0145c0ae24079457e35107a5e01d8a69abdfc"
+    "sha256": "0f9171b7dd9e2ba0fd738a8e43ed3c21dd0033b70b124fa747d87ce3562faf8f"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2025/introducing-arrival/current.html": {
     "domain": "vic-gov",
-    "sha256": "9b039a7b0a3a6ba39de75fdcc47d65952f0daaf28207cc142199fcea3564a71d"
+    "sha256": "d93009a41e93169c65f8f5bd5fbfca3f636e39e778e292459b8ff4da2396dec8"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2025/kinder-kits-are-here-2025/current.html": {
     "domain": "vic-gov",
-    "sha256": "5d3b4aa64a1bdc798bdcca3887e57c8f213d4f5f5efcf262c8aa756727bf1650"
+    "sha256": "c814e67437ba2bedbd878139d2ccda41f78907498da7cc2343ad6c7c0347eaee"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2025/learn-more-about-skilled-visa-nomination-program/current.html": {
     "domain": "vic-gov",
-    "sha256": "6ad794fef3367ccce686ad74e40c2f27033e200a2b57d5276c22d6b5aca07cc0"
+    "sha256": "ea9a73758bd45f0bb60e2beb3d27eb9dc3e26d523922af2fd95acb3d70e5270d"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2025/looking-after-your-health-and-wellbeing/current.html": {
     "domain": "vic-gov",
-    "sha256": "eef38e23502203eaf56bcb4cd8a2ba2d1216a485de81900efd262cfdaeadb611"
+    "sha256": "f1e41c73e7a9196716f2aabd7f8fb9885c2041fb38dc6438ff21c799d76b72d6"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2025/new-early-learning-and-childcare-centres-now-open/current.html": {
     "domain": "vic-gov",
-    "sha256": "f48da6dacaadc1f243f859a11f49025f000f05a6bf4b390403d93b782f91b11e"
+    "sha256": "0178954e09c98d91ce645faace14c0b746be6f617452f1de4e4d49523173472a"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2025/reflecting-leadership/current.html": {
     "domain": "vic-gov",
-    "sha256": "c0bc1460c847404fd4d080050b58e6606f094ad83f321a3817d250ec8a1eef14"
+    "sha256": "a30f5c8a5ff08b69289333a41379697a23f87771314fe240938fbfa37acf953d"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2025/support-services-expand-their-education-programs/current.html": {
     "domain": "vic-gov",
-    "sha256": "b2bbebe630838c1af5a7b6ab87114dc256a6b7f1b644f50424be4ee8a34ea657"
+    "sha256": "961bb03bc277387c3164f135d2ae4281dac3db1efdc3119c9ba0bbe19fa49e7a"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2025/welcome-2025/current.html": {
     "domain": "vic-gov",
-    "sha256": "6ebdcc8cf7ddc2ae7daa7cdfbfd4274bd5debb658258d2e4560ddca5560edb12"
+    "sha256": "024e25522f8e2390d321255f7c107b4d48b921b76b7cf1670c571afe79228387"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2025/welcome-new-year-learning/current.html": {
     "domain": "vic-gov",
-    "sha256": "13c0e883cb7237dc6df16d5bbb1fcd87e60477d76e00fa404fa2c98dff51b766"
+    "sha256": "7f1f33a598df39fcd7b07d54df561f9a22ea4e70f3e3bb61b0eef6262028b415"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2026/applications-open-2026-toy-library-grants-program/current.html": {
     "domain": "vic-gov",
-    "sha256": "ea366e2f3bc7fee5a435d7dce091d84f2e915363496c5abcca69e10cfa322336"
+    "sha256": "93e0da0740d03a7a8a1e5b447cf15aeefcfd817d56c4fd174ca4d5c2248e8a59"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2026/building-future-early-learning/current.html": {
     "domain": "vic-gov",
-    "sha256": "a5fde43a72e8a6c550c4e5aad15359bf52f5f56d0df8de870e47b0bb768b6140"
+    "sha256": "46be3455e939044a8f6ce03a8373fcd05f196e7a98c77f2e1b8a7ee1d8f8cc5b"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2026/complying-australias-foreign-relations-act/current.html": {
     "domain": "vic-gov",
-    "sha256": "6c391d1c0564b752639dfb021361cc495e1bc758e26acb4c13fe7c14e0f345ec"
+    "sha256": "7274d9d88a1533c928cdbc193a8e007cbe61879c0cd171bd2d3756011b7be22c"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2026/current.html": {
     "domain": "vic-gov",
-    "sha256": "8ae53a744a76f812fd374e0ae36596213c221278bc1e1b5b6eb45b3994d8fb1c"
+    "sha256": "85dd5dd0c1fd178781802720d27c6e9aaaf9605faa09e8fb6212e38c61d54eba"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2026/empowering-educational-leaders/current.html": {
     "domain": "vic-gov",
-    "sha256": "161ffacceedccfa4af0a3abdae8a661b4204bb99fe2e3b778db5ac003275efbc"
+    "sha256": "1d77b92e0a9f8297beb951b303c5bb5900bff54ccb407036a5f1462872217d82"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2026/hosting-students-placement-2026/current.html": {
     "domain": "vic-gov",
-    "sha256": "c29a295eb99c64f441ca42e010b752c27f99afac831ecb6ea99d9bad089b3d0a"
+    "sha256": "261dd1e209f451f411045b3ab9ade8118edeb83aa04f20515c243f4bd6b1f355"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2026/information-sharing-and-child-link-update/current.html": {
     "domain": "vic-gov",
-    "sha256": "9ab2b8f70aea16da9d1cfaef3d7c00abbe6d446b0e292e11e4de7980ceb2c333"
+    "sha256": "a82d3790947b1b6aed5b7d058da4c471d2d50b1a0ed12181ddee488fab8b7755"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2026/kinder-kits-are-here-2026/current.html": {
     "domain": "vic-gov",
-    "sha256": "3f3df06556093ec95866368ce69fa99b2b2666f4b884e771ae979a3874900158"
+    "sha256": "23c6b1b8fa59448137a6d13fd8ff402857ad008428f0a1888c11805c8754925b"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2026/new-regulatory-authority-early-childhood-education/current.html": {
     "domain": "vic-gov",
-    "sha256": "38e352af5b6ee2fca3995d28887f64b9eb71cac5f8c74e724c9eb97ba6071f88"
+    "sha256": "48d7d9d2345cdb1f49a86252045e9482b38bfa120d8f6dafe42c13f800f98f27"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2026/preparing-pre-prep/current.html": {
     "domain": "vic-gov",
-    "sha256": "45354c9c629799c7c8f2e2efe3b38283bc9a6aa74f27d478c8030a64068f9c03"
+    "sha256": "024ae190b340611fd786b3441928063bd19fd636ace9d6db2e3a94897bb300d2"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2026/staying-safe-and-well-during-fire-danger-days-and-extreme-heat/current.html": {
     "domain": "vic-gov",
-    "sha256": "de362f62352e07a1a7f9146e56f19afd52ededc14b423c53152f86468c042674"
+    "sha256": "62272923a5d624ef7c7868f4ed31239f867c23b83cc242d75046de0846345ea9"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2026/supporting-services-create-inclusive-environment/current.html": {
     "domain": "vic-gov",
-    "sha256": "3f525f3f4e6ef233207abe2874b16b270684644dd1066fb9dc53503863ee81c5"
+    "sha256": "8b278819be9533734eb628ad9d8b3cdce87446232e0c53c65e6e1a82b3495e1d"
   },
   "archive/gov/vic-gov/pages/early-childhood-update-february-2026/welcome-new-year-learning/current.html": {
     "domain": "vic-gov",
@@ -2361,6 +2361,6 @@
   },
   "archive/gov/vic-gov/pages/early-childhood-update/current.html": {
     "domain": "vic-gov",
-    "sha256": "9f50d29dbffa6c32feb40ad6f3c4f8f0e9a89b8c63c9c581e1a80cd0f0215e81"
+    "sha256": "fe19b2b109857d75c6ed54c34e37fa120dd9a33943bc1befb59a0bf0b52db8ee"
   }
 }
