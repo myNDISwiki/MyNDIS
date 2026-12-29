@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:52:13Z",
+  "generated_at": "2026-12-29T01:27:36Z",
   "domains": [
     {
       "id": "dataresearch",
@@ -32,14 +32,14 @@
     {
       "id": "health",
       "name": "Health.gov.au NDIS material",
-      "status": "complete",
-      "last_checked": "2026-12-26T20:50:47Z",
-      "tracked_pages": 500,
+      "status": "partial",
+      "last_checked": "2026-12-29T01:05:15Z",
+      "tracked_pages": 563,
       "registry": "../gov/health/ndis/manifest.json",
       "latest": "health/latest-changes.md",
       "changes": {
         "NEW": 0,
-        "MODIFIED": 67,
+        "MODIFIED": 7,
         "REMOVED": 0
       }
     },
@@ -103,13 +103,13 @@
       "id": "reports/health",
       "name": "Reports / Health",
       "status": "recorded changes",
-      "last_checked": "2026-12-26T21:13:03Z",
+      "last_checked": "2026-12-29T01:27:34Z",
       "tracked_pages": 0,
       "registry": "health/change-ledger.csv",
       "latest": "health/changes.html",
       "changes": {
         "NEW": 171,
-        "MODIFIED": 1415,
+        "MODIFIED": 1422,
         "REMOVED": 0
       }
     },
@@ -176,6 +176,12 @@
       "severity": "warning",
       "message": "Tracker status is partial.",
       "href": "../archive/dataresearch/latest-run.json"
+    },
+    {
+      "project": "Health.gov.au NDIS material",
+      "severity": "warning",
+      "message": "Tracker status is partial.",
+      "href": "../archive/reports/health/changes.html"
     }
   ]
 }
