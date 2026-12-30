@@ -1,5 +1,5 @@
 {
-  "bytes": 64649,
+  "bytes": 64651,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/152ea43bd13d067a88adeff64e1268f8b35af9a6d825fa9c0dc35e5405866cc0",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses/participant-dashboards/global-developmental-delay",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-29T01:54:11Z",
+  "last_changed": "2026-12-29T23:36:18Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses%2Fparticipant-dashboards%2Fglobal-developmental-delay",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -178,7 +178,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 02:51:41 GMT"
   },
-  "sha256": "70d64e79d41f7ad93da2da7ca4659758ee7e297d74fd8dd19b4717be01d0504b",
+  "sha256": "377f959638eafbf4d7f08a0760cd69e40d71a5c0cd05be746990c01504fd6c1b",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/participant-dashboards/global-developmental-delay"
 }

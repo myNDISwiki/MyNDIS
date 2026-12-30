@@ -1,5 +1,5 @@
 {
-  "bytes": 12536,
+  "bytes": 12535,
   "content_type": "application/pdf",
   "directory": "resources/7ca1bf025d67b5e6e111e0ce12af0559a70c8118a4061d9e93f4ac6a8d6e1d5a",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/3994",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-29T01:54:11Z",
+  "last_changed": "2026-12-29T23:36:18Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Autism.pdf\""
   },
-  "sha256": "9b1b27cf066a756220898d50c67cfa2adea95b48fe15e901a4013232dfa97982",
+  "sha256": "4fedbca2f183dbcbefd62115fe59f1bba77a6b7f64751df513f5e60413c6220e",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/3994"
 }
