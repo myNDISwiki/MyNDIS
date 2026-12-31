@@ -1,5 +1,5 @@
 {
-  "bytes": 64057,
+  "bytes": 64058,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/d64a9c6af7ea1cb3140d8f63221b17b57665bf23bc2acff57ac13f899b63d5e0",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses/participant-dashboards/acquired-brain-injury",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-29T23:36:18Z",
+  "last_changed": "2026-12-30T23:38:33Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses%2Fparticipant-dashboards%2Facquired-brain-injury",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -177,7 +177,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 02:47:46 GMT"
   },
-  "sha256": "55206c8b7a42e98ea773d0afaf7d6bb3a96430c1f71d37242b393a5aa7720b33",
+  "sha256": "892a0d3a3eb1c616232aa8e0e34e791bc03f627ff7751abdcd89f88011d5f615",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/participant-dashboards/acquired-brain-injury"
 }
