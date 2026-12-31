@@ -1,5 +1,8 @@
 # Victorian Government latest changes
 
-Checked: 2026-12-31T08:01:48Z
+Checked: 2026-12-31T20:37:01Z
 
-No page changes detected in this run.
+## MODIFIED
+
+- https://www.vic.gov.au/early-childhood-update-december-2025/victorian-skilled-visa-nomination-program
+
