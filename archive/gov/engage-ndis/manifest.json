@@ -7,26 +7,26 @@
     "https://engage.ndis.gov.au/",
     "https://engage.ndis.gov.au/projects"
   ],
-  "checked_at": "2026-12-31T00:32:52Z",
+  "checked_at": "2027-01-01T00:31:42Z",
   "status": "complete",
   "fetch_failures": [],
   "items": {
     "https://engage.ndis.gov.au": {
-      "sha256": "19a6c085f0afc0275f349b7baebd48f697b41759b98f3df150d26314cb453e96",
+      "sha256": "d2ac930cdd62334b3f68e76c1247c0efbae88cc26f409f13d5956b276701c54d",
       "path": "archive/gov/engage-ndis/pages/home/index.html",
       "content_type": "text/html; charset=utf-8",
       "canonical_url": "https://engage.ndis.gov.au",
-      "source_sha256": "2954cdd8c023b56ee391cb78fe23a816db115e37c46fef728d68d16e4fb34955",
+      "source_sha256": "938893c81778ef57430de931e8798b389334d2a0a1523e3cad818183e20702fe",
       "redactions": {
         "mapbox_access_token": 1
       }
     },
     "https://engage.ndis.gov.au/projects": {
-      "sha256": "b28f675c6ec985bff74521c74ec4dfb0ddff4491a24ce0a19341eb2024e3ed05",
+      "sha256": "6ddc4c5a02ede0460191fb22136905c832fe3d20f1e51ad7ef0f613ba7aec6df",
       "path": "archive/gov/engage-ndis/pages/projects/index.html",
       "content_type": "text/html; charset=utf-8",
       "canonical_url": "https://engage.ndis.gov.au/projects",
-      "source_sha256": "a767ac7b75df3507b4602b008bbd02fdef2ead7d18c43bd8b84223b7e918bf0c",
+      "source_sha256": "1e10a5415bd5b5c4ccf7a92738a8f8a172ebf981bde20510295d97c54273232b",
       "redactions": {
         "mapbox_access_token": 1
       }
