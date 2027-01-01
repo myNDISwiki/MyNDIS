@@ -1,5 +1,5 @@
 {
-  "bytes": 37554,
+  "bytes": 37552,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/c812c57d99c7a40283a1b1ebfe4cf83cb9f59bd04d7a371d9745748180dd0d7d",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/public-data-sharing",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-30T23:38:33Z",
+  "last_changed": "2026-12-31T23:35:33Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fpublic-data-sharing",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -115,7 +115,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 03:12:36 GMT"
   },
-  "sha256": "7afc20ebf87a44f1c7909b0c8782a5cb4c9057d54b048d7f61f50a3bc71fe148",
+  "sha256": "ad07912b48288ca74b90d9b1deeaab7b0b7cc78bf29bcf0dd1e448bbd5e5d8f1",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/public-data-sharing"
 }

@@ -1,5 +1,5 @@
 {
-  "bytes": 18859,
+  "bytes": 18860,
   "content_type": "application/pdf",
   "directory": "resources/50d6643f4ede06412899abca4a34709de99eb3be8d1350323109b726d3fe68ac",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4074",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-30T23:38:33Z",
+  "last_changed": "2026-12-31T23:35:33Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"The NDIS in focus.pdf\""
   },
-  "sha256": "99bd94e3e77c2c5c25e2e4da74799ac4de5ed0a0f5a90cf4e7e66a6f025ab08c",
+  "sha256": "72d4385e7a72078b0c1a576a66d4ffc8403649b359241ced51257f72c22128b4",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4074"
 }
