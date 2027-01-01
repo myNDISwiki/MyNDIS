@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-31T22:15:52Z",
+  "checked_at": "2027-01-01T22:29:12Z",
   "id": "engage-ndis-reforms-information",
-  "sha256": "deaa07b323f35d4049310a461e6b3ed1c9b10c1cb4b4e8f3afb93d729814046d",
+  "sha256": "f4e107d3241dcedeee9dcb3c4702733d6547d8604b14e33ec2812194a43a632b",
   "snapshot_note": "SHA-256 is calculated before credential redaction.",
   "snapshot_redactions": [
     "mapbox_access_token:1"

@@ -2043,3 +2043,23 @@ Page bytes changed, but no visible-text change was detected.
 - Visible text lines removed: 0
 
 Page bytes changed, but no visible-text change was detected.
+
+## 2027-01-01T22:29:12Z — changed
+
+- Previous SHA-256: `74bec2731e810444ab7d24d34ea577df07e7f4782012b1f7cc0481038863fa61`
+- New SHA-256: `8ee9ec4af74b1653c0c7b32fc3ab56bd2f4e59f5f4b6ff9b301217b47c445222`
+- Visible text lines added: 1
+- Visible text lines removed: 1
+
+```diff
+--- before
++++ after
+@@ -221,6 +221,6 @@
+ Copyright
+ Terms of use
+ Disclaimers
+-©2026 Commonwealth of Australia
++©2027 Commonwealth of Australia
+ Return focus to the top of the page
+ Webchat
+```
