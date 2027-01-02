@@ -1,5 +1,5 @@
 {
-  "bytes": 67805,
+  "bytes": 67806,
   "content_type": "application/pdf",
   "directory": "resources/5e486e8890d913888a8cd604de899e49a603ebdbdec74c1c9a6f345c29d03527",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/3701",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-31T23:35:33Z",
+  "last_changed": "2027-01-01T23:36:42Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Market monitoring  Qld.pdf\""
   },
-  "sha256": "da4a15f280ce2c97d2b109b64b8b99bf2e75010f3dc11bc4ea769600383715c3",
+  "sha256": "2e7b8ff94930dd7601e6c137cb6867d86fec580df44fcb6cb8f82e5635825b2a",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/3701"
 }

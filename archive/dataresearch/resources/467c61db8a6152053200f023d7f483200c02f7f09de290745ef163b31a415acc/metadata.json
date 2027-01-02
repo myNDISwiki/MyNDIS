@@ -1,5 +1,5 @@
 {
-  "bytes": 63250,
+  "bytes": 63249,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/467c61db8a6152053200f023d7f483200c02f7f09de290745ef163b31a415acc",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/research-and-evaluation/decision-making-access-and-planning/independent-review-art-and-music-supports",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-31T23:35:33Z",
+  "last_changed": "2027-01-01T23:36:42Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Fresearch-and-evaluation%2Fdecision-making-access-and-planning%2Findependent-review-art-and-music-supports",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -163,7 +163,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 02:53:39 GMT"
   },
-  "sha256": "4db3715356f00dcd12a27a84569d6ca161913530a8474ad22791f9c1168ffca7",
+  "sha256": "4622725b63e1e3f7b76d44033c7c8fc4e5db186a31840b454a06e75b7dc1ba84",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/research-and-evaluation/decision-making-access-and-planning/independent-review-art-and-music-supports"
 }

@@ -1,5 +1,5 @@
 {
-  "bytes": 119883,
+  "bytes": 119885,
   "content_type": "text/html; charset=utf-8",
   "directory": "resources/cf8075527e5d79cba3e0193530fec2aff6fae28d81bdd1e349170849e780ad3e",
   "embeds": [
@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/reports-and-analyses/market-monitoring/market-monitoring-vic",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-31T23:35:33Z",
+  "last_changed": "2027-01-01T23:36:42Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Freports-and-analyses%2Fmarket-monitoring%2Fmarket-monitoring-vic",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -342,7 +342,7 @@
   "response_headers": {
     "Last-Modified": "Wed, 02 Dec 2026 05:24:14 GMT"
   },
-  "sha256": "c1372e7dbdf203d1c678b8bf9ac15ed92b3afda98d4c1f0593ac7244f1e52680",
+  "sha256": "7417ddec0dd28ff78a44cd3589c25d8207788d3934ada2f3042d09aa99ac5c98",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/reports-and-analyses/market-monitoring/market-monitoring-vic"
 }

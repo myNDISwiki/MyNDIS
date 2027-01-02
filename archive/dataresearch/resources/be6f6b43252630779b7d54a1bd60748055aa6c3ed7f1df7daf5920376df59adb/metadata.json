@@ -11,7 +11,7 @@
   "final_url": "https://dataresearch.ndis.gov.au/recent-content",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "page",
-  "last_changed": "2026-12-31T23:35:33Z",
+  "last_changed": "2027-01-01T23:36:42Z",
   "links": [
     "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=8973&lang=en_au&readclass=screen-reader&url=https%3A%2F%2Fdataresearch.ndis.gov.au%2Frecent-content",
     "https://cloud.email.ndis.gov.au/newsletter-signup",
@@ -111,7 +111,7 @@
   "response_headers": {
     "Last-Modified": "Mon, 14 Dec 2026 06:05:54 GMT"
   },
-  "sha256": "e936d4182629a1aed40e2c65b6d8b2039374d1e94e3b487aca120f87bd4391b9",
+  "sha256": "831fb1522c7306080fb7dbcae916f9a0079d666cb8ad51c6c64448d23e705f5e",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/recent-content"
 }

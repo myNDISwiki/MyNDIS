@@ -1,5 +1,5 @@
 {
-  "bytes": 30565,
+  "bytes": 30566,
   "content_type": "application/pdf",
   "directory": "resources/39640312414a0a90bfaf727e684aafd9f52bbd5368d98cac0ec7992820fe20d4",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/4024",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-31T23:35:33Z",
+  "last_changed": "2027-01-01T23:36:42Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Developmental interventions.pdf\""
   },
-  "sha256": "61bf116c646155eb510b66f5d5640538e8293c33be3a6b5ff4cd19b20e5af9eb",
+  "sha256": "291e69eb64e7cdaa45d5624537472791e80df1d60a0d60c78ffecc025cb9e8d9",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/4024"
 }

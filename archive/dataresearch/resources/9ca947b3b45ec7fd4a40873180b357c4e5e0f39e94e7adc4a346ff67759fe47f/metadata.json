@@ -1,5 +1,5 @@
 {
-  "bytes": 2953,
+  "bytes": 2951,
   "content_type": "application/pdf",
   "directory": "resources/9ca947b3b45ec7fd4a40873180b357c4e5e0f39e94e7adc4a346ff67759fe47f",
   "embeds": [],
@@ -9,12 +9,12 @@
   "final_url": "https://dataresearch.ndis.gov.au/print/pdf/node/3924",
   "first_seen": "2026-09-09T19:20:17Z",
   "kind": "file",
-  "last_changed": "2026-12-31T23:35:33Z",
+  "last_changed": "2027-01-01T23:36:42Z",
   "links": [],
   "response_headers": {
     "Content-Disposition": "inline; filename=\"Data disclaimer.pdf\""
   },
-  "sha256": "1ef7e0088384f1c3427ed33efa90edc991e49d206e0cfce0c1928e17b360ecf2",
+  "sha256": "473a068a65fb79c7d261dddf10b8f3d3726c53c5f98610595ba9ce11eb11f749",
   "status": "active",
   "url": "https://dataresearch.ndis.gov.au/print/pdf/node/3924"
 }
